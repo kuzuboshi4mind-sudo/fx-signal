@@ -590,7 +590,7 @@
    "entry": 208.95264,
    "sl": 208.7515241368575,
    "tp": 209.35487172628498,
-   "status": "open",
+   "status": "expired",
    "shadow": false,
    "skipped": false
   },
@@ -8430,11 +8430,11 @@
   "wouldWin": 116
  },
  "version": 1,
- "lastRun": 1795990021540,
+ "lastRun": 1795990920965,
  "lastBarT": 1795989600000,
- "price": 208.95264,
- "equity": 98794.5537518325,
- "unreal": 175.86000000005697,
+ "price": 209.02292,
+ "equity": 99427.07375183247,
+ "unreal": 808.3800000000281,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -8641,14 +8641,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -8682,7 +8675,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100075.72000000002
+  "equity": 100146.00000000001
  },
  "newsfree": {
   "start": 100000,
@@ -9039,6 +9032,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 93765.36668981706
+  "equity": 94327.60668981704
  }
 }
