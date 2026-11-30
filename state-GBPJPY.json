@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 96649.5465176115,
+  "balance": 94887.26430452516,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": {
-   "dir": "long",
-   "pattern": "engulf_up",
-   "name": "陽の包み足",
-   "units": 8000,
-   "entry": 208.9184,
-   "sl": 208.6981147233642,
-   "tp": 209.32897055327163,
-   "barT": 1796022000000,
-   "openT": 1796022421164,
-   "deadline": 1796108821164
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "engulf_up",
+    "name": "陽の包み足",
+    "units": 8000,
+    "entry": 208.9184,
+    "sl": 208.6981147233642,
+    "tp": 209.32897055327163,
+    "barT": 1796022000000,
+    "openT": 1796022421164,
+    "deadline": 1796108821164,
+    "exit": 208.6981147233642,
+    "closeT": 1796025600000,
+    "reason": "sl",
+    "pnl": -1762.282213086337
+   },
    {
     "dir": "long",
     "pattern": "engulf_up",
@@ -606,7 +611,7 @@
    "entry": 208.9084,
    "sl": 208.6981147233642,
    "tp": 209.32897055327163,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -7392,7 +7397,7 @@
    ]
   }
  ],
- "lastEvalT": 1796018400000,
+ "lastEvalT": 1796022000000,
  "adaptive": {
   "start": 100000,
   "balance": 88173.15739767066,
@@ -8534,11 +8539,11 @@
   "wouldWin": 116
  },
  "version": 1,
- "lastRun": 1796025120927,
- "lastBarT": 1796022000000,
- "price": 208.74616,
- "equity": 95271.62651761158,
- "unreal": -1377.9199999999037,
+ "lastRun": 1796026021399,
+ "lastBarT": 1796025600000,
+ "price": 208.67675,
+ "equity": 94887.26430452516,
+ "unreal": 0,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -8629,14 +8634,6 @@
   "events": 1792,
   "win": [
    {
-    "name": "陽の包み足",
-    "dir": "long",
-    "key": "against|range",
-    "n": 36,
-    "winRate": 0.4722222222222222,
-    "avgR": 0.48154327642308936
-   },
-   {
     "name": "陰の包み足",
     "dir": "short",
     "key": "with|trend",
@@ -8653,12 +8650,20 @@
     "avgR": 0.4774862460618626
    },
    {
+    "name": "陽の包み足",
+    "dir": "long",
+    "key": "against|range",
+    "n": 37,
+    "winRate": 0.4594594594594595,
+    "avgR": 0.44085893859007147
+   },
+   {
     "name": "RSI買われすぎ反落",
     "dir": "short",
     "key": "against|trend",
-    "n": 28,
-    "winRate": 0.4642857142857143,
-    "avgR": 0.36785780046655253
+    "n": 27,
+    "winRate": 0.48148148148148145,
+    "avgR": 0.41920376477534665
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -8666,7 +8671,7 @@
     "key": "against|range",
     "n": 22,
     "winRate": 0.45454545454545453,
-    "avgR": 0.3351600090471698
+    "avgR": 0.33516000906329996
    },
    {
     "name": "陰の包み足",
@@ -8674,15 +8679,15 @@
     "key": "*",
     "n": 134,
     "winRate": 0.417910447761194,
-    "avgR": 0.2450728957682754
+    "avgR": 0.24507289577564823
    },
    {
     "name": "RSI買われすぎ反落",
     "dir": "short",
     "key": "*",
-    "n": 46,
-    "winRate": 0.391304347826087,
-    "avgR": 0.16860517242858278
+    "n": 45,
+    "winRate": 0.4,
+    "avgR": 0.19498491483599167
    },
    {
     "name": "RSI売られすぎ反発",
@@ -8690,7 +8695,7 @@
     "key": "against|trend",
     "n": 39,
     "winRate": 0.358974358974359,
-    "avgR": 0.1508929922519061
+    "avgR": 0.1508929922519062
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -8698,21 +8703,21 @@
     "key": "*",
     "n": 99,
     "winRate": 0.37373737373737376,
-    "avgR": 0.11629980222054251
+    "avgR": 0.11629980222670837
    }
   ]
  },
  "review": {
+  "engulf_up": {
+   "n": 10,
+   "wins": 4,
+   "recentLosses": 3,
+   "streak": 1,
+   "suspended": false
+  },
   "engulf_dn": {
    "n": 17,
    "wins": 8,
-   "recentLosses": 3,
-   "streak": 0,
-   "suspended": false
-  },
-  "engulf_up": {
-   "n": 9,
-   "wins": 4,
    "recentLosses": 3,
    "streak": 0,
    "suspended": false
@@ -8787,26 +8792,31 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99869.24000000002
+  "equity": 99799.83000000002
  },
  "newsfree": {
   "start": 100000,
-  "balance": 91858.69359273172,
+  "balance": 90096.41137964539,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": {
-   "dir": "long",
-   "pattern": "engulf_up",
-   "name": "陽の包み足",
-   "units": 8000,
-   "entry": 208.9184,
-   "sl": 208.6981147233642,
-   "tp": 209.32897055327163,
-   "barT": 1796022000000,
-   "openT": 1796022421164,
-   "deadline": 1796108821164
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "engulf_up",
+    "name": "陽の包み足",
+    "units": 8000,
+    "entry": 208.9184,
+    "sl": 208.6981147233642,
+    "tp": 209.32897055327163,
+    "barT": 1796022000000,
+    "openT": 1796022421164,
+    "deadline": 1796108821164,
+    "exit": 208.6981147233642,
+    "closeT": 1796025600000,
+    "reason": "sl",
+    "pnl": -1762.282213086337
+   },
    {
     "dir": "long",
     "pattern": "engulf_up",
@@ -9160,6 +9170,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 90480.77359273183
+  "equity": 90096.41137964539
  }
 }
