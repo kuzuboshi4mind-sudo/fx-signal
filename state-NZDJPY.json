@@ -412,6 +412,38 @@
  },
  "log": [
   {
+   "t": 1796076000000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 86.6672,
+   "sl": 86.8012796728692,
+   "tp": 86.39904065426158,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1796076000000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 86.6672,
+   "sl": 86.53312032713079,
+   "tp": 86.9353593457384,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796050800000,
    "pattern": "bb_revert_up",
    "name": "ボリバン下限から回帰",
@@ -7660,7 +7692,7 @@
    ]
   }
  ],
- "lastEvalT": 1796072400000,
+ "lastEvalT": 1796076000000,
  "adaptive": {
   "start": 100000,
   "balance": 97401.33805206906,
@@ -8224,9 +8256,9 @@
   "wouldWin": 119
  },
  "version": 1,
- "lastRun": 1796079121661,
- "lastBarT": 1796076000000,
- "price": 86.6044,
+ "lastRun": 1796080022070,
+ "lastBarT": 1796079600000,
+ "price": 86.6672,
  "equity": 98758.66958325641,
  "unreal": 0,
  "config": {
@@ -8316,7 +8348,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1896,
+  "events": 1893,
   "win": [
    {
     "name": "20本安値ブレイク",
@@ -8332,7 +8364,7 @@
     "key": "with|trend",
     "n": 72,
     "winRate": 0.4027777777777778,
-    "avgR": 0.1800452977064398
+    "avgR": 0.18004529770643987
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -8340,7 +8372,7 @@
     "key": "*",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.1966712665581397
+    "avgR": 0.19667126655832876
    },
    {
     "name": "ボリバン上限から回帰",
@@ -8348,7 +8380,7 @@
     "key": "against|trend",
     "n": 29,
     "winRate": 0.41379310344827586,
-    "avgR": 0.198592549780568
+    "avgR": 0.19859254978078963
    }
   ]
  },
@@ -8396,7 +8428,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
