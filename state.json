@@ -556,6 +556,22 @@
  },
  "log": [
   {
+   "t": 1796043600000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 159.57062,
+   "sl": 159.6817911438283,
+   "tp": 159.3482777123434,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796032800000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -7757,12 +7773,12 @@
    ]
   }
  ],
- "lastEvalT": 1796040000000,
+ "lastEvalT": 1796043600000,
  "reportDay": "2026-11-30",
  "version": 1,
- "lastRun": 1796046720187,
- "lastBarT": 1796043600000,
- "price": 159.55095,
+ "lastRun": 1796047620240,
+ "lastBarT": 1796047200000,
+ "price": 159.57062,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -7852,7 +7868,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1912,
+  "events": 1911,
   "win": [
    {
     "name": "陰の包み足",
@@ -7860,7 +7876,7 @@
     "key": "against|range",
     "n": 54,
     "winRate": 0.4444444444444444,
-    "avgR": 0.312388686969928
+    "avgR": 0.3123886869727946
    },
    {
     "name": "ボリバン下限から回帰",
@@ -7876,7 +7892,7 @@
     "key": "against|range",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21365704933856278
+    "avgR": 0.21365704934000054
    },
    {
     "name": "陰の包み足",
@@ -7892,7 +7908,7 @@
     "key": "with|trend",
     "n": 23,
     "winRate": 0.34782608695652173,
-    "avgR": 0.020963301047049066
+    "avgR": 0.02096330104705092
    }
   ]
  },
@@ -7975,7 +7991,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
