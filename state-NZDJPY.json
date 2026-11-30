@@ -412,6 +412,21 @@
  },
  "log": [
   {
+   "t": 1796047200000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 86.37738,
+   "sl": 86.50989427790022,
+   "tp": 86.11235144419959,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796043600000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -7614,7 +7629,7 @@
    ]
   }
  ],
- "lastEvalT": 1796043600000,
+ "lastEvalT": 1796047200000,
  "adaptive": {
   "start": 100000,
   "balance": 97401.33805206906,
@@ -8140,9 +8155,20 @@
     "flip": true,
     "tp": 3,
     "sl": 1,
-    "n": 54,
-    "sumR": 27.400937564840028,
-    "winRate": 0.4074074074074074
+    "n": 49,
+    "sumR": 20.97005467324876,
+    "winRate": 0.3877551020408163
+   },
+   {
+    "pattern": "pullback_up",
+    "name": "上昇トレンドの押し目",
+    "dir": "short",
+    "flip": true,
+    "tp": 2,
+    "sl": 1.5,
+    "n": 106,
+    "sumR": 36.108877499795355,
+    "winRate": 0.5943396226415094
    },
    {
     "pattern": "rsi_fall",
@@ -8151,36 +8177,25 @@
     "flip": true,
     "tp": 2,
     "sl": 1,
-    "n": 54,
-    "sumR": 20.798873117006266,
-    "winRate": 0.48148148148148145
-   },
-   {
-    "pattern": "ema_cross_up",
-    "name": "ゴールデンクロス(EMA20/50)",
-    "dir": "long",
-    "flip": false,
-    "tp": 2,
-    "sl": 1.5,
-    "n": 31,
-    "sumR": 10.158500326591195,
-    "winRate": 0.5806451612903226
+    "n": 49,
+    "sumR": 14.01531549305714,
+    "winRate": 0.4489795918367347
    }
   ],
-  "pickMonth": "2026-11",
-  "pickTried": "2026-11-01",
+  "pickMonth": "2026-12",
+  "pickTried": "2026-12-01",
   "equity": 97401.33805206906
  },
- "reportDay": "2026-11-30",
+ "reportDay": "2026-12-01",
  "skipReview": {
   "n": 395,
   "wouldLose": 276,
   "wouldWin": 119
  },
  "version": 1,
- "lastRun": 1796050322332,
- "lastBarT": 1796047200000,
- "price": 86.55228,
+ "lastRun": 1796051223972,
+ "lastBarT": 1796050800000,
+ "price": 86.37738,
  "equity": 98758.66958325641,
  "unreal": 0,
  "config": {
@@ -8270,7 +8285,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1894,
+  "events": 1893,
   "win": [
    {
     "name": "20本安値ブレイク",
@@ -8286,7 +8301,7 @@
     "key": "with|trend",
     "n": 72,
     "winRate": 0.4027777777777778,
-    "avgR": 0.180045297706445
+    "avgR": 0.18004529770644384
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -8294,7 +8309,7 @@
     "key": "*",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.1966712665687857
+    "avgR": 0.19667126656646447
    },
    {
     "name": "ボリバン上限から回帰",
@@ -8302,7 +8317,7 @@
     "key": "against|trend",
     "n": 29,
     "winRate": 0.41379310344827586,
-    "avgR": 0.198592549793049
+    "avgR": 0.19859254979032767
    }
   ]
  },
@@ -8350,7 +8365,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
