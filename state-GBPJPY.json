@@ -8675,11 +8675,11 @@
   "wouldWin": 117
  },
  "version": 1,
- "lastRun": 1796054821376,
+ "lastRun": 1796055722437,
  "lastBarT": 1796054400000,
- "price": 208.09979,
- "equity": 94817.26430452522,
- "unreal": -69.99999999993634,
+ "price": 208.06044,
+ "equity": 94541.81430452513,
+ "unreal": -345.450000000028,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -8894,32 +8894,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI売られすぎ反発",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -8953,7 +8928,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99222.87000000002
+  "equity": 99183.52000000002
  },
  "newsfree": {
   "start": 100000,
@@ -9342,6 +9317,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 90036.41137964545
+  "equity": 89800.31137964537
  }
 }
