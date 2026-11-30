@@ -611,7 +611,7 @@
    "entry": 208.86391,
    "sl": 209.0621847300609,
    "tp": 208.46736053987823,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -8463,9 +8463,9 @@
   "wouldWin": 116
  },
  "version": 1,
- "lastRun": 1796000821475,
+ "lastRun": 1796001721432,
  "lastBarT": 1796000400000,
- "price": 208.65671,
+ "price": 208.48512,
  "equity": 96649.5465176115,
  "unreal": 0,
  "config": {
@@ -8555,7 +8555,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1796,
+  "events": 1797,
   "win": [
    {
     "name": "陽の包み足",
@@ -8601,9 +8601,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 133,
-    "winRate": 0.41353383458646614,
-    "avgR": 0.23206756063440157
+    "n": 134,
+    "winRate": 0.417910447761194,
+    "avgR": 0.24507289573953464
    },
    {
     "name": "RSI売られすぎ反発",
@@ -8632,19 +8632,19 @@
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 17,
+   "wins": 8,
+   "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
+  },
   "engulf_up": {
    "n": 9,
    "wins": 4,
    "recentLosses": 3,
    "streak": 0,
    "suspended": false
-  },
-  "engulf_dn": {
-   "n": 16,
-   "wins": 7,
-   "recentLosses": 3,
-   "streak": 3,
-   "suspended": true
   },
   "donchian_up": {
    "n": 1,
@@ -8682,17 +8682,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -8726,7 +8716,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99779.79000000002
+  "equity": 99608.20000000001
  },
  "newsfree": {
   "start": 100000,
