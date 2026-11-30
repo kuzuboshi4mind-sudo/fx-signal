@@ -638,7 +638,7 @@
    "entry": 105.56113,
    "sl": 105.40071663310376,
    "tp": 105.88195673379252,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8493,20 +8493,20 @@
   ],
   "pickMonth": "2026-11",
   "pickTried": "2026-11-01",
-  "equity": 87957.80193418151
+  "equity": 87104.84193418149
  },
  "reportDay": "2026-11-30",
  "skipReview": {
-  "n": 379,
-  "wouldLose": 249,
+  "n": 380,
+  "wouldLose": 250,
   "wouldWin": 130
  },
  "version": 1,
- "lastRun": 1796044922354,
+ "lastRun": 1796045821831,
  "lastBarT": 1796043600000,
- "price": 105.45236,
- "equity": 111987.37928185132,
- "unreal": -62.40000000003931,
+ "price": 105.3102,
+ "equity": 113835.45928185136,
+ "unreal": 1785.6800000000135,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -8594,7 +8594,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1920,
+  "events": 1922,
   "win": [
    {
     "name": "20本安値ブレイク",
@@ -9041,6 +9041,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 119668.10362401804
+  "equity": 121658.34362401809
  }
 }

@@ -434,7 +434,7 @@
    "entry": 86.80534,
    "sl": 86.92824703621218,
    "tp": 86.55952592757562,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -449,7 +449,7 @@
    "entry": 86.80534,
    "sl": 86.92824703621218,
    "tp": 86.55952592757562,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -465,7 +465,7 @@
    "entry": 86.80534,
    "sl": 86.92824703621218,
    "tp": 86.55952592757562,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8158,14 +8158,14 @@
  },
  "reportDay": "2026-11-30",
  "skipReview": {
-  "n": 391,
+  "n": 394,
   "wouldLose": 276,
-  "wouldWin": 115
+  "wouldWin": 118
  },
  "version": 1,
- "lastRun": 1796044922790,
+ "lastRun": 1796045822205,
  "lastBarT": 1796043600000,
- "price": 86.63101,
+ "price": 86.55242,
  "equity": 98758.66958325641,
  "unreal": 0,
  "config": {
@@ -8255,7 +8255,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1890,
+  "events": 1893,
   "win": [
    {
     "name": "20本安値ブレイク",
