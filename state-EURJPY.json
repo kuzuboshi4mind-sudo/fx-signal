@@ -8312,7 +8312,7 @@
   ],
   "pickMonth": "2026-11",
   "pickTried": "2026-11-01",
-  "equity": 104978.18744026967
+  "equity": 105080.72744026965
  },
  "reportDay": "2026-11-30",
  "skipReview": {
@@ -8321,11 +8321,11 @@
   "wouldWin": 126
  },
  "version": 1,
- "lastRun": 1796040421123,
+ "lastRun": 1796041320695,
  "lastBarT": 1796040000000,
- "price": 174.14608,
- "equity": 117194.88192084445,
- "unreal": -66.0000000000025,
+ "price": 174.16317,
+ "equity": 117006.89192084449,
+ "unreal": -253.98999999995908,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -8546,23 +8546,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -8895,6 +8879,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 103687.97099446872
+  "equity": 103517.07099446876
  }
 }
