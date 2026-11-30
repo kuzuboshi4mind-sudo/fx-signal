@@ -412,6 +412,22 @@
  },
  "log": [
   {
+   "t": 1795996800000,
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "entry": 87.0238,
+   "sl": 87.14179445793,
+   "tp": 86.78781108413997,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1795989600000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -7490,7 +7506,7 @@
    ]
   }
  ],
- "lastEvalT": 1795993200000,
+ "lastEvalT": 1795996800000,
  "adaptive": {
   "start": 100000,
   "balance": 97401.33805206906,
@@ -8054,9 +8070,9 @@
   "wouldWin": 113
  },
  "version": 1,
- "lastRun": 1795999921141,
- "lastBarT": 1795996800000,
- "price": 87.04652,
+ "lastRun": 1796000822130,
+ "lastBarT": 1796000400000,
+ "price": 87.0238,
  "equity": 98758.66958325641,
  "unreal": 0,
  "config": {
@@ -8146,7 +8162,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1894,
+  "events": 1895,
   "win": [
    {
     "name": "20本安値ブレイク",
@@ -8162,7 +8178,15 @@
     "key": "against|trend",
     "n": 29,
     "winRate": 0.41379310344827586,
-    "avgR": 0.19859254979760663
+    "avgR": 0.19859254979872867
+   },
+   {
+    "name": "20本高値ブレイク",
+    "dir": "long",
+    "key": "with|trend",
+    "n": 74,
+    "winRate": 0.3918918918918919,
+    "avgR": 0.14715902663579988
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -8170,15 +8194,7 @@
     "key": "*",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.16139852128586082
-   },
-   {
-    "name": "20本高値ブレイク",
-    "dir": "long",
-    "key": "with|trend",
-    "n": 75,
-    "winRate": 0.38666666666666666,
-    "avgR": 0.1313605183485348
+    "avgR": 0.16139852131672008
    }
   ]
  },
@@ -8226,7 +8242,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

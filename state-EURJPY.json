@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1795996800000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 174.18231,
+   "sl": 174.33602049401628,
+   "tp": 173.87488901196747,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1795989600000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -483,7 +499,7 @@
    "entry": 174.43705,
    "sl": 174.58102548418455,
    "tp": 174.1490990316309,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -499,7 +515,7 @@
    "entry": 174.43705,
    "sl": 174.58102548418455,
    "tp": 174.1490990316309,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -511,7 +527,7 @@
    "entry": 174.43705,
    "sl": 174.58102548418455,
    "tp": 174.1490990316309,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -7385,7 +7401,7 @@
    ]
   }
  ],
- "lastEvalT": 1795993200000,
+ "lastEvalT": 1795996800000,
  "adaptive": {
   "start": 100000,
   "balance": 103559.20269575003,
@@ -8073,18 +8089,18 @@
   ],
   "pickMonth": "2026-11",
   "pickTried": "2026-11-01",
-  "equity": 104656.70269574995
+  "equity": 105281.00269575001
  },
  "reportDay": "2026-11-30",
  "skipReview": {
-  "n": 376,
+  "n": 378,
   "wouldLose": 255,
-  "wouldWin": 121
+  "wouldWin": 123
  },
  "version": 1,
- "lastRun": 1795999920327,
- "lastBarT": 1795996800000,
- "price": 174.30717,
+ "lastRun": 1796000821234,
+ "lastBarT": 1796000400000,
+ "price": 174.18231,
  "equity": 120181.56192084451,
  "unreal": 0,
  "config": {
@@ -8174,7 +8190,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1795,
+  "events": 1798,
   "win": [
    {
     "name": "ボリバン下抜けブレイク",
@@ -8182,7 +8198,7 @@
     "key": "against|range",
     "n": 23,
     "winRate": 0.4782608695652174,
-    "avgR": 0.4134189243865541
+    "avgR": 0.41341892440878153
    },
    {
     "name": "陰の包み足",
@@ -8198,7 +8214,7 @@
     "key": "against|trend",
     "n": 25,
     "winRate": 0.44,
-    "avgR": 0.37160888122840297
+    "avgR": 0.37160888122840413
    },
    {
     "name": "MACD買いクロス",
@@ -8206,7 +8222,7 @@
     "key": "against|trend",
     "n": 47,
     "winRate": 0.3829787234042553,
-    "avgR": 0.24833818971941088
+    "avgR": 0.24833818972039898
    },
    {
     "name": "ボリバン上限から回帰",
@@ -8214,7 +8230,7 @@
     "key": "against|trend",
     "n": 24,
     "winRate": 0.375,
-    "avgR": 0.25871356861246225
+    "avgR": 0.25871356861306644
    },
    {
     "name": "RSI買われすぎ反落",
@@ -8222,7 +8238,7 @@
     "key": "*",
     "n": 47,
     "winRate": 0.3829787234042553,
-    "avgR": 0.1967317467400179
+    "avgR": 0.19673174675538332
    },
    {
     "name": "陰の包み足",
@@ -8230,7 +8246,7 @@
     "key": "*",
     "n": 139,
     "winRate": 0.37410071942446044,
-    "avgR": 0.1365025046144686
+    "avgR": 0.13650250461233626
    },
    {
     "name": "MACD売りクロス",
@@ -8238,7 +8254,7 @@
     "key": "against|trend",
     "n": 22,
     "winRate": 0.36363636363636365,
-    "avgR": 0.09006255245357347
+    "avgR": 0.09006255245357364
    },
    {
     "name": "ボリバン下限から回帰",
@@ -8246,24 +8262,24 @@
     "key": "with|range",
     "n": 18,
     "winRate": 0.3333333333333333,
-    "avgR": 0.06643543604037905
+    "avgR": 0.06643543605626491
    }
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 10,
+   "wins": 6,
+   "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
+  },
   "engulf_up": {
    "n": 5,
    "wins": 2,
    "recentLosses": 3,
    "streak": 1,
    "suspended": false
-  },
-  "engulf_dn": {
-   "n": 9,
-   "wins": 5,
-   "recentLosses": 4,
-   "streak": 2,
-   "suspended": true
   },
   "pullback_dn": {
    "n": 3,
@@ -8315,7 +8331,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
