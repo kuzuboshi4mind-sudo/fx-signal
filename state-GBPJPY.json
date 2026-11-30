@@ -8675,11 +8675,11 @@
   "wouldWin": 117
  },
  "version": 1,
- "lastRun": 1796081821533,
+ "lastRun": 1796082720837,
  "lastBarT": 1796079600000,
- "price": 208.1683,
- "equity": 95296.83430452505,
- "unreal": 409.5699999998885,
+ "price": 208.17163,
+ "equity": 95320.14430452509,
+ "unreal": 432.8799999999262,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -8920,7 +8920,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99291.38
+  "equity": 99294.71
  },
  "newsfree": {
   "start": 100000,
@@ -9309,6 +9309,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 90447.4713796453
+  "equity": 90467.45137964532
  }
 }
