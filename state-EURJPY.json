@@ -554,7 +554,7 @@
    "entry": 174.12322,
    "sl": 173.9452398194775,
    "tp": 174.479180361045,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -570,7 +570,7 @@
    "entry": 174.08172,
    "sl": 173.90000442097576,
    "tp": 174.44515115804845,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8252,20 +8252,20 @@
   ],
   "pickMonth": "2026-11",
   "pickTried": "2026-11-01",
-  "equity": 106386.20744026965
+  "equity": 106839.08744026964
  },
  "reportDay": "2026-11-30",
  "skipReview": {
-  "n": 383,
+  "n": 385,
   "wouldLose": 259,
-  "wouldWin": 124
+  "wouldWin": 126
  },
  "version": 1,
- "lastRun": 1796029621251,
+ "lastRun": 1796030520815,
  "lastBarT": 1796029200000,
- "price": 174.38075,
- "equity": 120109.56192084451,
- "unreal": -72.00000000000273,
+ "price": 174.45623,
+ "equity": 121015.3219208445,
+ "unreal": 833.7599999999838,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -8353,7 +8353,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1799,
+  "events": 1800,
   "win": [
    {
     "name": "ボリバン下抜けブレイク",
@@ -8494,23 +8494,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -8827,6 +8811,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 106121.87099446877
+  "equity": 106876.67099446876
  }
 }
