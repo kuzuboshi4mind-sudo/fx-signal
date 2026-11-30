@@ -556,6 +556,21 @@
  },
  "log": [
   {
+   "t": 1796032800000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 159.71041,
+   "sl": 159.81838075496808,
+   "tp": 159.49446849006384,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796029200000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -7742,12 +7757,12 @@
    ]
   }
  ],
- "lastEvalT": 1796029200000,
+ "lastEvalT": 1796032800000,
  "reportDay": "2026-11-30",
  "version": 1,
- "lastRun": 1796035920111,
- "lastBarT": 1796032800000,
- "price": 159.72992,
+ "lastRun": 1796036820709,
+ "lastBarT": 1796036400000,
+ "price": 159.71041,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -7845,7 +7860,7 @@
     "key": "against|range",
     "n": 54,
     "winRate": 0.4444444444444444,
-    "avgR": 0.3123886870151394
+    "avgR": 0.31238868702043404
    },
    {
     "name": "ボリバン下限から回帰",
@@ -7861,7 +7876,7 @@
     "key": "against|range",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21365704936123955
+    "avgR": 0.2136570493638952
    },
    {
     "name": "陰の包み足",
@@ -7877,7 +7892,7 @@
     "key": "with|trend",
     "n": 23,
     "winRate": 0.34782608695652173,
-    "avgR": 0.020963301047078723
+    "avgR": 0.020963301047082196
    }
   ]
  },
@@ -7960,7 +7975,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
