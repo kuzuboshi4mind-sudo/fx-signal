@@ -556,6 +556,54 @@
  },
  "log": [
   {
+   "t": 1796018400000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 159.70526,
+   "sl": 159.59663247810465,
+   "tp": 159.92251504379075,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796018400000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 159.70526,
+   "sl": 159.59663247810465,
+   "tp": 159.92251504379075,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1796018400000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 159.70526,
+   "sl": 159.59663247810465,
+   "tp": 159.92251504379075,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796014800000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -7630,12 +7678,12 @@
    ]
   }
  ],
- "lastEvalT": 1796014800000,
+ "lastEvalT": 1796018400000,
  "reportDay": "2026-11-30",
  "version": 1,
- "lastRun": 1796021520991,
- "lastBarT": 1796018400000,
- "price": 159.67841,
+ "lastRun": 1796022420281,
+ "lastBarT": 1796022000000,
+ "price": 159.70526,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -7733,7 +7781,7 @@
     "key": "against|range",
     "n": 54,
     "winRate": 0.4444444444444444,
-    "avgR": 0.31238868699664546
+    "avgR": 0.3123886870000619
    },
    {
     "name": "ボリバン下限から回帰",
@@ -7749,7 +7797,7 @@
     "key": "against|range",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21365704935196353
+    "avgR": 0.21365704935367713
    },
    {
     "name": "陰の包み足",
@@ -7765,7 +7813,7 @@
     "key": "with|trend",
     "n": 23,
     "winRate": 0.34782608695652173,
-    "avgR": 0.020963301047066597
+    "avgR": 0.020963301047068835
    }
   ]
  },
@@ -7848,7 +7896,35 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
