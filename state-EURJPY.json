@@ -515,7 +515,7 @@
    "entry": 173.7103,
    "sl": 173.50705246137807,
    "tp": 174.11679507724386,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8359,14 +8359,14 @@
  },
  "reportDay": "2026-12-01",
  "skipReview": {
-  "n": 388,
-  "wouldLose": 260,
+  "n": 389,
+  "wouldLose": 261,
   "wouldWin": 128
  },
  "version": 1,
- "lastRun": 1796055721503,
+ "lastRun": 1796056621493,
  "lastBarT": 1796054400000,
- "price": 173.65341,
+ "price": 173.51138,
  "equity": 121529.93807929156,
  "unreal": 0,
  "config": {
@@ -8456,7 +8456,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1804,
+  "events": 1805,
   "win": [
    {
     "name": "ボリバン下抜けブレイク",
