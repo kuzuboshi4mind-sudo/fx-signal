@@ -654,7 +654,7 @@
    "entry": 105.36699,
    "sl": 105.53528026926081,
    "tp": 105.03040946147838,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -666,7 +666,7 @@
    "entry": 105.36699,
    "sl": 105.53528026926081,
    "tp": 105.03040946147838,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8549,16 +8549,16 @@
  },
  "reportDay": "2026-12-01",
  "skipReview": {
-  "n": 380,
-  "wouldLose": 250,
+  "n": 381,
+  "wouldLose": 251,
   "wouldWin": 130
  },
  "version": 1,
- "lastRun": 1796053021412,
+ "lastRun": 1796053921853,
  "lastBarT": 1796050800000,
- "price": 105.4074,
- "equity": 112571.85928185136,
- "unreal": 522.0800000000025,
+ "price": 105.53105,
+ "equity": 110964.40928185139,
+ "unreal": -1085.369999999969,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -8715,6 +8715,13 @@
   ]
  },
  "review": {
+  "donchian_dn": {
+   "n": 17,
+   "wins": 10,
+   "recentLosses": 2,
+   "streak": 1,
+   "suspended": false
+  },
   "pullback_dn": {
    "n": 13,
    "wins": 5,
@@ -8728,13 +8735,6 @@
    "recentLosses": 5,
    "streak": 11,
    "suspended": true
-  },
-  "donchian_dn": {
-   "n": 16,
-   "wins": 10,
-   "recentLosses": 2,
-   "streak": 0,
-   "suspended": false
   },
   "ema_cross_up": {
    "n": 5,
@@ -9085,6 +9085,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 120297.54362401809
+  "equity": 118566.44362401811
  }
 }
