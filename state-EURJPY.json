@@ -531,7 +531,7 @@
    "entry": 173.6728,
    "sl": 173.4665529896576,
    "tp": 174.08529402068476,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -547,7 +547,7 @@
    "entry": 173.6728,
    "sl": 173.4665529896576,
    "tp": 174.08529402068476,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -607,7 +607,7 @@
    "entry": 173.8098,
    "sl": 174.01332909804674,
    "tp": 173.4027418039065,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8435,14 +8435,14 @@
  },
  "reportDay": "2026-12-01",
  "skipReview": {
-  "n": 390,
-  "wouldLose": 262,
-  "wouldWin": 128
+  "n": 393,
+  "wouldLose": 263,
+  "wouldWin": 130
  },
  "version": 1,
- "lastRun": 1796076421952,
+ "lastRun": 1796077320915,
  "lastBarT": 1796076000000,
- "price": 173.8289,
+ "price": 173.6959,
  "equity": 119126.43964908188,
  "unreal": 0,
  "config": {
@@ -8532,7 +8532,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1805,
+  "events": 1808,
   "win": [
    {
     "name": "ボリバン下抜けブレイク",
@@ -8581,6 +8581,14 @@
     "n": 141,
     "winRate": 0.375886524822695,
     "avgR": 0.14145039555380748
+   },
+   {
+    "name": "RSI売られすぎ反発",
+    "dir": "long",
+    "key": "*",
+    "n": 54,
+    "winRate": 0.3333333333333333,
+    "avgR": 0.07663627463015779
    },
    {
     "name": "MACD売りクロス",
