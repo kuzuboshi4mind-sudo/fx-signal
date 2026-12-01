@@ -691,7 +691,7 @@
    "entry": 106.21736,
    "sl": 106.37368510503323,
    "tp": 105.90470978993352,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -734,7 +734,7 @@
    "entry": 106.03465,
    "sl": 105.86797306863396,
    "tp": 106.3680038627321,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8733,18 +8733,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 87617.5940250057
+  "equity": 87468.61402500569
  },
  "reportDay": "2026-12-01",
  "skipReview": {
-  "n": 387,
-  "wouldLose": 253,
-  "wouldWin": 134
+  "n": 389,
+  "wouldLose": 254,
+  "wouldWin": 135
  },
  "version": 1,
- "lastRun": 1796116022438,
+ "lastRun": 1796116922374,
  "lastBarT": 1796115600000,
- "price": 106.33762,
+ "price": 106.28796,
  "equity": 109873.17214530379,
  "unreal": 0,
  "config": {
@@ -8988,26 +8988,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
