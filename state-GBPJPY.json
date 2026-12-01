@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 94887.26430452516,
+  "balance": 98401.2835940627,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": {
-   "dir": "long",
-   "pattern": "rsi_rebound",
-   "name": "RSI売られすぎ反発",
-   "units": 7000,
-   "entry": 208.10979,
-   "sl": 207.8437886221759,
-   "tp": 208.61179275564822,
-   "barT": 1796054400000,
-   "openT": 1796054821376,
-   "deadline": 1796141221376
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "rsi_rebound",
+    "name": "RSI売られすぎ反発",
+    "units": 7000,
+    "entry": 208.10979,
+    "sl": 207.8437886221759,
+    "tp": 208.61179275564822,
+    "barT": 1796054400000,
+    "openT": 1796054821376,
+    "deadline": 1796141221376,
+    "exit": 208.61179275564822,
+    "closeT": 1796101200000,
+    "reason": "tp",
+    "pnl": 3514.0192895375435
+   },
    {
     "dir": "long",
     "pattern": "engulf_up",
@@ -638,7 +643,7 @@
    "entry": 208.09979,
    "sl": 207.8437886221759,
    "tp": 208.61179275564822,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -654,7 +659,7 @@
    "entry": 208.09979,
    "sl": 207.8437886221759,
    "tp": 208.61179275564822,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -670,7 +675,7 @@
    "entry": 208.09979,
    "sl": 207.8437886221759,
    "tp": 208.61179275564822,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -8686,16 +8691,16 @@
  },
  "reportDay": "2026-12-01",
  "skipReview": {
-  "n": 365,
+  "n": 367,
   "wouldLose": 247,
-  "wouldWin": 118
+  "wouldWin": 120
  },
  "version": 1,
- "lastRun": 1796103421732,
+ "lastRun": 1796104321443,
  "lastBarT": 1796101200000,
- "price": 208.55142,
- "equity": 97978.67430452518,
- "unreal": 3091.4100000000244,
+ "price": 208.60966,
+ "equity": 98401.2835940627,
+ "unreal": 0,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -8783,7 +8788,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1788,
+  "events": 1792,
   "win": [
    {
     "name": "陰の包み足",
@@ -8845,13 +8850,20 @@
     "name": "RSI売られすぎ反発",
     "dir": "long",
     "key": "against|trend",
-    "n": 39,
-    "winRate": 0.358974358974359,
-    "avgR": 0.15089299225190483
+    "n": 40,
+    "winRate": 0.375,
+    "avgR": 0.196632388823584
    }
   ]
  },
  "review": {
+  "rsi_rebound": {
+   "n": 1,
+   "wins": 1,
+   "recentLosses": 0,
+   "streak": 0,
+   "suspended": false
+  },
   "engulf_up": {
    "n": 10,
    "wins": 4,
@@ -8936,26 +8948,31 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99674.50000000003
+  "equity": 99732.74
  },
  "newsfree": {
   "start": 100000,
-  "balance": 90096.41137964539,
+  "balance": 93108.42791353472,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": {
-   "dir": "long",
-   "pattern": "rsi_rebound",
-   "name": "RSI売られすぎ反発",
-   "units": 6000,
-   "entry": 208.10979,
-   "sl": 207.8437886221759,
-   "tp": 208.61179275564822,
-   "barT": 1796054400000,
-   "openT": 1796054821376,
-   "deadline": 1796141221376
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "rsi_rebound",
+    "name": "RSI売られすぎ反発",
+    "units": 6000,
+    "entry": 208.10979,
+    "sl": 207.8437886221759,
+    "tp": 208.61179275564822,
+    "barT": 1796054400000,
+    "openT": 1796054821376,
+    "deadline": 1796141221376,
+    "exit": 208.61179275564822,
+    "closeT": 1796101200000,
+    "reason": "tp",
+    "pnl": 3012.016533889323
+   },
    {
     "dir": "long",
     "pattern": "engulf_up",
@@ -9325,6 +9342,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 92746.19137964542
+  "equity": 93108.42791353472
  }
 }
