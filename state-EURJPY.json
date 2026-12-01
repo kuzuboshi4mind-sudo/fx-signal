@@ -563,7 +563,7 @@
    "entry": 173.87296,
    "sl": 174.05916624559512,
    "tp": 173.5005475088098,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8690,18 +8690,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 108013.36258323766
+  "equity": 107841.0125832376
  },
  "reportDay": "2026-12-02",
  "skipReview": {
-  "n": 401,
-  "wouldLose": 268,
+  "n": 402,
+  "wouldLose": 269,
   "wouldWin": 133
  },
  "version": 1,
- "lastRun": 1796137621539,
+ "lastRun": 1796138521267,
  "lastBarT": 1796137200000,
- "price": 173.87296,
+ "price": 173.81551,
  "equity": 121148.28276501992,
  "unreal": 0,
  "config": {
@@ -8791,7 +8791,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1806,
+  "events": 1807,
   "win": [
    {
     "name": "陰の包み足",
@@ -8924,17 +8924,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "下降トレンドの戻り",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
