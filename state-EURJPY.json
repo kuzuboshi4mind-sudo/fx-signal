@@ -8652,7 +8652,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 106389.0301144225
+  "equity": 106444.29011442256
  },
  "reportDay": "2026-12-01",
  "skipReview": {
@@ -8661,11 +8661,11 @@
   "wouldWin": 131
  },
  "version": 1,
- "lastRun": 1796130420647,
+ "lastRun": 1796131320880,
  "lastBarT": 1796130000000,
- "price": 174.39501,
- "equity": 116816.72951484626,
- "unreal": -72.00000000000273,
+ "price": 174.37659,
+ "equity": 117037.7695148465,
+ "unreal": 149.04000000024098,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -8886,22 +8886,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI買われすぎ反落",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9282,6 +9267,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 103545.19813316947
+  "equity": 103747.8181331697
  }
 }
