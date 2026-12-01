@@ -643,7 +643,7 @@
    "entry": 208.96596,
    "sl": 209.16735814050847,
    "tp": 208.56316371898302,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8802,14 +8802,14 @@
  },
  "reportDay": "2026-12-01",
  "skipReview": {
-  "n": 373,
+  "n": 374,
   "wouldLose": 251,
-  "wouldWin": 122
+  "wouldWin": 123
  },
  "version": 1,
- "lastRun": 1796132221466,
+ "lastRun": 1796133121369,
  "lastBarT": 1796130000000,
- "price": 208.58519,
+ "price": 208.46349,
  "equity": 98401.2835940627,
  "unreal": 0,
  "config": {
@@ -9059,7 +9059,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99708.27000000003
+  "equity": 99586.57000000002
  },
  "newsfree": {
   "start": 100000,

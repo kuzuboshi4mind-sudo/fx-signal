@@ -585,7 +585,7 @@
    "entry": 174.44541,
    "sl": 174.25973910329535,
    "tp": 174.8167517934093,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -617,7 +617,7 @@
    "entry": 174.37293,
    "sl": 174.18818416713543,
    "tp": 174.74242166572913,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -633,7 +633,7 @@
    "entry": 174.37079,
    "sl": 174.18584987229968,
    "tp": 174.7406702554006,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8652,20 +8652,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 106751.4301144225
+  "equity": 106914.66011442256
  },
  "reportDay": "2026-12-01",
  "skipReview": {
-  "n": 395,
-  "wouldLose": 264,
+  "n": 398,
+  "wouldLose": 267,
   "wouldWin": 131
  },
  "version": 1,
- "lastRun": 1796132220699,
+ "lastRun": 1796133120910,
  "lastBarT": 1796130000000,
- "price": 174.27421,
- "equity": 118266.3295148463,
- "unreal": 1377.6000000000295,
+ "price": 174.2198,
+ "equity": 118919.24951484651,
+ "unreal": 2030.5200000002515,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -8753,7 +8753,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1800,
+  "events": 1801,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9267,6 +9267,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 104873.9981331695
+  "equity": 105472.5081331697
  }
 }
