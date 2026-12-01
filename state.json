@@ -556,6 +556,21 @@
  },
  "log": [
   {
+   "t": 1796108400000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 159.77414,
+   "sl": 159.89143699519528,
+   "tp": 159.53954600960938,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796104800000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -579,7 +594,7 @@
    "entry": 159.88721,
    "sl": 159.78223815941848,
    "tp": 160.09715368116306,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -595,7 +610,7 @@
    "entry": 159.88721,
    "sl": 159.78223815941848,
    "tp": 160.09715368116306,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -7983,12 +7998,12 @@
    ]
   }
  ],
- "lastEvalT": 1796104800000,
+ "lastEvalT": 1796108400000,
  "reportDay": "2026-12-01",
  "version": 1,
- "lastRun": 1796111520312,
- "lastBarT": 1796108400000,
- "price": 159.78671,
+ "lastRun": 1796112420760,
+ "lastBarT": 1796112000000,
+ "price": 159.77414,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -8078,7 +8093,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1920,
+  "events": 1921,
   "win": [
    {
     "name": "陰の包み足",
@@ -8086,7 +8101,7 @@
     "key": "against|range",
     "n": 54,
     "winRate": 0.4444444444444444,
-    "avgR": 0.3123886869550625
+    "avgR": 0.312388686944846
    },
    {
     "name": "ボリバン下限から回帰",
@@ -8102,7 +8117,7 @@
     "key": "against|range",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21365704933110669
+    "avgR": 0.21365704932598237
    },
    {
     "name": "陰の包み足",
@@ -8118,7 +8133,7 @@
     "key": "with|trend",
     "n": 23,
     "winRate": 0.34782608695652173,
-    "avgR": 0.020963301047039255
+    "avgR": 0.020963301047032614
    }
   ]
  },
@@ -8201,7 +8216,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -9184,8 +9208,8 @@
   "equity": 106576.3247340755
  },
  "skipReview": {
-  "n": 388,
-  "wouldLose": 273,
+  "n": 390,
+  "wouldLose": 275,
   "wouldWin": 115
  },
  "latest": {
