@@ -8791,9 +8791,9 @@
   "wouldWin": 122
  },
  "version": 1,
- "lastRun": 1796123221197,
+ "lastRun": 1796124121023,
  "lastBarT": 1796122800000,
- "price": 208.96596,
+ "price": 208.85891,
  "equity": 98401.2835940627,
  "unreal": 0,
  "config": {
@@ -9009,16 +9009,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9052,7 +9043,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100089.04000000001
+  "equity": 99981.99000000002
  },
  "newsfree": {
   "start": 100000,
