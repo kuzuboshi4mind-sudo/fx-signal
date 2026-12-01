@@ -435,6 +435,47 @@
     { id: 'pwhl_bo', name: '前週高値・安値の抜け', source: '同じく Osler（2005）の考えを週の節目に当てはめる：前の週の高値（安値）を終値で初めて抜けたら順張り。利確 ATR×3・損切り ATR×1.5・120本',
       exit: { type: 'atr', tp: 3, sl: 1.5, maxBars: 120 },
       signal: (c, d, x, i) => (isNaN(x.prevWkHigh[i]) ? null : c[i].c > x.prevWkHigh[i] && c[i - 1].c <= x.prevWkHigh[i] ? 'long' : c[i].c < x.prevWkLow[i] && c[i - 1].c >= x.prevWkLow[i] ? 'short' : null) },
+    // 2026-12-01 追加（火曜リサーチ第11弾）
+    { id: 'tokyo_orb', jpyOnly: true, name: '東京の最初の2時間の値幅抜け', source: 'オープニング・レンジ・ブレイクアウトを東京時間に当てはめる：日本時間9〜11時の高値・安値を、11〜16時に終値で初めて抜けたら順張り。公開されている検証は TradingView のスクリプトや QuantConnect の簡易テスト程度で、ドル円ではマイナスの例が多い（https://www.quantconnect.com/terminal/cache/embedded_backtest_a1983a1bea1d3147ba06e76184791eef.html）。利確 ATR×2・損切り ATR×1・12本',
+      exit: { type: 'atr', tp: 2, sl: 1, maxBars: 12 },
+      signal: (c, d, x, i) => {
+        const h = jst(c[i].t).getUTCHours();
+        if (h < 11 || h > 15) return null;
+        let hi = -Infinity, lo = Infinity, n = 0;
+        for (let k = i - 1; k >= Math.max(0, i - 8); k--) {
+          const hk = jst(c[k].t).getUTCHours();
+          if (x.dayKey[k] !== x.dayKey[i]) break;
+          if (hk >= 9 && hk <= 10) { hi = Math.max(hi, c[k].h); lo = Math.min(lo, c[k].l); n++; }
+          if (hk >= 11 && (c[k].c > hi || c[k].c < lo) && n) return null; // すでに抜けた日は入らない（後で計算するので近似）
+        }
+        if (n < 2) return null;
+        if (c[i].c > hi && c[i - 1].c <= hi) return 'long';
+        if (c[i].c < lo && c[i - 1].c >= lo) return 'short';
+        return null;
+      } },
+    { id: 'rsi_div', name: 'RSIの逆行（ダイバージェンス）', source: '値は24本の安値を更新したのに RSI(14) は直前の安値時より高い（売りの勢いが弱っている）→ 買い。高値側は逆。ブログ・業者の手作業の検証では好成績の報告もあるが、費用込み・期間外の検証は見当たらない（https://www.tradingheroes.com/?p=1019182 ほか）。利確 ATR×2・損切り ATR×1・24本',
+      exit: { type: 'atr', tp: 2, sl: 1, maxBars: 24 },
+      signal: (c, d, x, i) => {
+        if (i < 50 || isNaN(d.rsi[i])) return null;
+        if (c[i].l < x.ll24[i] && d.rsi[i] < 40) {
+          let k = -1, m = Infinity; for (let j = i - 24; j < i - 3; j++) if (c[j].l < m) { m = c[j].l; k = j; }
+          if (k > 0 && d.rsi[i] > d.rsi[k] + 3) return 'long';
+        }
+        if (c[i].h > x.hh24[i] && d.rsi[i] > 60) {
+          let k = -1, m = -Infinity; for (let j = i - 24; j < i - 3; j++) if (c[j].h > m) { m = c[j].h; k = j; }
+          if (k > 0 && d.rsi[i] < d.rsi[k] - 3) return 'short';
+        }
+        return null;
+      } },
+    { id: 'kelt_revert', name: 'ケルトナーチャネルの外からの戻り', source: 'ケルトナーチャネル（20EMA±2.5ATR）の外で終えたあと、内側へ戻った足で逆張りし、20EMAに届いたら手じまう（行き過ぎの戻りを狙う。抜けに乗る keltner_bo は不合格済み）。最初の損切り ATR×1.5',
+      exit: { type: 'rule', sl: 1.5, maxBars: 24, when: (c, d, x, j, dir) => (dir === 'long' ? c[j].c >= d.ema20[j] : c[j].c <= d.ema20[j]) },
+      signal: (c, d, x, i) => {
+        if (isNaN(d.atr[i - 1]) || isNaN(d.ema20[i - 1])) return null;
+        const up = (k) => d.ema20[k] + 2.5 * d.atr[k], dn = (k) => d.ema20[k] - 2.5 * d.atr[k];
+        if (c[i - 1].c > up(i - 1) && c[i].c <= up(i)) return 'short';
+        if (c[i - 1].c < dn(i - 1) && c[i].c >= dn(i)) return 'long';
+        return null;
+      } },
   ];
 
   // 月の最後の足か（次の足が別の月）。最後の足は判定しない
