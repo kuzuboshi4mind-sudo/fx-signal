@@ -7970,9 +7970,9 @@
  "lastEvalT": 1796101200000,
  "reportDay": "2026-12-01",
  "version": 1,
- "lastRun": 1796105220832,
+ "lastRun": 1796106120045,
  "lastBarT": 1796104800000,
- "price": 159.88721,
+ "price": 159.89289,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -8062,7 +8062,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1916,
+  "events": 1917,
   "win": [
    {
     "name": "陰の包み足",
@@ -8185,26 +8185,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
