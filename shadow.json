@@ -596,7 +596,25 @@
    ]
   },
   "vol": {
-   "open": [],
+   "open": [
+    {
+     "symbol": "USD/JPY",
+     "dir": "long",
+     "name": "ボラティリティ・ブレイクアウト",
+     "openT": 1796108820257,
+     "entry": 159.98976,
+     "sl": 159.82797600776144,
+     "tp": 170.77535948257068,
+     "riskFrac": 1,
+     "leverage": 9.9,
+     "oanda": {
+      "bid": 159.95,
+      "ask": 159.958,
+      "spread": 0.8,
+      "gap": -3.2
+     }
+    }
+   ],
    "closed": [
     {
      "symbol": "USD/JPY",

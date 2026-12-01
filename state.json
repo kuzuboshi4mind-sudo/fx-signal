@@ -556,6 +556,22 @@
  },
  "log": [
   {
+   "t": 1796104800000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 159.98476,
+   "sl": 159.87690400517428,
+   "tp": 160.20047198965142,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796101200000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -7967,12 +7983,12 @@
    ]
   }
  ],
- "lastEvalT": 1796101200000,
+ "lastEvalT": 1796104800000,
  "reportDay": "2026-12-01",
  "version": 1,
- "lastRun": 1796107920140,
- "lastBarT": 1796104800000,
- "price": 159.96148,
+ "lastRun": 1796108820257,
+ "lastBarT": 1796108400000,
+ "price": 159.98476,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -8070,7 +8086,7 @@
     "key": "against|range",
     "n": 54,
     "winRate": 0.4444444444444444,
-    "avgR": 0.3123886869578815
+    "avgR": 0.3123886869550625
    },
    {
     "name": "ボリバン下限から回帰",
@@ -8086,7 +8102,7 @@
     "key": "against|range",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.2136570493325206
+    "avgR": 0.21365704933110669
    },
    {
     "name": "陰の包み足",
@@ -8102,7 +8118,7 @@
     "key": "with|trend",
     "n": 23,
     "winRate": 0.34782608695652173,
-    "avgR": 0.02096330104704111
+    "avgR": 0.020963301047039255
    }
   ]
  },
@@ -8185,7 +8201,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -9176,7 +9202,21 @@
   "start": 100000,
   "balance": 101788.24862786624,
   "startT": 1792033735611,
-  "positions": [],
+  "positions": [
+   {
+    "key": "vol_breakout",
+    "dir": "long",
+    "pattern": "vol_breakout",
+    "name": "ボラティリティ・ブレイクアウト",
+    "units": 12000,
+    "entry": 159.98976,
+    "sl": 159.82797600776144,
+    "tp": 170.77535948257068,
+    "barT": 1796108400000,
+    "openT": 1796108820257,
+    "deadline": 1796137620257
+   }
+  ],
   "trades": [
    {
     "key": "vol_breakout",
@@ -9420,7 +9460,7 @@
   "strategies": [
    "vol_breakout"
   ],
-  "equity": 101788.24862786624
+  "equity": 101728.2486278663
  },
  "newsfree": {
   "start": 100000,
