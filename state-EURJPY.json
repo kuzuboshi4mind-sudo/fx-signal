@@ -563,7 +563,7 @@
    "entry": 174.73443,
    "sl": 174.5063382707611,
    "tp": 175.1906134584778,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8729,14 +8729,14 @@
  },
  "reportDay": "2026-12-02",
  "skipReview": {
-  "n": 402,
-  "wouldLose": 269,
+  "n": 403,
+  "wouldLose": 270,
   "wouldWin": 133
  },
  "version": 1,
- "lastRun": 1796168221108,
+ "lastRun": 1796169121004,
  "lastBarT": 1796166000000,
- "price": 174.57828,
+ "price": 174.50813,
  "equity": 121148.28276501992,
  "unreal": 0,
  "config": {
@@ -8828,7 +8828,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1807,
+  "events": 1808,
   "win": [
    {
     "name": "陰の包み足",
