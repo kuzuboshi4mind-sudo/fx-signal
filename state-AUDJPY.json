@@ -8866,11 +8866,11 @@
   "wouldWin": 137
  },
  "version": 1,
- "lastRun": 1796162821277,
+ "lastRun": 1796163721930,
  "lastBarT": 1796162400000,
- "price": 106.55411,
- "equity": 109795.17214530379,
- "unreal": -78.00000000000296,
+ "price": 106.58874,
+ "equity": 109344.9821453037,
+ "unreal": -528.1900000000945,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -9122,14 +9122,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI買われすぎ反落",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9430,6 +9423,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 117307.26516927456
+  "equity": 116822.44516927445
  }
 }
