@@ -556,6 +556,22 @@
  },
  "log": [
   {
+   "t": 1796148000000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 160.82687,
+   "sl": 160.68143755846276,
+   "tp": 161.11773488307455,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796144400000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -563,7 +579,7 @@
    "entry": 160.57422,
    "sl": 160.4391096783445,
    "tp": 160.84444064331103,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8078,12 +8094,12 @@
    ]
   }
  ],
- "lastEvalT": 1796144400000,
+ "lastEvalT": 1796148000000,
  "reportDay": "2026-12-02",
  "version": 1,
- "lastRun": 1796151120973,
- "lastBarT": 1796148000000,
- "price": 160.78858,
+ "lastRun": 1796152020761,
+ "lastBarT": 1796151600000,
+ "price": 160.82687,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -8181,7 +8197,7 @@
     "key": "against|range",
     "n": 53,
     "winRate": 0.4528301886792453,
-    "avgR": 0.33751975442422244
+    "avgR": 0.33751975442486304
    },
    {
     "name": "ボリバン下限から回帰",
@@ -8197,7 +8213,7 @@
     "key": "against|range",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21365704933132512
+    "avgR": 0.2136570493366051
    },
    {
     "name": "陰の包み足",
@@ -8213,7 +8229,7 @@
     "key": "with|trend",
     "n": 23,
     "winRate": 0.34782608695652173,
-    "avgR": 0.020963301047039563
+    "avgR": 0.020963301047046516
    }
   ]
  },
@@ -8296,7 +8312,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -9279,9 +9305,9 @@
   "equity": 106576.3247340755
  },
  "skipReview": {
-  "n": 395,
+  "n": 396,
   "wouldLose": 276,
-  "wouldWin": 119
+  "wouldWin": 120
  },
  "latest": {
   "start": 100000,
