@@ -556,6 +556,22 @@
  },
  "log": [
   {
+   "t": 1796151600000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 160.79231,
+   "sl": 160.65001701857253,
+   "tp": 161.0768959628549,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796148000000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -8094,12 +8110,12 @@
    ]
   }
  ],
- "lastEvalT": 1796148000000,
+ "lastEvalT": 1796151600000,
  "reportDay": "2026-12-02",
  "version": 1,
- "lastRun": 1796154720789,
- "lastBarT": 1796151600000,
- "price": 160.89847,
+ "lastRun": 1796155621016,
+ "lastBarT": 1796155200000,
+ "price": 160.79231,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -8184,7 +8200,9 @@
    "maxAgeMin": 30,
    "maxOpen": 2,
    "note": "段階2（2026-11-19 ユーザー了承）：1回のリスク0.5%（口座の時価×0.5%÷損切り幅、レバレッジ10倍まで）。riskPct を消すと段階1（units 通貨固定）に戻る。実際に送るのは GitHub Secrets の OANDA_LIVE が yes のときだけ",
-   "riskPct": 0.5
+   "riskPct": 0.5,
+   "stopBelow": 0.95,
+   "stopNote": "停止ライン（2026-12-01 ユーザー了承）：口座の資産（nav.json の NAV÷基準額）が元手の95%を下回ったら新規注文を止めてユーザーに相談。再開は stopBelow を消すか下げる"
   }
  },
  "learned": {
@@ -8197,7 +8215,7 @@
     "key": "against|range",
     "n": 53,
     "winRate": 0.4528301886792453,
-    "avgR": 0.33751975442486304
+    "avgR": 0.33751975442471177
    },
    {
     "name": "ボリバン下限から回帰",
@@ -8213,7 +8231,7 @@
     "key": "against|range",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.2136570493366051
+    "avgR": 0.2136570493353582
    },
    {
     "name": "陰の包み足",
@@ -8229,7 +8247,7 @@
     "key": "with|trend",
     "n": 23,
     "winRate": 0.34782608695652173,
-    "avgR": 0.020963301047046516
+    "avgR": 0.020963301047044816
    }
   ]
  },
@@ -8312,7 +8330,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
