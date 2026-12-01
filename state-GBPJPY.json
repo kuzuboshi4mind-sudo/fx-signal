@@ -627,7 +627,7 @@
    "entry": 208.91988,
    "sl": 208.71984815524212,
    "tp": 209.31994368951575,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -658,7 +658,7 @@
    "entry": 209.00551,
    "sl": 208.8068720025293,
    "tp": 209.40278599494135,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -674,7 +674,7 @@
    "entry": 208.88573,
    "sl": 208.6903206181085,
    "tp": 209.27654876378298,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -690,7 +690,7 @@
    "entry": 208.93364,
    "sl": 208.7387760502707,
    "tp": 209.32336789945862,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -7648,7 +7648,7 @@
    ]
   }
  ],
- "lastEvalT": 1796122800000,
+ "lastEvalT": 1796126400000,
  "adaptive": {
   "start": 100000,
   "balance": 88633.05267599197,
@@ -8802,14 +8802,14 @@
  },
  "reportDay": "2026-12-01",
  "skipReview": {
-  "n": 369,
-  "wouldLose": 247,
+  "n": 373,
+  "wouldLose": 251,
   "wouldWin": 122
  },
  "version": 1,
- "lastRun": 1796129522011,
- "lastBarT": 1796126400000,
- "price": 208.88592,
+ "lastRun": 1796130421544,
+ "lastBarT": 1796130000000,
+ "price": 208.67953,
  "equity": 98401.2835940627,
  "unreal": 0,
  "config": {
@@ -8899,7 +8899,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1789,
+  "events": 1792,
   "win": [
    {
     "name": "陰の包み足",
@@ -8931,7 +8931,7 @@
     "key": "against|trend",
     "n": 26,
     "winRate": 0.5,
-    "avgR": 0.47451486416321664
+    "avgR": 0.4745148641633086
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -8939,7 +8939,7 @@
     "key": "against|range",
     "n": 21,
     "winRate": 0.47619047619047616,
-    "avgR": 0.3997837509561335
+    "avgR": 0.39978375095617597
    },
    {
     "name": "陰の包み足",
@@ -8947,7 +8947,7 @@
     "key": "*",
     "n": 133,
     "winRate": 0.42105263157894735,
-    "avgR": 0.2545763372366176
+    "avgR": 0.254576337237433
    },
    {
     "name": "RSI買われすぎ反落",
@@ -8955,7 +8955,7 @@
     "key": "*",
     "n": 44,
     "winRate": 0.4090909090909091,
-    "avgR": 0.2225728633294964
+    "avgR": 0.22257286333088963
    },
    {
     "name": "RSI売られすぎ反発",
@@ -8963,7 +8963,7 @@
     "key": "against|trend",
     "n": 40,
     "winRate": 0.375,
-    "avgR": 0.19663238882358391
+    "avgR": 0.19663238882358414
    }
   ]
  },
@@ -9059,7 +9059,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100009.00000000001
+  "equity": 99802.61000000002
  },
  "newsfree": {
   "start": 100000,
