@@ -66,3 +66,11 @@ test('口座全体の損失上限（navGuard）を超えたら新規を見送る
   f = fakes(); ev = await step({ book: {}, shadow, cfg, now: NOW, ...f, navPoints: pts });
   assert.strictEqual(ev[0].type, 'open');
 });
+
+test('停止ライン（stopBelow）：資産の比率が下回ったら新規を見送る。上なら今まで通り', async () => {
+  const shadow = { accounts: { normal: { open: [sp()], closed: [] } } };
+  let f = fakes(); let ev = await step({ book: {}, shadow, cfg: { ...cfg, stopBelow: 0.95 }, now: NOW, ...f, navPoints: [{ t: NOW - 60e3, i: 0.949 }] });
+  assert.strictEqual(ev[0].type, 'skip'); assert.match(ev[0].reason, /停止ライン/); assert.strictEqual(f.calls.length, 0);
+  f = fakes(); ev = await step({ book: {}, shadow, cfg: { ...cfg, stopBelow: 0.95 }, now: NOW, ...f, navPoints: [{ t: NOW - 60e3, i: 0.97 }] });
+  assert.strictEqual(ev[0].type, 'open');
+});

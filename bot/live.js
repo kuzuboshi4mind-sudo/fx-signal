@@ -47,7 +47,10 @@ async function step({ book, shadow, cfg, now, ro, tr, navPoints }) {
     return Math.max(0, u);
   };
   // 口座全体の損失上限（cfg.navGuard があるときだけ）：試し運転の守りとは別に、実際の口座の資産で新規を止める
-  const stop = cfg.navGuard ? navGuard(navPoints, now, cfg.navGuard) : null;
+  let stop = cfg.navGuard ? navGuard(navPoints, now, cfg.navGuard) : null;
+  // 停止ライン（2026-12-01 ユーザー了承：元手から −5%）：最新の資産の比率（NAV÷基準額）が cfg.stopBelow を下回ったら新規を止める。持っているポジションは損切り・利確に任せる
+  const lastNav = navPoints && navPoints.length ? navPoints[navPoints.length - 1].i : null;
+  if (!stop && cfg.stopBelow && lastNav != null && lastNav < cfg.stopBelow) stop = `口座の資産が元手の${(lastNav * 100).toFixed(1)}%（停止ライン ${(cfg.stopBelow * 100).toFixed(0)}%）。新規を止めています。ユーザーに相談`;
   for (const p of S.open) {
     if (book.seen.includes(key(p))) continue;
     book.seen.push(key(p));
