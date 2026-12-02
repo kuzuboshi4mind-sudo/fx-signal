@@ -556,6 +556,54 @@
  },
  "log": [
   {
+   "t": 1796202000000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 161.40398,
+   "sl": 161.24478703102045,
+   "tp": 161.72236593795907,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796202000000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 161.40398,
+   "sl": 161.24478703102045,
+   "tp": 161.72236593795907,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796202000000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 161.40398,
+   "sl": 161.24478703102045,
+   "tp": 161.72236593795907,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796198400000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -8189,12 +8237,12 @@
    ]
   }
  ],
- "lastEvalT": 1796198400000,
+ "lastEvalT": 1796202000000,
  "reportDay": "2026-12-02",
  "version": 1,
- "lastRun": 1796205120245,
- "lastBarT": 1796202000000,
- "price": 161.25239,
+ "lastRun": 1796206020586,
+ "lastBarT": 1796205600000,
+ "price": 161.40398,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -8286,7 +8334,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1917,
+  "events": 1918,
   "win": [
    {
     "name": "陰の包み足",
@@ -8294,7 +8342,7 @@
     "key": "against|range",
     "n": 53,
     "winRate": 0.4528301886792453,
-    "avgR": 0.337519754414862
+    "avgR": 0.3375197544162951
    },
    {
     "name": "ボリバン下限から回帰",
@@ -8310,7 +8358,7 @@
     "key": "against|range",
     "n": 33,
     "winRate": 0.42424242424242425,
-    "avgR": 0.25102656248525745
+    "avgR": 0.2510265624855309
    },
    {
     "name": "ボリバン上限から回帰",
@@ -8318,7 +8366,7 @@
     "key": "against|range",
     "n": 64,
     "winRate": 0.390625,
-    "avgR": 0.16904105509065565
+    "avgR": 0.1690410550940281
    },
    {
     "name": "陰の包み足",
@@ -8334,7 +8382,7 @@
     "key": "with|trend",
     "n": 23,
     "winRate": 0.34782608695652173,
-    "avgR": 0.020963301046938543
+    "avgR": 0.02096330104695399
    }
   ]
  },
@@ -8417,7 +8465,35 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
