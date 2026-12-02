@@ -497,7 +497,7 @@
    "entry": 87.10588,
    "sl": 86.97481389989073,
    "tp": 87.36801220021852,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -514,7 +514,7 @@
    "entry": 87.08544,
    "sl": 86.95187804603619,
    "tp": 87.35256390792763,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8380,14 +8380,14 @@
  },
  "reportDay": "2026-12-02",
  "skipReview": {
-  "n": 405,
+  "n": 407,
   "wouldLose": 285,
-  "wouldWin": 120
+  "wouldWin": 122
  },
  "version": 1,
- "lastRun": 1796191623331,
+ "lastRun": 1796192522522,
  "lastBarT": 1796191200000,
- "price": 87.31588,
+ "price": 87.36534,
  "equity": 98758.66958325641,
  "unreal": 0,
  "config": {
@@ -8479,7 +8479,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1884,
+  "events": 1885,
   "win": [
    {
     "name": "20本安値ブレイク",
