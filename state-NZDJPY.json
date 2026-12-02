@@ -419,7 +419,7 @@
    "entry": 87.69703,
    "sl": 87.57326263749273,
    "tp": 87.94456472501453,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -431,7 +431,7 @@
    "entry": 87.69703,
    "sl": 87.57326263749273,
    "tp": 87.94456472501453,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8475,14 +8475,14 @@
  },
  "reportDay": "2026-12-02",
  "skipReview": {
-  "n": 410,
-  "wouldLose": 285,
+  "n": 411,
+  "wouldLose": 286,
   "wouldWin": 125
  },
  "version": 1,
- "lastRun": 1796215023176,
+ "lastRun": 1796215922719,
  "lastBarT": 1796212800000,
- "price": 87.6064,
+ "price": 87.5494,
  "equity": 98758.66958325641,
  "unreal": 0,
  "config": {
@@ -8619,6 +8619,13 @@
   ]
  },
  "review": {
+  "donchian_up": {
+   "n": 8,
+   "wins": 1,
+   "recentLosses": 5,
+   "streak": 7,
+   "suspended": true
+  },
   "ema_cross_up": {
    "n": 9,
    "wins": 2,
@@ -8638,13 +8645,6 @@
    "wins": 0,
    "recentLosses": 5,
    "streak": 5,
-   "suspended": true
-  },
-  "donchian_up": {
-   "n": 7,
-   "wins": 1,
-   "recentLosses": 5,
-   "streak": 6,
    "suspended": true
   },
   "donchian_dn": {
