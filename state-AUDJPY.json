@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 113828.07685787906,
+  "balance": 111587.56921064126,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": {
-   "dir": "long",
-   "pattern": "bb_break_up",
-   "name": "ボリバン上抜けブレイク",
-   "units": 13000,
-   "entry": 106.86166,
-   "sl": 106.68931325790479,
-   "tp": 107.18835348419044,
-   "barT": 1796202000000,
-   "openT": 1796202421783,
-   "deadline": 1796288821783
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "bb_break_up",
+    "name": "ボリバン上抜けブレイク",
+    "units": 13000,
+    "entry": 106.86166,
+    "sl": 106.68931325790479,
+    "tp": 107.18835348419044,
+    "barT": 1796202000000,
+    "openT": 1796202421783,
+    "deadline": 1796288821783,
+    "exit": 106.68931325790479,
+    "closeT": 1796252400000,
+    "reason": "sl",
+    "pnl": -2240.5076472377914
+   },
    {
     "dir": "short",
     "pattern": "rsi_fall",
@@ -780,7 +785,7 @@
    "entry": 106.85566,
    "sl": 106.68931325790479,
    "tp": 107.18835348419044,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -796,7 +801,7 @@
    "entry": 106.85566,
    "sl": 106.68931325790479,
    "tp": 107.18835348419044,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -813,7 +818,7 @@
    "entry": 106.85566,
    "sl": 106.68931325790479,
    "tp": 107.18835348419044,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -829,7 +834,7 @@
    "entry": 106.85566,
    "sl": 106.68931325790479,
    "tp": 107.18835348419044,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -9128,16 +9133,16 @@
  },
  "reportDay": "2026-12-03",
  "skipReview": {
-  "n": 408,
-  "wouldLose": 266,
+  "n": 411,
+  "wouldLose": 269,
   "wouldWin": 142
  },
  "version": 1,
- "lastRun": 1796254622062,
+ "lastRun": 1796255521916,
  "lastBarT": 1796252400000,
- "price": 106.7125,
- "equity": 111888.99685787913,
- "unreal": -1939.079999999933,
+ "price": 106.61623,
+ "equity": 111587.56921064126,
+ "unreal": 0,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -9227,7 +9232,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1925,
+  "events": 1927,
   "win": [
    {
     "name": "20本安値ブレイク",
@@ -9238,20 +9243,20 @@
     "avgR": 0.4749397993992617
    },
    {
+    "name": "RSI買われすぎ反落",
+    "dir": "short",
+    "key": "against|trend",
+    "n": 26,
+    "winRate": 0.46153846153846156,
+    "avgR": 0.3614879134605386
+   },
+   {
     "name": "ボリバン上抜けブレイク",
     "dir": "long",
     "key": "with|range",
     "n": 58,
     "winRate": 0.41379310344827586,
     "avgR": 0.29222665533277714
-   },
-   {
-    "name": "RSI買われすぎ反落",
-    "dir": "short",
-    "key": "against|trend",
-    "n": 25,
-    "winRate": 0.44,
-    "avgR": 0.296638881575955
    },
    {
     "name": "20本高値ブレイク",
@@ -9304,6 +9309,13 @@
   ]
  },
  "review": {
+  "bb_break_up": {
+   "n": 8,
+   "wins": 4,
+   "recentLosses": 4,
+   "streak": 2,
+   "suspended": true
+  },
   "rsi_fall": {
    "n": 2,
    "wins": 1,
@@ -9353,13 +9365,6 @@
    "streak": 4,
    "suspended": true
   },
-  "bb_break_up": {
-   "n": 7,
-   "wins": 4,
-   "recentLosses": 3,
-   "streak": 1,
-   "suspended": false
-  },
   "engulf_dn": {
    "n": 2,
    "wins": 0,
@@ -9401,22 +9406,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 121650.3933212787,
+  "balance": 119237.53893194569,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": {
-   "dir": "long",
-   "pattern": "bb_break_up",
-   "name": "ボリバン上抜けブレイク",
-   "units": 14000,
-   "entry": 106.86166,
-   "sl": 106.68931325790479,
-   "tp": 107.18835348419044,
-   "barT": 1796202000000,
-   "openT": 1796202421783,
-   "deadline": 1796288821783
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "bb_break_up",
+    "name": "ボリバン上抜けブレイク",
+    "units": 14000,
+    "entry": 106.86166,
+    "sl": 106.68931325790479,
+    "tp": 107.18835348419044,
+    "barT": 1796202000000,
+    "openT": 1796202421783,
+    "deadline": 1796288821783,
+    "exit": 106.68931325790479,
+    "closeT": 1796252400000,
+    "reason": "sl",
+    "pnl": -2412.854389333006
+   },
    {
     "dir": "short",
     "pattern": "rsi_fall",
@@ -9706,6 +9716,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 119562.15332127876
+  "equity": 119237.53893194569
  }
 }
