@@ -659,7 +659,7 @@
    "entry": 209.49506,
    "sl": 209.28264607285342,
    "tp": 209.91988785429314,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8962,14 +8962,14 @@
  },
  "reportDay": "2026-12-02",
  "skipReview": {
-  "n": 381,
+  "n": 382,
   "wouldLose": 256,
-  "wouldWin": 125
+  "wouldWin": 126
  },
  "version": 1,
- "lastRun": 1796202421209,
+ "lastRun": 1796203321792,
  "lastBarT": 1796202000000,
- "price": 209.76663,
+ "price": 209.89786,
  "equity": 98401.2835940627,
  "unreal": 0,
  "config": {
@@ -9061,7 +9061,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1794,
+  "events": 1795,
   "win": [
    {
     "name": "陰の包み足",
@@ -9195,26 +9195,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9248,7 +9229,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100889.71
+  "equity": 101020.94000000003
  },
  "newsfree": {
   "start": 100000,

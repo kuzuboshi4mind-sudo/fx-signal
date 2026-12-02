@@ -731,7 +731,7 @@
    "entry": 106.66252,
    "sl": 106.49631951804342,
    "tp": 106.99492096391317,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9018,16 +9018,16 @@
  },
  "reportDay": "2026-12-02",
  "skipReview": {
-  "n": 403,
+  "n": 404,
   "wouldLose": 262,
-  "wouldWin": 141
+  "wouldWin": 142
  },
  "version": 1,
- "lastRun": 1796202421783,
+ "lastRun": 1796203322413,
  "lastBarT": 1796202000000,
- "price": 106.85566,
- "equity": 113750.07685787906,
- "unreal": -78.00000000000296,
+ "price": 106.95201,
+ "equity": 115002.62685787908,
+ "unreal": 1174.5500000000106,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -9279,42 +9279,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9631,6 +9596,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 121566.3933212787
+  "equity": 122915.2933212787
  }
 }
