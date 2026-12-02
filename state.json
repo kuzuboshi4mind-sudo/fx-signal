@@ -8176,9 +8176,9 @@
  "lastEvalT": 1796184000000,
  "reportDay": "2026-12-02",
  "version": 1,
- "lastRun": 1796188020457,
+ "lastRun": 1796188920939,
  "lastBarT": 1796187600000,
- "price": 160.61072,
+ "price": 160.66008,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -8270,7 +8270,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1916,
+  "events": 1918,
   "win": [
    {
     "name": "陰の包み足",
@@ -8401,25 +8401,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI買われすぎ反落",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
