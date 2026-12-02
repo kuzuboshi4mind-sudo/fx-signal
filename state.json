@@ -8240,9 +8240,9 @@
  "lastEvalT": 1796202000000,
  "reportDay": "2026-12-02",
  "version": 1,
- "lastRun": 1796206020586,
+ "lastRun": 1796206920532,
  "lastBarT": 1796205600000,
- "price": 161.40398,
+ "price": 161.37042,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -8465,35 +8465,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "直近の実績不振で一時停止",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
