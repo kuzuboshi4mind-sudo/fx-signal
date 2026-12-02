@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 98758.66958325641,
+  "balance": 102265.20100844523,
   "riskPct": 2,
   "startT": 1791967923493,
-  "pos": {
-   "dir": "short",
-   "pattern": "bb_revert_dn",
-   "name": "ボリバン上限から回帰",
-   "units": 14000,
-   "entry": 87.49018,
-   "sl": 87.63041326518531,
-   "tp": 87.23971346962936,
-   "barT": 1796216400000,
-   "openT": 1796216823618,
-   "deadline": 1796303223618
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "bb_revert_dn",
+    "name": "ボリバン上限から回帰",
+    "units": 14000,
+    "entry": 87.49018,
+    "sl": 87.63041326518531,
+    "tp": 87.23971346962936,
+    "barT": 1796216400000,
+    "openT": 1796216823618,
+    "deadline": 1796303223618,
+    "exit": 87.23971346962936,
+    "closeT": 1796227200000,
+    "reason": "tp",
+    "pnl": 3506.5314251888253
+   },
    {
     "dir": "short",
     "pattern": "bb_break_dn",
@@ -430,7 +435,7 @@
    "entry": 87.40643,
    "sl": 87.26957932746777,
    "tp": 87.68013134506448,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -461,7 +466,7 @@
    "entry": 87.50018,
    "sl": 87.63041326518531,
    "tp": 87.23971346962936,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -478,7 +483,7 @@
    "entry": 87.50018,
    "sl": 87.63041326518531,
    "tp": 87.23971346962936,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -490,7 +495,7 @@
    "entry": 87.50018,
    "sl": 87.63041326518531,
    "tp": 87.23971346962936,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8606,20 +8611,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96435.74805206903
+  "equity": 96697.10805206902
  },
  "reportDay": "2026-12-03",
  "skipReview": {
-  "n": 413,
-  "wouldLose": 288,
-  "wouldWin": 125
+  "n": 416,
+  "wouldLose": 289,
+  "wouldWin": 127
  },
  "version": 1,
- "lastRun": 1796227622162,
+ "lastRun": 1796228523518,
  "lastBarT": 1796227200000,
- "price": 87.3484,
- "equity": 100743.58958325637,
- "unreal": 1984.9199999999598,
+ "price": 87.26128,
+ "equity": 102265.20100844523,
+ "unreal": 0,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -8709,7 +8714,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1894,
+  "events": 1895,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -8754,6 +8759,13 @@
   ]
  },
  "review": {
+  "bb_revert_dn": {
+   "n": 1,
+   "wins": 1,
+   "recentLosses": 0,
+   "streak": 0,
+   "suspended": false
+  },
   "donchian_up": {
    "n": 8,
    "wins": 1,
@@ -8821,22 +8833,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 92049.22692525185,
+  "balance": 95305.29182007004,
   "riskPct": 2,
   "startT": 1793840367577,
-  "pos": {
-   "dir": "short",
-   "pattern": "bb_revert_dn",
-   "name": "ボリバン上限から回帰",
-   "units": 13000,
-   "entry": 87.49018,
-   "sl": 87.63041326518531,
-   "tp": 87.23971346962936,
-   "barT": 1796216400000,
-   "openT": 1796216823618,
-   "deadline": 1796303223618
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "bb_revert_dn",
+    "name": "ボリバン上限から回帰",
+    "units": 13000,
+    "entry": 87.49018,
+    "sl": 87.63041326518531,
+    "tp": 87.23971346962936,
+    "barT": 1796216400000,
+    "openT": 1796216823618,
+    "deadline": 1796303223618,
+    "exit": 87.23971346962936,
+    "closeT": 1796227200000,
+    "reason": "tp",
+    "pnl": 3256.064894818195
+   },
    {
     "dir": "short",
     "pattern": "bb_break_dn",
@@ -9030,6 +9047,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 93892.3669252518
+  "equity": 95305.29182007004
  }
 }
