@@ -731,7 +731,7 @@
    "entry": 107.04976,
    "sl": 106.87987945376874,
    "tp": 107.38952109246256,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9095,16 +9095,16 @@
  },
  "reportDay": "2026-12-02",
  "skipReview": {
-  "n": 406,
-  "wouldLose": 264,
+  "n": 407,
+  "wouldLose": 265,
   "wouldWin": 142
  },
  "version": 1,
- "lastRun": 1796216823114,
+ "lastRun": 1796217721804,
  "lastBarT": 1796216400000,
- "price": 106.92343,
- "equity": 114631.086857879,
- "unreal": 803.0099999999436,
+ "price": 106.7565,
+ "equity": 112460.99685787909,
+ "unreal": -1367.079999999973,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -9194,7 +9194,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1927,
+  "events": 1928,
   "win": [
    {
     "name": "20本安値ブレイク",
@@ -9356,23 +9356,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI買われすぎ反落",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9689,6 +9673,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 122515.17332127863
+  "equity": 120178.15332127872
  }
 }

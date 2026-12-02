@@ -563,7 +563,7 @@
    "entry": 161.38585,
    "sl": 161.54205322261228,
    "tp": 161.07344355477548,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -579,7 +579,7 @@
    "entry": 161.42713,
    "sl": 161.26714152880473,
    "tp": 161.7471069423906,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -595,7 +595,7 @@
    "entry": 161.40398,
    "sl": 161.24478703102045,
    "tp": 161.72236593795907,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -611,7 +611,7 @@
    "entry": 161.40398,
    "sl": 161.24478703102045,
    "tp": 161.72236593795907,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -628,7 +628,7 @@
    "entry": 161.40398,
    "sl": 161.24478703102045,
    "tp": 161.72236593795907,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8272,9 +8272,9 @@
  "lastEvalT": 1796212800000,
  "reportDay": "2026-12-02",
  "version": 1,
- "lastRun": 1796216820996,
+ "lastRun": 1796217720270,
  "lastBarT": 1796216400000,
- "price": 161.38585,
+ "price": 161.1123,
  "equity": 99776.95823114223,
  "unreal": 0,
  "config": {
@@ -8366,7 +8366,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1918,
+  "events": 1923,
   "win": [
    {
     "name": "陰の包み足",
@@ -8407,14 +8407,6 @@
     "n": 26,
     "winRate": 0.38461538461538464,
     "avgR": 0.1435117199579543
-   },
-   {
-    "name": "ボリバン上抜けブレイク",
-    "dir": "long",
-    "key": "with|trend",
-    "n": 23,
-    "winRate": 0.34782608695652173,
-    "avgR": 0.020963301046997552
    }
   ]
  },
@@ -8497,17 +8489,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -9490,9 +9472,9 @@
   "equity": 106576.3247340755
  },
  "skipReview": {
-  "n": 403,
-  "wouldLose": 281,
-  "wouldWin": 122
+  "n": 408,
+  "wouldLose": 285,
+  "wouldWin": 123
  },
  "latest": {
   "start": 100000,

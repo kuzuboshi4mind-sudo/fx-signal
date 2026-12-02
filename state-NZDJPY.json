@@ -7975,22 +7975,10 @@
  "lastEvalT": 1796212800000,
  "adaptive": {
   "start": 100000,
-  "balance": 97401.33805206906,
+  "balance": 96291.65805206903,
   "startT": 1791967923493,
-  "positions": [
-   {
-    "key": "rsi_fall|long|3|1",
-    "dir": "long",
-    "pattern": "rsi_fall",
-    "name": "RSI買われすぎ反落（逆向き）",
-    "units": 4000,
-    "entry": 87.51018,
-    "sl": 87.3799467348147,
-    "tp": 87.90087979555595,
-    "barT": 1796216400000,
-    "openT": 1796216823618,
-    "deadline": 1796303223618
-   },
+  "positions": [],
+  "trades": [
    {
     "key": "rsi_fall|long|2|1",
     "dir": "long",
@@ -8002,10 +7990,29 @@
     "tp": 87.77064653037064,
     "barT": 1796216400000,
     "openT": 1796216823618,
-    "deadline": 1796303223618
-   }
-  ],
-  "trades": [
+    "deadline": 1796303223618,
+    "exit": 87.37147,
+    "closeT": 1796217722303,
+    "reason": "sl",
+    "pnl": -554.8400000000129
+   },
+   {
+    "key": "rsi_fall|long|3|1",
+    "dir": "long",
+    "pattern": "rsi_fall",
+    "name": "RSI買われすぎ反落（逆向き）",
+    "units": 4000,
+    "entry": 87.51018,
+    "sl": 87.3799467348147,
+    "tp": 87.90087979555595,
+    "barT": 1796216400000,
+    "openT": 1796216823618,
+    "deadline": 1796303223618,
+    "exit": 87.37147,
+    "closeT": 1796217722303,
+    "reason": "sl",
+    "pnl": -554.8400000000129
+   },
    {
     "key": "ema_cross_up|long|2|1.5",
     "dir": "long",
@@ -8554,7 +8561,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 97321.33805206901
+  "equity": 96291.65805206903
  },
  "reportDay": "2026-12-02",
  "skipReview": {
@@ -8563,11 +8570,11 @@
   "wouldWin": 125
  },
  "version": 1,
- "lastRun": 1796216823618,
+ "lastRun": 1796217722303,
  "lastBarT": 1796216400000,
- "price": 87.50018,
- "equity": 98618.66958325634,
- "unreal": -140.00000000007162,
+ "price": 87.37147,
+ "equity": 100420.60958325632,
+ "unreal": 1661.9399999999018,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -8657,7 +8664,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1890,
+  "events": 1892,
   "win": [
    {
     "name": "20本安値ブレイク",
@@ -8745,33 +8752,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI買われすぎ反落",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "直近の実績不振で一時停止",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9004,6 +8985,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 91919.22692525177
+  "equity": 93592.45692525175
  }
 }
