@@ -6,7 +6,18 @@
   "balance": 113828.07685787906,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "units": 13000,
+   "entry": 106.86166,
+   "sl": 106.68931325790479,
+   "tp": 107.18835348419044,
+   "barT": 1796202000000,
+   "openT": 1796202421783,
+   "deadline": 1796288821783
+  },
   "trades": [
    {
     "dir": "short",
@@ -652,6 +663,67 @@
  },
  "log": [
   {
+   "t": 1796198400000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 106.85566,
+   "sl": 106.68931325790479,
+   "tp": 107.18835348419044,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796198400000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 106.85566,
+   "sl": 106.68931325790479,
+   "tp": 107.18835348419044,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796198400000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 106.85566,
+   "sl": 106.68931325790479,
+   "tp": 107.18835348419044,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796198400000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 106.85566,
+   "sl": 106.68931325790479,
+   "tp": 107.18835348419044,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1796191200000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -675,7 +747,7 @@
    "entry": 106.51117,
    "sl": 106.34493157374199,
    "tp": 106.84364685251604,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8472,7 +8544,7 @@
    ]
   }
  ],
- "lastEvalT": 1796194800000,
+ "lastEvalT": 1796198400000,
  "adaptive": {
   "start": 100000,
   "balance": 88437.03811994324,
@@ -8946,16 +9018,16 @@
  },
  "reportDay": "2026-12-02",
  "skipReview": {
-  "n": 402,
+  "n": 403,
   "wouldLose": 262,
-  "wouldWin": 140
+  "wouldWin": 141
  },
  "version": 1,
- "lastRun": 1796201521878,
- "lastBarT": 1796198400000,
- "price": 106.79322,
- "equity": 113828.07685787906,
- "unreal": 0,
+ "lastRun": 1796202421783,
+ "lastBarT": 1796202000000,
+ "price": 106.85566,
+ "equity": 113750.07685787906,
+ "unreal": -78.00000000000296,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -9045,7 +9117,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1923,
+  "events": 1924,
   "win": [
    {
     "name": "20本安値ブレイク",
@@ -9053,7 +9125,7 @@
     "key": "against|range",
     "n": 22,
     "winRate": 0.5,
-    "avgR": 0.4749397993992155
+    "avgR": 0.4749397993992192
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -9061,7 +9133,7 @@
     "key": "with|range",
     "n": 57,
     "winRate": 0.40350877192982454,
-    "avgR": 0.26258211626789024
+    "avgR": 0.26258211626837824
    },
    {
     "name": "RSI買われすぎ反落",
@@ -9085,7 +9157,7 @@
     "key": "against|trend",
     "n": 49,
     "winRate": 0.3877551020408163,
-    "avgR": 0.22543144290202
+    "avgR": 0.22543144290322137
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -9093,15 +9165,15 @@
     "key": "*",
     "n": 28,
     "winRate": 0.39285714285714285,
-    "avgR": 0.24357210072111862
+    "avgR": 0.24357210072222485
    },
    {
     "name": "陰の包み足",
     "dir": "short",
     "key": "against|range",
-    "n": 34,
-    "winRate": 0.4117647058823529,
-    "avgR": 0.20995783643587226
+    "n": 33,
+    "winRate": 0.3939393939393939,
+    "avgR": 0.15624324822091856
    },
    {
     "name": "20本安値ブレイク",
@@ -9117,7 +9189,7 @@
     "key": "*",
     "n": 175,
     "winRate": 0.37714285714285717,
-    "avgR": 0.11776680194625411
+    "avgR": 0.11776680194637651
    }
   ]
  },
@@ -9207,7 +9279,42 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9222,7 +9329,18 @@
   "balance": 121650.3933212787,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "units": 14000,
+   "entry": 106.86166,
+   "sl": 106.68931325790479,
+   "tp": 107.18835348419044,
+   "barT": 1796202000000,
+   "openT": 1796202421783,
+   "deadline": 1796288821783
+  },
   "trades": [
    {
     "dir": "short",
@@ -9513,6 +9631,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 121650.3933212787
+  "equity": 121566.3933212787
  }
 }
