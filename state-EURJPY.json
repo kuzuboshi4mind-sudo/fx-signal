@@ -614,7 +614,7 @@
    "entry": 175.27736,
    "sl": 175.4861484732565,
    "tp": 174.85978305348695,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8884,20 +8884,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 110788.05879359358
+  "equity": 110763.48879359354
  },
  "reportDay": "2026-12-02",
  "skipReview": {
-  "n": 410,
+  "n": 411,
   "wouldLose": 274,
-  "wouldWin": 136
+  "wouldWin": 137
  },
  "version": 1,
- "lastRun": 1796220420890,
+ "lastRun": 1796221321152,
  "lastBarT": 1796220000000,
- "price": 174.91108,
- "equity": 124314.88276502005,
- "unreal": 3166.6000000001304,
+ "price": 174.91927,
+ "equity": 124232.98276501991,
+ "unreal": 3084.699999999998,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -8987,8 +8987,16 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1807,
+  "events": 1809,
   "win": [
+   {
+    "name": "RSI買われすぎ反落",
+    "dir": "short",
+    "key": "against|trend",
+    "n": 26,
+    "winRate": 0.46153846153846156,
+    "avgR": 0.4337156449791552
+   },
    {
     "name": "陰の包み足",
     "dir": "short",
@@ -8998,20 +9006,12 @@
     "avgR": 0.34253715904113125
    },
    {
-    "name": "RSI買われすぎ反落",
-    "dir": "short",
-    "key": "against|trend",
-    "n": 25,
-    "winRate": 0.44,
-    "avgR": 0.37160888122834707
-   },
-   {
     "name": "ボリバン上限から回帰",
     "dir": "short",
     "key": "against|trend",
-    "n": 23,
-    "winRate": 0.391304347826087,
-    "avgR": 0.3141611447476974
+    "n": 24,
+    "winRate": 0.4166666666666667,
+    "avgR": 0.38383712783109997
    },
    {
     "name": "MACD買いクロス",
@@ -9533,6 +9533,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 110365.72861249546
+  "equity": 110292.01861249533
  }
 }
