@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 121148.28276501992,
+  "balance": 125495.10235485154,
   "riskPct": 2,
   "startT": 1791953874927,
-  "pos": {
-   "dir": "short",
-   "pattern": "rsi_fall",
-   "name": "RSI買われすぎ反落",
-   "units": 10000,
-   "entry": 175.22774,
-   "sl": 175.4540809794916,
-   "tp": 174.79305804101685,
-   "barT": 1796216400000,
-   "openT": 1796216821554,
-   "deadline": 1796303221554
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "rsi_fall",
+    "name": "RSI買われすぎ反落",
+    "units": 10000,
+    "entry": 175.22774,
+    "sl": 175.4540809794916,
+    "tp": 174.79305804101685,
+    "barT": 1796216400000,
+    "openT": 1796216821554,
+    "deadline": 1796303221554,
+    "exit": 174.79305804101685,
+    "closeT": 1796220000000,
+    "reason": "tp",
+    "pnl": 4346.819589831625
+   },
    {
     "dir": "short",
     "pattern": "engulf_dn",
@@ -574,7 +579,7 @@
    "entry": 175.23374,
    "sl": 175.4540809794916,
    "tp": 174.79305804101685,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -586,7 +591,7 @@
    "entry": 175.23374,
    "sl": 175.4540809794916,
    "tp": 174.79305804101685,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -8097,9 +8102,10 @@
  "lastEvalT": 1796216400000,
  "adaptive": {
   "start": 100000,
-  "balance": 109707.21879359361,
+  "balance": 111586.31505290224,
   "startT": 1791953874927,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "rsi_fall|short|3|1",
     "dir": "short",
@@ -8111,10 +8117,12 @@
     "tp": 174.64499458023045,
     "barT": 1796209200000,
     "openT": 1796209621528,
-    "deadline": 1796296021528
-   }
-  ],
-  "trades": [
+    "deadline": 1796296021528,
+    "exit": 174.64499458023045,
+    "closeT": 1796220000000,
+    "reason": "tp",
+    "pnl": 1879.096259308625
+   },
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -8884,7 +8892,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 110808.72879359357
+  "equity": 111586.31505290224
  },
  "reportDay": "2026-12-02",
  "skipReview": {
@@ -8893,11 +8901,11 @@
   "wouldWin": 137
  },
  "version": 1,
- "lastRun": 1796222220785,
+ "lastRun": 1796223121136,
  "lastBarT": 1796220000000,
- "price": 174.90419,
- "equity": 124383.78276502003,
- "unreal": 3235.5000000001155,
+ "price": 174.68303,
+ "equity": 125495.10235485154,
+ "unreal": 0,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -9072,6 +9080,20 @@
   ]
  },
  "review": {
+  "bb_revert_dn": {
+   "n": 4,
+   "wins": 3,
+   "recentLosses": 1,
+   "streak": 0,
+   "suspended": false
+  },
+  "rsi_fall": {
+   "n": 1,
+   "wins": 1,
+   "recentLosses": 0,
+   "streak": 0,
+   "suspended": false
+  },
   "engulf_dn": {
    "n": 14,
    "wins": 8,
@@ -9105,13 +9127,6 @@
    "wins": 2,
    "recentLosses": 2,
    "streak": 1,
-   "suspended": false
-  },
-  "bb_revert_dn": {
-   "n": 3,
-   "wins": 2,
-   "recentLosses": 1,
-   "streak": 0,
    "suspended": false
   },
   "bb_revert_up": {
@@ -9148,22 +9163,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 107515.78861249534,
+  "balance": 111427.9262433438,
   "riskPct": 2,
   "startT": 1793840366495,
-  "pos": {
-   "dir": "short",
-   "pattern": "rsi_fall",
-   "name": "RSI買われすぎ反落",
-   "units": 9000,
-   "entry": 175.22774,
-   "sl": 175.4540809794916,
-   "tp": 174.79305804101685,
-   "barT": 1796216400000,
-   "openT": 1796216821554,
-   "deadline": 1796303221554
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "rsi_fall",
+    "name": "RSI買われすぎ反落",
+    "units": 9000,
+    "entry": 175.22774,
+    "sl": 175.4540809794916,
+    "tp": 174.79305804101685,
+    "barT": 1796216400000,
+    "openT": 1796216821554,
+    "deadline": 1796303221554,
+    "exit": 174.79305804101685,
+    "closeT": 1796220000000,
+    "reason": "tp",
+    "pnl": 3912.137630848463
+   },
    {
     "dir": "short",
     "pattern": "engulf_dn",
@@ -9533,6 +9553,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 110427.73861249544
+  "equity": 111427.9262433438
  }
 }
