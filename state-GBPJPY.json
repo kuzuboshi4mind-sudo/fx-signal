@@ -9164,7 +9164,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88623.05267599199
+  "equity": 88518.882675992
  },
  "reportDay": "2026-12-03",
  "skipReview": {
@@ -9173,11 +9173,11 @@
   "wouldWin": 130
  },
  "version": 1,
- "lastRun": 1796278021072,
+ "lastRun": 1796278920871,
  "lastBarT": 1796277600000,
- "price": 208.62862,
- "equity": 101915.26934954501,
- "unreal": -79.99999999992724,
+ "price": 208.73279,
+ "equity": 102748.62934954486,
+ "unreal": 753.3599999999296,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -9401,22 +9401,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "デッドクロス(EMA20/50)",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9450,7 +9435,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99751.70000000003
+  "equity": 99855.87000000001
  },
  "newsfree": {
   "start": 100000,
@@ -9871,6 +9856,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 96118.98713251956
+  "equity": 96848.17713251944
  }
 }

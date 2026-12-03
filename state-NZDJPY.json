@@ -8783,9 +8783,9 @@
   "wouldWin": 130
  },
  "version": 1,
- "lastRun": 1796278021859,
+ "lastRun": 1796278921429,
  "lastBarT": 1796277600000,
- "price": 86.92036,
+ "price": 86.95958,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -8980,26 +8980,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "デッドクロス(EMA20/50)",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "RSI売られすぎ反発",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
