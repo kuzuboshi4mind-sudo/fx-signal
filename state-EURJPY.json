@@ -583,6 +583,35 @@
  },
  "log": [
   {
+   "t": 1796317200000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 173.84224,
+   "sl": 174.07589024435433,
+   "tp": 173.37493951129136,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
+   "t": 1796317200000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 173.84224,
+   "sl": 174.07589024435433,
+   "tp": 173.37493951129136,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796313600000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -8353,12 +8382,26 @@
    ]
   }
  ],
- "lastEvalT": 1796313600000,
+ "lastEvalT": 1796317200000,
  "adaptive": {
   "start": 100000,
   "balance": 113336.46255191878,
   "startT": 1791953874927,
-  "positions": [],
+  "positions": [
+   {
+    "key": "pullback_dn|long|3|1",
+    "dir": "long",
+    "pattern": "pullback_dn",
+    "name": "下降トレンドの戻り（逆向き）",
+    "units": 3000,
+    "entry": 173.84824,
+    "sl": 173.61458975564568,
+    "tp": 174.549190733063,
+    "barT": 1796320800000,
+    "openT": 1796321221566,
+    "deadline": 1796407621566
+   }
+  ],
   "trades": [
    {
     "key": "ema_cross_dn|short|3|1",
@@ -9163,7 +9206,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 113336.46255191878
+  "equity": 113318.46255191878
  },
  "reportDay": "2026-12-04",
  "skipReview": {
@@ -9172,11 +9215,11 @@
   "wouldWin": 141
  },
  "version": 1,
- "lastRun": 1796320321537,
- "lastBarT": 1796317200000,
- "price": 173.83125,
- "equity": 123691.50235485175,
- "unreal": -1803.5999999997898,
+ "lastRun": 1796321221566,
+ "lastBarT": 1796320800000,
+ "price": 173.84224,
+ "equity": 123801.40235485167,
+ "unreal": -1693.6999999998648,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -9265,7 +9308,7 @@
   }
  },
  "learned": {
-  "bars": 3572,
+  "bars": 3573,
   "events": 1816,
   "win": [
    {
@@ -9422,7 +9465,24 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9835,6 +9895,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 109804.68624334398
+  "equity": 109903.59624334391
  }
 }
