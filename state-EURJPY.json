@@ -590,7 +590,7 @@
    "entry": 173.84224,
    "sl": 174.07589024435433,
    "tp": 173.37493951129136,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -602,7 +602,7 @@
    "entry": 173.84224,
    "sl": 174.07589024435433,
    "tp": 173.37493951129136,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8382,7 +8382,7 @@
    ]
   }
  ],
- "lastEvalT": 1796328000000,
+ "lastEvalT": 1796331600000,
  "adaptive": {
   "start": 100000,
   "balance": 113336.46255191878,
@@ -9206,20 +9206,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 113907.42255191875
+  "equity": 113626.50255191876
  },
  "reportDay": "2026-12-04",
  "skipReview": {
-  "n": 423,
-  "wouldLose": 282,
+  "n": 424,
+  "wouldLose": 283,
   "wouldWin": 141
  },
  "version": 1,
- "lastRun": 1796334720753,
- "lastBarT": 1796331600000,
- "price": 174.03856,
- "equity": 125764.60235485154,
- "unreal": 269.49999999999363,
+ "lastRun": 1796335620668,
+ "lastBarT": 1796335200000,
+ "price": 173.94492,
+ "equity": 124828.2023548516,
+ "unreal": -666.8999999999414,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -9308,7 +9308,7 @@
   }
  },
  "learned": {
-  "bars": 3576,
+  "bars": 3577,
   "events": 1816,
   "win": [
    {
@@ -9394,6 +9394,13 @@
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 15,
+   "wins": 8,
+   "recentLosses": 3,
+   "streak": 1,
+   "suspended": false
+  },
   "bb_revert_dn": {
    "n": 4,
    "wins": 3,
@@ -9405,13 +9412,6 @@
    "n": 1,
    "wins": 1,
    "recentLosses": 0,
-   "streak": 0,
-   "suspended": false
-  },
-  "engulf_dn": {
-   "n": 14,
-   "wins": 8,
-   "recentLosses": 2,
    "streak": 0,
    "suspended": false
   },
@@ -9878,6 +9878,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 111670.47624334379
+  "equity": 110827.71624334385
  }
 }

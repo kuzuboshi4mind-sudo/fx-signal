@@ -684,6 +684,18 @@
  },
  "log": [
   {
+   "t": 1796331600000,
+   "pattern": "ema_cross_up",
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "entry": 106.55609,
+   "sl": 106.3856244848354,
+   "tp": 106.89702103032919,
+   "status": "open",
+   "shadow": true,
+   "skipped": false
+  },
+  {
    "t": 1796317200000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -8857,12 +8869,26 @@
    ]
   }
  ],
- "lastEvalT": 1796328000000,
+ "lastEvalT": 1796331600000,
  "adaptive": {
   "start": 100000,
   "balance": 87077.13811994328,
   "startT": 1791967922952,
-  "positions": [],
+  "positions": [
+   {
+    "key": "ema_cross_up|long|3|1",
+    "dir": "long",
+    "pattern": "ema_cross_up",
+    "name": "ゴールデンクロス(EMA20/50)",
+    "units": 3000,
+    "entry": 106.56209,
+    "sl": 106.3916244848354,
+    "tp": 107.07348654549378,
+    "barT": 1796335200000,
+    "openT": 1796335621407,
+    "deadline": 1796594821407
+   }
+  ],
   "trades": [
    {
     "key": "ema_cross_dn|short|2|1",
@@ -9361,7 +9387,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 87077.13811994328
+  "equity": 87059.13811994328
  },
  "reportDay": "2026-12-04",
  "skipReview": {
@@ -9370,9 +9396,9 @@
   "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796334721519,
- "lastBarT": 1796331600000,
- "price": 106.61117,
+ "lastRun": 1796335621407,
+ "lastBarT": 1796335200000,
+ "price": 106.55609,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9463,7 +9489,7 @@
   }
  },
  "learned": {
-  "bars": 3576,
+  "bars": 3577,
   "events": 1936,
   "win": [
    {
@@ -9626,7 +9652,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
