@@ -8005,7 +8005,7 @@
    ]
   }
  ],
- "lastEvalT": 1796281200000,
+ "lastEvalT": 1796284800000,
  "adaptive": {
   "start": 100000,
   "balance": 88633.05267599197,
@@ -9169,7 +9169,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 89000.082675992
+  "equity": 89028.67267599198
  },
  "reportDay": "2026-12-03",
  "skipReview": {
@@ -9178,9 +9178,9 @@
   "wouldWin": 131
  },
  "version": 1,
- "lastRun": 1796287921065,
- "lastBarT": 1796284800000,
- "price": 208.25159,
+ "lastRun": 1796288821153,
+ "lastBarT": 1796288400000,
+ "price": 208.223,
  "equity": 100046.5223754588,
  "unreal": 0,
  "config": {
@@ -9271,7 +9271,7 @@
   }
  },
  "learned": {
-  "bars": 3563,
+  "bars": 3564,
   "events": 1803,
   "win": [
    {
@@ -9440,7 +9440,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99374.67000000001
+  "equity": 99346.08000000003
  },
  "newsfree": {
   "start": 100000,
