@@ -8435,11 +8435,11 @@
  "lastEvalT": 1796288400000,
  "reportDay": "2026-12-03",
  "version": 1,
- "lastRun": 1796292420615,
+ "lastRun": 1796293320292,
  "lastBarT": 1796292000000,
- "price": 160.30765,
- "equity": 97766.1209366203,
- "unreal": -44.99999999995907,
+ "price": 160.46517,
+ "equity": 96348.44093662025,
+ "unreal": -1462.680000000006,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -8644,22 +8644,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -10172,6 +10157,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 98915.55843569344
+  "equity": 97497.87843569339
  }
 }
