@@ -9257,9 +9257,9 @@
   "wouldWin": 131
  },
  "version": 1,
- "lastRun": 1796304121569,
+ "lastRun": 1796305021514,
  "lastBarT": 1796302800000,
- "price": 208.05665,
+ "price": 207.99429,
  "equity": 98246.12406506909,
  "unreal": 0,
  "config": {
@@ -9351,7 +9351,7 @@
  },
  "learned": {
   "bars": 3568,
-  "events": 1805,
+  "events": 1807,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9421,9 +9421,9 @@
     "name": "RSI売られすぎ反発",
     "dir": "long",
     "key": "against|trend",
-    "n": 40,
-    "winRate": 0.375,
-    "avgR": 0.19663238882360018
+    "n": 41,
+    "winRate": 0.36585365853658536,
+    "avgR": 0.16702580779326318
    }
   ]
  },
@@ -9519,7 +9519,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99179.73000000001
+  "equity": 99117.37000000002
  },
  "newsfree": {
   "start": 100000,
