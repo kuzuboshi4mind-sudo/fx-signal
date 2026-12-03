@@ -6,7 +6,18 @@
   "balance": 100046.5223754588,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "units": 6000,
+   "entry": 208.37454,
+   "sl": 208.07447361493504,
+   "tp": 208.9446727701299,
+   "barT": 1796295600000,
+   "openT": 1796296021439,
+   "deadline": 1796382421439
+  },
   "trades": [
    {
     "dir": "long",
@@ -651,6 +662,34 @@
   ]
  },
  "log": [
+  {
+   "t": 1796292000000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 208.36454,
+   "sl": 208.07447361493504,
+   "tp": 208.9446727701299,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796292000000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 208.36454,
+   "sl": 208.07447361493504,
+   "tp": 208.9446727701299,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1796288400000,
    "pattern": "donchian_dn",
@@ -8037,7 +8076,7 @@
    ]
   }
  ],
- "lastEvalT": 1796288400000,
+ "lastEvalT": 1796292000000,
  "adaptive": {
   "start": 100000,
   "balance": 89100.23941951353,
@@ -9213,11 +9252,11 @@
   "wouldWin": 131
  },
  "version": 1,
- "lastRun": 1796295121184,
- "lastBarT": 1796292000000,
- "price": 208.27063,
- "equity": 100046.5223754588,
- "unreal": 0,
+ "lastRun": 1796296021439,
+ "lastBarT": 1796295600000,
+ "price": 208.36454,
+ "equity": 99986.52237545885,
+ "unreal": -59.99999999994543,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -9306,7 +9345,7 @@
   }
  },
  "learned": {
-  "bars": 3565,
+  "bars": 3566,
   "events": 1805,
   "win": [
    {
@@ -9441,7 +9480,23 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9475,14 +9530,25 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99393.71000000002
+  "equity": 99487.62000000002
  },
  "newsfree": {
   "start": 100000,
   "balance": 94483.83353019413,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "units": 6000,
+   "entry": 208.37454,
+   "sl": 208.07447361493504,
+   "tp": 208.9446727701299,
+   "barT": 1796295600000,
+   "openT": 1796296021439,
+   "deadline": 1796382421439
+  },
   "trades": [
    {
     "dir": "long",
@@ -9901,6 +9967,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 94483.83353019413
+  "equity": 94423.83353019418
  }
 }
