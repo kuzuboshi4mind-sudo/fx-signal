@@ -684,6 +684,22 @@
  },
  "log": [
   {
+   "t": 1796299200000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 106.05681,
+   "sl": 106.24893959545834,
+   "tp": 105.67255080908333,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796295600000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -8794,7 +8810,7 @@
    ]
   }
  ],
- "lastEvalT": 1796295600000,
+ "lastEvalT": 1796299200000,
  "adaptive": {
   "start": 100000,
   "balance": 88437.03811994324,
@@ -9273,9 +9289,9 @@
   "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796302321287,
- "lastBarT": 1796299200000,
- "price": 106.02734,
+ "lastRun": 1796303222643,
+ "lastBarT": 1796302800000,
+ "price": 106.05681,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9366,7 +9382,7 @@
   }
  },
  "learned": {
-  "bars": 3567,
+  "bars": 3568,
   "events": 1931,
   "win": [
    {
@@ -9529,7 +9545,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

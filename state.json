@@ -8432,14 +8432,14 @@
    ]
   }
  ],
- "lastEvalT": 1796295600000,
+ "lastEvalT": 1796299200000,
  "reportDay": "2026-12-03",
  "version": 1,
- "lastRun": 1796302320200,
- "lastBarT": 1796299200000,
- "price": 160.24685,
- "equity": 98313.3209366203,
- "unreal": 502.2000000000446,
+ "lastRun": 1796303221038,
+ "lastBarT": 1796302800000,
+ "price": 160.30147,
+ "equity": 97821.74093662029,
+ "unreal": 10.620000000045593,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -8528,7 +8528,7 @@
   }
  },
  "learned": {
-  "bars": 3567,
+  "bars": 3568,
   "events": 1916,
   "win": [
    {
@@ -9635,7 +9635,21 @@
   "start": 100000,
   "balance": 99351.64862786635,
   "startT": 1792033735611,
-  "positions": [],
+  "positions": [
+   {
+    "key": "vol_breakout",
+    "dir": "short",
+    "pattern": "vol_breakout",
+    "name": "ボラティリティ・ブレイクアウト",
+    "units": 6000,
+    "entry": 160.29647,
+    "sl": 160.59666551637585,
+    "tp": 140.28343557494418,
+    "barT": 1796302800000,
+    "openT": 1796303221038,
+    "deadline": 1796332021038
+   }
+  ],
   "trades": [
    {
     "key": "vol_breakout",
@@ -9896,7 +9910,7 @@
   "strategies": [
    "vol_breakout"
   ],
-  "equity": 99351.64862786635
+  "equity": 99321.64862786638
  },
  "newsfree": {
   "start": 100000,
@@ -10157,6 +10171,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 99462.75843569344
+  "equity": 98971.17843569344
  }
 }
