@@ -572,6 +572,36 @@
  },
  "log": [
   {
+   "t": 1796288400000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 173.7031,
+   "sl": 173.91562059985205,
+   "tp": 173.2780588002959,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1796288400000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 173.7031,
+   "sl": 173.91562059985205,
+   "tp": 173.2780588002959,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796266800000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -8190,12 +8220,13 @@
    ]
   }
  ],
- "lastEvalT": 1796284800000,
+ "lastEvalT": 1796288400000,
  "adaptive": {
   "start": 100000,
-  "balance": 111586.31505290224,
+  "balance": 113336.46255191878,
   "startT": 1791953874927,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "ema_cross_dn|short|3|1",
     "dir": "short",
@@ -8207,10 +8238,12 @@
     "tp": 173.6521575003278,
     "barT": 1796263200000,
     "openT": 1796263621318,
-    "deadline": 1796350021318
-   }
-  ],
-  "trades": [
+    "deadline": 1796350021318,
+    "exit": 173.6521575003278,
+    "closeT": 1796288400000,
+    "reason": "tp",
+    "pnl": 1750.147499016549
+   },
    {
     "key": "rsi_fall|short|3|1",
     "dir": "short",
@@ -8997,7 +9030,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 113037.77505290217
+  "equity": 113336.46255191878
  },
  "reportDay": "2026-12-03",
  "skipReview": {
@@ -9006,9 +9039,9 @@
   "wouldWin": 141
  },
  "version": 1,
- "lastRun": 1796291521320,
- "lastBarT": 1796288400000,
- "price": 173.75172,
+ "lastRun": 1796292421129,
+ "lastBarT": 1796292000000,
+ "price": 173.7031,
  "equity": 125495.10235485154,
  "unreal": 0,
  "config": {
@@ -9099,7 +9132,7 @@
   }
  },
  "learned": {
-  "bars": 3564,
+  "bars": 3565,
   "events": 1809,
   "win": [
    {
@@ -9256,7 +9289,24 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

@@ -3,7 +3,25 @@
  "startT": 1794521959845,
  "accounts": {
   "normal": {
-   "open": [],
+   "open": [
+    {
+     "symbol": "USD/JPY",
+     "dir": "short",
+     "name": "ボリバン下抜けブレイク",
+     "openT": 1796292420615,
+     "entry": 160.30265,
+     "sl": 160.50193461293742,
+     "tp": 159.91908077412515,
+     "riskFrac": 1,
+     "leverage": 4,
+     "oanda": {
+      "bid": 160.307,
+      "ask": 160.315,
+      "spread": 0.8,
+      "gap": 0.4
+     }
+    }
+   ],
    "closed": [
     {
      "symbol": "EUR/JPY",
