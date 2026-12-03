@@ -679,6 +679,18 @@
  },
  "log": [
   {
+   "t": 1796270400000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 106.42014,
+   "sl": 106.5707880551603,
+   "tp": 106.11884388967941,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1796263200000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -8682,7 +8694,7 @@
    ]
   }
  ],
- "lastEvalT": 1796266800000,
+ "lastEvalT": 1796270400000,
  "adaptive": {
   "start": 100000,
   "balance": 88437.03811994324,
@@ -9161,11 +9173,11 @@
   "wouldWin": 144
  },
  "version": 1,
- "lastRun": 1796273522063,
- "lastBarT": 1796270400000,
- "price": 106.46104,
- "equity": 112804.49921064124,
- "unreal": 1216.9299999999766,
+ "lastRun": 1796274421470,
+ "lastBarT": 1796274000000,
+ "price": 106.42014,
+ "equity": 113336.19921064115,
+ "unreal": 1748.6299999998919,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -9254,7 +9266,7 @@
   }
  },
  "learned": {
-  "bars": 3559,
+  "bars": 3560,
   "events": 1926,
   "win": [
    {
@@ -9417,7 +9429,14 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9750,6 +9769,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 120548.07893194567
+  "equity": 121120.67893194557
  }
 }

@@ -567,6 +567,22 @@
  },
  "log": [
   {
+   "t": 1796270400000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 160.87393,
+   "sl": 160.72019154032407,
+   "tp": 161.18140691935187,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796259600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -8373,14 +8389,14 @@
    ]
   }
  ],
- "lastEvalT": 1796266800000,
+ "lastEvalT": 1796270400000,
  "reportDay": "2026-12-03",
  "version": 1,
- "lastRun": 1796273520983,
- "lastBarT": 1796270400000,
- "price": 160.85485,
- "equity": 98862.7982311423,
- "unreal": -914.1599999999244,
+ "lastRun": 1796274420460,
+ "lastBarT": 1796274000000,
+ "price": 160.87393,
+ "equity": 98633.83823114228,
+ "unreal": -1143.1199999999535,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -8469,7 +8485,7 @@
   }
  },
  "learned": {
-  "bars": 3559,
+  "bars": 3560,
   "events": 1912,
   "win": [
    {
@@ -8593,7 +8609,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -10090,6 +10116,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 100012.23573021544
+  "equity": 99783.27573021542
  }
 }
