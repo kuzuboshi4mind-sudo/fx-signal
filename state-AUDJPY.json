@@ -684,6 +684,57 @@
  },
  "log": [
   {
+   "t": 1796295600000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 106.11036,
+   "sl": 106.29910648741667,
+   "tp": 105.73286702516667,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796295600000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 106.11036,
+   "sl": 106.29910648741667,
+   "tp": 105.73286702516667,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796295600000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 106.11036,
+   "sl": 106.29910648741667,
+   "tp": 105.73286702516667,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796292000000,
    "pattern": "bb_revert_up",
    "name": "ボリバン下限から回帰",
@@ -8743,7 +8794,7 @@
    ]
   }
  ],
- "lastEvalT": 1796292000000,
+ "lastEvalT": 1796295600000,
  "adaptive": {
   "start": 100000,
   "balance": 88437.03811994324,
@@ -9222,9 +9273,9 @@
   "wouldWin": 144
  },
  "version": 1,
- "lastRun": 1796298721878,
- "lastBarT": 1796295600000,
- "price": 106.15635,
+ "lastRun": 1796299621740,
+ "lastBarT": 1796299200000,
+ "price": 106.11036,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9315,7 +9366,7 @@
   }
  },
  "learned": {
-  "bars": 3566,
+  "bars": 3567,
   "events": 1931,
   "win": [
    {
@@ -9478,7 +9529,38 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
