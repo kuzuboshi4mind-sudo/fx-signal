@@ -686,7 +686,7 @@
    "entry": 106.42014,
    "sl": 106.5707880551603,
    "tp": 106.11884388967941,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -9173,11 +9173,11 @@
   "wouldWin": 144
  },
  "version": 1,
- "lastRun": 1796276221017,
+ "lastRun": 1796277121657,
  "lastBarT": 1796274000000,
- "price": 106.52415,
- "equity": 111984.06921064112,
- "unreal": 396.4999999998611,
+ "price": 106.53958,
+ "equity": 111783.47921064119,
+ "unreal": 195.90999999992675,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -9344,6 +9344,13 @@
   ]
  },
  "review": {
+  "donchian_dn": {
+   "n": 19,
+   "wins": 10,
+   "recentLosses": 3,
+   "streak": 3,
+   "suspended": true
+  },
   "rsi_fall": {
    "n": 3,
    "wins": 2,
@@ -9364,13 +9371,6 @@
    "recentLosses": 4,
    "streak": 0,
    "suspended": true
-  },
-  "donchian_dn": {
-   "n": 18,
-   "wins": 10,
-   "recentLosses": 3,
-   "streak": 2,
-   "suspended": false
   },
   "pullback_dn": {
    "n": 13,
@@ -9762,6 +9762,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 119664.53893194554
+  "equity": 119448.51893194561
  }
 }
