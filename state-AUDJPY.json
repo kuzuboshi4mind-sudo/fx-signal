@@ -9161,11 +9161,11 @@
   "wouldWin": 143
  },
  "version": 1,
- "lastRun": 1796267222062,
+ "lastRun": 1796268121561,
  "lastBarT": 1796266800000,
- "price": 106.56065,
- "equity": 111509.56921064126,
- "unreal": -78.00000000000296,
+ "price": 106.55383,
+ "equity": 111598.22921064113,
+ "unreal": 10.659999999873548,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -9417,14 +9417,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9757,6 +9750,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 119153.53893194569
+  "equity": 119249.01893194555
  }
 }
