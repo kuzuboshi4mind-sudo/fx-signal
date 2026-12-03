@@ -6,7 +6,18 @@
   "balance": 125495.10235485154,
   "riskPct": 2,
   "startT": 1791953874927,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "units": 10000,
+   "entry": 174.01161,
+   "sl": 173.7735320445415,
+   "tp": 174.469765910917,
+   "barT": 1796317200000,
+   "openT": 1796317621687,
+   "deadline": 1796404021687
+  },
   "trades": [
    {
     "dir": "short",
@@ -571,6 +582,18 @@
   ]
  },
  "log": [
+  {
+   "t": 1796313600000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 174.00561,
+   "sl": 173.7735320445415,
+   "tp": 174.469765910917,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1796306400000,
    "pattern": "engulf_up",
@@ -8330,7 +8353,7 @@
    ]
   }
  ],
- "lastEvalT": 1796310000000,
+ "lastEvalT": 1796313600000,
  "adaptive": {
   "start": 100000,
   "balance": 113336.46255191878,
@@ -9149,11 +9172,11 @@
   "wouldWin": 141
  },
  "version": 1,
- "lastRun": 1796316720735,
- "lastBarT": 1796313600000,
- "price": 174.07088,
- "equity": 125495.10235485154,
- "unreal": 0,
+ "lastRun": 1796317621687,
+ "lastBarT": 1796317200000,
+ "price": 174.00561,
+ "equity": 125435.10235485154,
+ "unreal": -60.000000000002274,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -9242,7 +9265,7 @@
   }
  },
  "learned": {
-  "bars": 3571,
+  "bars": 3572,
   "events": 1815,
   "win": [
    {
@@ -9399,7 +9422,14 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9414,7 +9444,18 @@
   "balance": 111427.9262433438,
   "riskPct": 2,
   "startT": 1793840366495,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "units": 9000,
+   "entry": 174.01161,
+   "sl": 173.7735320445415,
+   "tp": 174.469765910917,
+   "barT": 1796317200000,
+   "openT": 1796317621687,
+   "deadline": 1796404021687
+  },
   "trades": [
    {
     "dir": "short",
@@ -9801,6 +9842,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 111427.9262433438
+  "equity": 111373.9262433438
  }
 }
