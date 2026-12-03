@@ -8472,9 +8472,9 @@
  "lastEvalT": 1796302800000,
  "reportDay": "2026-12-03",
  "version": 1,
- "lastRun": 1796308620390,
+ "lastRun": 1796309520437,
  "lastBarT": 1796306400000,
- "price": 160.51107,
+ "price": 160.56025,
  "equity": 96017.55942018349,
  "unreal": 0,
  "config": {
@@ -9670,9 +9670,10 @@
  },
  "latest": {
   "start": 100000,
-  "balance": 99351.64862786635,
+  "balance": 97550.47552961124,
   "startT": 1792033735611,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "vol_breakout",
     "dir": "short",
@@ -9684,10 +9685,12 @@
     "tp": 140.28343557494418,
     "barT": 1796302800000,
     "openT": 1796303221038,
-    "deadline": 1796332021038
-   }
-  ],
-  "trades": [
+    "deadline": 1796332021038,
+    "exit": 160.59666551637585,
+    "closeT": 1796306400000,
+    "reason": "sl",
+    "pnl": -1801.1730982551057
+   },
    {
     "key": "vol_breakout",
     "dir": "long",
@@ -9947,7 +9950,7 @@
   "strategies": [
    "vol_breakout"
   ],
-  "equity": 98064.0486278664
+  "equity": 97550.47552961124
  },
  "newsfree": {
   "start": 100000,
