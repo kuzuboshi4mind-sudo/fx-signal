@@ -684,6 +684,21 @@
  },
  "log": [
   {
+   "t": 1796302800000,
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "entry": 106.10853,
+   "sl": 106.29846248149703,
+   "tp": 105.72866503700595,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796299200000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -8810,12 +8825,39 @@
    ]
   }
  ],
- "lastEvalT": 1796299200000,
+ "lastEvalT": 1796302800000,
  "adaptive": {
   "start": 100000,
   "balance": 88437.03811994324,
   "startT": 1791967922952,
-  "positions": [],
+  "positions": [
+   {
+    "key": "ema_cross_dn|short|3|1",
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 3000,
+    "entry": 106.10253,
+    "sl": 106.29246248149703,
+    "tp": 105.53273255550893,
+    "barT": 1796306400000,
+    "openT": 1796306821419,
+    "deadline": 1796393221419
+   },
+   {
+    "key": "ema_cross_dn|short|2|1",
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 3000,
+    "entry": 106.10253,
+    "sl": 106.29246248149703,
+    "tp": 105.72266503700595,
+    "barT": 1796306400000,
+    "openT": 1796306821419,
+    "deadline": 1796393221419
+   }
+  ],
   "trades": [
    {
     "key": "ema_cross_up|long|3|1",
@@ -9280,7 +9322,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88437.03811994324
+  "equity": 88401.03811994324
  },
  "reportDay": "2026-12-03",
  "skipReview": {
@@ -9289,9 +9331,9 @@
   "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796305921813,
- "lastBarT": 1796302800000,
- "price": 106.04294,
+ "lastRun": 1796306821419,
+ "lastBarT": 1796306400000,
+ "price": 106.10853,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9382,7 +9424,7 @@
   }
  },
  "learned": {
-  "bars": 3568,
+  "bars": 3569,
   "events": 1931,
   "win": [
    {
@@ -9545,7 +9587,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

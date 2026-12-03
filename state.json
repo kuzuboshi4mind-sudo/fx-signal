@@ -583,6 +583,38 @@
  },
  "log": [
   {
+   "t": 1796302800000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 160.42911,
+   "sl": 160.23021825176735,
+   "tp": 160.82689349646535,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796302800000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 160.42911,
+   "sl": 160.23021825176735,
+   "tp": 160.82689349646535,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796288400000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -8432,14 +8464,14 @@
    ]
   }
  ],
- "lastEvalT": 1796299200000,
+ "lastEvalT": 1796302800000,
  "reportDay": "2026-12-03",
  "version": 1,
- "lastRun": 1796305920631,
- "lastBarT": 1796302800000,
- "price": 160.4005,
- "equity": 96930.4709366203,
- "unreal": -880.649999999946,
+ "lastRun": 1796306820115,
+ "lastBarT": 1796306400000,
+ "price": 160.42911,
+ "equity": 96672.98093662018,
+ "unreal": -1138.140000000078,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -8528,7 +8560,7 @@
   }
  },
  "learned": {
-  "bars": 3568,
+  "bars": 3569,
   "events": 1916,
   "win": [
    {
@@ -8644,7 +8676,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -9910,7 +9961,7 @@
   "strategies": [
    "vol_breakout"
   ],
-  "equity": 98727.46862786639
+  "equity": 98555.8086278663
  },
  "newsfree": {
   "start": 100000,
@@ -10171,6 +10222,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 98079.90843569345
+  "equity": 97822.41843569333
  }
 }
