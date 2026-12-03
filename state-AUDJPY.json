@@ -684,6 +684,22 @@
  },
  "log": [
   {
+   "t": 1796306400000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 106.27418,
+   "sl": 106.07105555289561,
+   "tp": 106.68042889420876,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796302800000,
    "pattern": "ema_cross_dn",
    "name": "デッドクロス(EMA20/50)",
@@ -8825,25 +8841,13 @@
    ]
   }
  ],
- "lastEvalT": 1796302800000,
+ "lastEvalT": 1796306400000,
  "adaptive": {
   "start": 100000,
-  "balance": 88437.03811994324,
+  "balance": 87077.13811994328,
   "startT": 1791967922952,
-  "positions": [
-   {
-    "key": "ema_cross_dn|short|3|1",
-    "dir": "short",
-    "pattern": "ema_cross_dn",
-    "name": "デッドクロス(EMA20/50)",
-    "units": 3000,
-    "entry": 106.10253,
-    "sl": 106.29246248149703,
-    "tp": 105.53273255550893,
-    "barT": 1796306400000,
-    "openT": 1796306821419,
-    "deadline": 1796393221419
-   },
+  "positions": [],
+  "trades": [
    {
     "key": "ema_cross_dn|short|2|1",
     "dir": "short",
@@ -8855,10 +8859,29 @@
     "tp": 105.72266503700595,
     "barT": 1796306400000,
     "openT": 1796306821419,
-    "deadline": 1796393221419
-   }
-  ],
-  "trades": [
+    "deadline": 1796393221419,
+    "exit": 106.32918,
+    "closeT": 1796310000000,
+    "reason": "sl",
+    "pnl": -679.9499999999767
+   },
+   {
+    "key": "ema_cross_dn|short|3|1",
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 3000,
+    "entry": 106.10253,
+    "sl": 106.29246248149703,
+    "tp": 105.53273255550893,
+    "barT": 1796306400000,
+    "openT": 1796306821419,
+    "deadline": 1796393221419,
+    "exit": 106.32918,
+    "closeT": 1796310000000,
+    "reason": "sl",
+    "pnl": -679.9499999999767
+   },
    {
     "key": "ema_cross_up|long|3|1",
     "dir": "long",
@@ -9322,18 +9345,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 87451.17811994324
+  "equity": 87077.13811994328
  },
- "reportDay": "2026-12-03",
+ "reportDay": "2026-12-04",
  "skipReview": {
   "n": 420,
   "wouldLose": 275,
   "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796309522359,
- "lastBarT": 1796306400000,
- "price": 106.26684,
+ "lastRun": 1796310422425,
+ "lastBarT": 1796310000000,
+ "price": 106.27418,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9424,7 +9447,7 @@
   }
  },
  "learned": {
-  "bars": 3569,
+  "bars": 3570,
   "events": 1936,
   "win": [
    {
@@ -9587,7 +9610,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

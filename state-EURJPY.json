@@ -572,6 +572,54 @@
  },
  "log": [
   {
+   "t": 1796306400000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 173.70538,
+   "sl": 173.47517402798894,
+   "tp": 174.1657919440221,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796306400000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 173.70538,
+   "sl": 173.47517402798894,
+   "tp": 174.1657919440221,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796306400000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 173.70538,
+   "sl": 173.47517402798894,
+   "tp": 174.1657919440221,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796302800000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -8282,7 +8330,7 @@
    ]
   }
  ],
- "lastEvalT": 1796302800000,
+ "lastEvalT": 1796306400000,
  "adaptive": {
   "start": 100000,
   "balance": 113336.46255191878,
@@ -9094,16 +9142,16 @@
   "pickTried": "2026-12-01",
   "equity": 113336.46255191878
  },
- "reportDay": "2026-12-03",
+ "reportDay": "2026-12-04",
  "skipReview": {
   "n": 423,
   "wouldLose": 282,
   "wouldWin": 141
  },
  "version": 1,
- "lastRun": 1796309521272,
- "lastBarT": 1796306400000,
- "price": 173.65356,
+ "lastRun": 1796310421383,
+ "lastBarT": 1796310000000,
+ "price": 173.70538,
  "equity": 125495.10235485154,
  "unreal": 0,
  "config": {
@@ -9194,7 +9242,7 @@
   }
  },
  "learned": {
-  "bars": 3569,
+  "bars": 3570,
   "events": 1813,
   "win": [
    {
@@ -9351,7 +9399,35 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

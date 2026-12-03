@@ -428,6 +428,22 @@
  },
  "log": [
   {
+   "t": 1796306400000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 86.62336,
+   "sl": 86.48474921387881,
+   "tp": 86.9005815722424,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796295600000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -8214,7 +8230,7 @@
    ]
   }
  ],
- "lastEvalT": 1796302800000,
+ "lastEvalT": 1796306400000,
  "adaptive": {
   "start": 100000,
   "balance": 97112.76208726248,
@@ -8822,16 +8838,16 @@
   "pickTried": "2026-12-01",
   "equity": 97112.76208726248
  },
- "reportDay": "2026-12-03",
+ "reportDay": "2026-12-04",
  "skipReview": {
   "n": 428,
   "wouldLose": 295,
   "wouldWin": 133
  },
  "version": 1,
- "lastRun": 1796309522796,
- "lastBarT": 1796306400000,
- "price": 86.59926,
+ "lastRun": 1796310423086,
+ "lastBarT": 1796310000000,
+ "price": 86.62336,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -8922,7 +8938,7 @@
   }
  },
  "learned": {
-  "bars": 3569,
+  "bars": 3570,
   "events": 1906,
   "win": [
    {
@@ -9018,7 +9034,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
