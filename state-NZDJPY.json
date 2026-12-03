@@ -483,7 +483,7 @@
    "entry": 86.85796,
    "sl": 86.7309250186715,
    "tp": 87.11202996265702,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -499,7 +499,7 @@
    "entry": 86.98666,
    "sl": 87.11119619136323,
    "tp": 86.73758761727352,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -515,7 +515,7 @@
    "entry": 86.98666,
    "sl": 87.11119619136323,
    "tp": 86.73758761727352,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8778,14 +8778,14 @@
  },
  "reportDay": "2026-12-03",
  "skipReview": {
-  "n": 423,
-  "wouldLose": 293,
-  "wouldWin": 130
+  "n": 426,
+  "wouldLose": 294,
+  "wouldWin": 132
  },
  "version": 1,
- "lastRun": 1796287021452,
+ "lastRun": 1796287921662,
  "lastBarT": 1796284800000,
- "price": 86.78285,
+ "price": 86.75509,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -8877,7 +8877,7 @@
  },
  "learned": {
   "bars": 3563,
-  "events": 1901,
+  "events": 1905,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -8915,9 +8915,9 @@
     "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "key": "*",
-    "n": 106,
-    "winRate": 0.37735849056603776,
-    "avgR": 0.10866515157823937
+    "n": 107,
+    "winRate": 0.38317757009345793,
+    "avgR": 0.1259659541661252
    }
   ]
  },

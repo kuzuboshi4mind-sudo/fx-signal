@@ -609,7 +609,7 @@
    "entry": 174.24154,
    "sl": 174.43600083322406,
    "tp": 173.85261833355187,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -624,7 +624,7 @@
    "entry": 174.21121,
    "sl": 174.40773274149063,
    "tp": 173.81816451701874,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -639,7 +639,7 @@
    "entry": 174.28133,
    "sl": 174.5199866946036,
    "tp": 173.8040166107928,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8997,18 +8997,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 112501.61505290218
+  "equity": 112810.8550529022
  },
  "reportDay": "2026-12-03",
  "skipReview": {
-  "n": 414,
+  "n": 417,
   "wouldLose": 276,
-  "wouldWin": 138
+  "wouldWin": 141
  },
  "version": 1,
- "lastRun": 1796287020684,
+ "lastRun": 1796287920796,
  "lastBarT": 1796284800000,
- "price": 173.93044,
+ "price": 173.82736,
  "equity": 125495.10235485154,
  "unreal": 0,
  "config": {
@@ -9100,7 +9100,7 @@
  },
  "learned": {
   "bars": 3563,
-  "events": 1805,
+  "events": 1808,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9151,6 +9151,14 @@
     "avgR": 0.1397920680024686
    },
    {
+    "name": "デッドクロス(EMA20/50)",
+    "dir": "short",
+    "key": "*",
+    "n": 36,
+    "winRate": 0.3888888888888889,
+    "avgR": 0.14954519279384976
+   },
+   {
     "name": "MACD買いクロス",
     "dir": "long",
     "key": "*",
@@ -9167,20 +9175,12 @@
     "avgR": 0.13044307321879084
    },
    {
-    "name": "MACD売りクロス",
+    "name": "20本安値ブレイク",
     "dir": "short",
-    "key": "against|trend",
-    "n": 22,
-    "winRate": 0.36363636363636365,
-    "avgR": 0.09006255245360287
-   },
-   {
-    "name": "RSI売られすぎ反発",
-    "dir": "long",
     "key": "*",
-    "n": 52,
-    "winRate": 0.3269230769230769,
-    "avgR": 0.060977627330469596
+    "n": 135,
+    "winRate": 0.362962962962963,
+    "avgR": 0.07351772340528226
    }
   ]
  },
