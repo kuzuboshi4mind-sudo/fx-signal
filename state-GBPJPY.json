@@ -6,7 +6,18 @@
   "balance": 101995.26934954493,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "units": 8000,
+   "entry": 208.63862,
+   "sl": 208.39502662823924,
+   "tp": 209.09580674352156,
+   "barT": 1796277600000,
+   "openT": 1796278021072,
+   "deadline": 1796364421072
+  },
   "trades": [
    {
     "dir": "short",
@@ -635,6 +646,33 @@
   ]
  },
  "log": [
+  {
+   "t": 1796274000000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 208.62862,
+   "sl": 208.39502662823924,
+   "tp": 209.09580674352156,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
+   "t": 1796274000000,
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "entry": 208.62862,
+   "sl": 208.8622133717608,
+   "tp": 208.16143325647846,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
   {
    "t": 1796266800000,
    "pattern": "donchian_dn",
@@ -7962,12 +8000,26 @@
    ]
   }
  ],
- "lastEvalT": 1796270400000,
+ "lastEvalT": 1796274000000,
  "adaptive": {
   "start": 100000,
   "balance": 88633.05267599197,
   "startT": 1791953875407,
-  "positions": [],
+  "positions": [
+   {
+    "key": "ema_cross_dn|short|2|1.5",
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 1000,
+    "entry": 208.61862000000002,
+    "sl": 208.96901005764119,
+    "tp": 208.15143325647847,
+    "barT": 1796277600000,
+    "openT": 1796278021072,
+    "deadline": 1796364421072
+   }
+  ],
   "trades": [
    {
     "key": "ema_cross_dn|short|2|1.5",
@@ -9112,7 +9164,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88633.05267599197
+  "equity": 88623.05267599199
  },
  "reportDay": "2026-12-03",
  "skipReview": {
@@ -9121,11 +9173,11 @@
   "wouldWin": 130
  },
  "version": 1,
- "lastRun": 1796277121402,
- "lastBarT": 1796274000000,
- "price": 208.70771,
- "equity": 101995.26934954493,
- "unreal": 0,
+ "lastRun": 1796278021072,
+ "lastBarT": 1796277600000,
+ "price": 208.62862,
+ "equity": 101915.26934954501,
+ "unreal": -79.99999999992724,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -9214,7 +9266,7 @@
   }
  },
  "learned": {
-  "bars": 3560,
+  "bars": 3561,
   "events": 1799,
   "win": [
    {
@@ -9349,7 +9401,22 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9383,14 +9450,25 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99830.79000000001
+  "equity": 99751.70000000003
  },
  "newsfree": {
   "start": 100000,
   "balance": 96188.9871325195,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "units": 7000,
+   "entry": 208.63862,
+   "sl": 208.39502662823924,
+   "tp": 209.09580674352156,
+   "barT": 1796277600000,
+   "openT": 1796278021072,
+   "deadline": 1796364421072
+  },
   "trades": [
    {
     "dir": "short",
@@ -9793,6 +9871,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 96188.9871325195
+  "equity": 96118.98713251956
  }
 }

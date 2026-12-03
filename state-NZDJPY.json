@@ -428,6 +428,38 @@
  },
  "log": [
   {
+   "t": 1796274000000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 86.92036,
+   "sl": 86.7934660887664,
+   "tp": 87.17414782246723,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796274000000,
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "entry": 86.92036,
+   "sl": 87.04725391123361,
+   "tp": 86.66657217753277,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796270400000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -8136,7 +8168,7 @@
    ]
   }
  ],
- "lastEvalT": 1796270400000,
+ "lastEvalT": 1796274000000,
  "adaptive": {
   "start": 100000,
   "balance": 97112.76208726248,
@@ -8751,9 +8783,9 @@
   "wouldWin": 130
  },
  "version": 1,
- "lastRun": 1796277121920,
- "lastBarT": 1796274000000,
- "price": 86.93447,
+ "lastRun": 1796278021859,
+ "lastBarT": 1796277600000,
+ "price": 86.92036,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -8844,7 +8876,7 @@
   }
  },
  "learned": {
-  "bars": 3560,
+  "bars": 3561,
   "events": 1899,
   "win": [
    {
@@ -8948,7 +8980,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
