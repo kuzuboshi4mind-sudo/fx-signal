@@ -428,6 +428,22 @@
  },
  "log": [
   {
+   "t": 1796320800000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 86.7138,
+   "sl": 86.57941834463746,
+   "tp": 86.9825633107251,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796306400000,
    "pattern": "rsi_rebound",
    "name": "RSI売られすぎ反発",
@@ -8230,7 +8246,7 @@
    ]
   }
  ],
- "lastEvalT": 1796317200000,
+ "lastEvalT": 1796320800000,
  "adaptive": {
   "start": 100000,
   "balance": 97112.76208726248,
@@ -8845,9 +8861,9 @@
   "wouldWin": 133
  },
  "version": 1,
- "lastRun": 1796323922534,
- "lastBarT": 1796320800000,
- "price": 86.69416,
+ "lastRun": 1796324822885,
+ "lastBarT": 1796324400000,
+ "price": 86.7138,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -8938,7 +8954,7 @@
   }
  },
  "learned": {
-  "bars": 3573,
+  "bars": 3574,
   "events": 1907,
   "win": [
    {
@@ -9042,7 +9058,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
