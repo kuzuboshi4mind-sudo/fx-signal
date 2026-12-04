@@ -684,6 +684,39 @@
  },
  "log": [
   {
+   "t": 1796374800000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 105.5853,
+   "sl": 105.81408229216154,
+   "tp": 105.12773541567692,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796374800000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 105.5853,
+   "sl": 105.81408229216154,
+   "tp": 105.12773541567692,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796371200000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -9049,7 +9082,7 @@
    ]
   }
  ],
- "lastEvalT": 1796371200000,
+ "lastEvalT": 1796374800000,
  "adaptive": {
   "start": 100000,
   "balance": 89399.8484741099,
@@ -9613,9 +9646,9 @@
   "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796377922422,
- "lastBarT": 1796374800000,
- "price": 105.65942,
+ "lastRun": 1796378821768,
+ "lastBarT": 1796378400000,
+ "price": 105.5853,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9706,7 +9739,7 @@
   }
  },
  "learned": {
-  "bars": 3588,
+  "bars": 3589,
   "events": 1950,
   "win": [
    {
@@ -9869,7 +9902,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

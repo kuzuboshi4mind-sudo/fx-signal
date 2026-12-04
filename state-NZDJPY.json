@@ -428,6 +428,54 @@
  },
  "log": [
   {
+   "t": 1796374800000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 86.37071,
+   "sl": 86.52356853242388,
+   "tp": 86.06499293515225,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796374800000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 86.37071,
+   "sl": 86.52356853242388,
+   "tp": 86.06499293515225,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796374800000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 86.37071,
+   "sl": 86.52356853242388,
+   "tp": 86.06499293515225,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796367600000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -8361,7 +8409,7 @@
    ]
   }
  ],
- "lastEvalT": 1796371200000,
+ "lastEvalT": 1796374800000,
  "adaptive": {
   "start": 100000,
   "balance": 97112.76208726248,
@@ -8976,9 +9024,9 @@
   "wouldWin": 134
  },
  "version": 1,
- "lastRun": 1796377922874,
- "lastBarT": 1796374800000,
- "price": 86.39676,
+ "lastRun": 1796378822281,
+ "lastBarT": 1796378400000,
+ "price": 86.37071,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -9069,7 +9117,7 @@
   }
  },
  "learned": {
-  "bars": 3588,
+  "bars": 3589,
   "events": 1915,
   "win": [
    {
@@ -9181,7 +9229,35 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
