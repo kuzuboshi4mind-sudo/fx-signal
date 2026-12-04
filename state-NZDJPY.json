@@ -9024,9 +9024,9 @@
   "wouldWin": 134
  },
  "version": 1,
- "lastRun": 1796378822281,
+ "lastRun": 1796379722713,
  "lastBarT": 1796378400000,
- "price": 86.37071,
+ "price": 86.42575,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -9229,35 +9229,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "直近の実績不振で一時停止",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
