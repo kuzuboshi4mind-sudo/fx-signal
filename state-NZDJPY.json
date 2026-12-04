@@ -428,6 +428,22 @@
  },
  "log": [
   {
+   "t": 1796403600000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 86.43292,
+   "sl": 86.58797184883136,
+   "tp": 86.12281630233726,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796392800000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -8473,7 +8489,7 @@
    ]
   }
  ],
- "lastEvalT": 1796400000000,
+ "lastEvalT": 1796403600000,
  "adaptive": {
   "start": 100000,
   "balance": 97112.76208726248,
@@ -9088,9 +9104,9 @@
   "wouldWin": 135
  },
  "version": 1,
- "lastRun": 1796406722321,
- "lastBarT": 1796403600000,
- "price": 86.50759,
+ "lastRun": 1796407622185,
+ "lastBarT": 1796407200000,
+ "price": 86.43292,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -9181,7 +9197,7 @@
   }
  },
  "learned": {
-  "bars": 3596,
+  "bars": 3597,
   "events": 1923,
   "win": [
    {
@@ -9293,7 +9309,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
