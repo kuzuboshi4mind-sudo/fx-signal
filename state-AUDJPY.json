@@ -691,7 +691,7 @@
    "entry": 106.75643,
    "sl": 106.58642597541086,
    "tp": 107.09643804917825,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -707,7 +707,7 @@
    "entry": 106.75643,
    "sl": 106.58642597541086,
    "tp": 107.09643804917825,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -724,7 +724,7 @@
    "entry": 106.75643,
    "sl": 106.58642597541086,
    "tp": 107.09643804917825,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -740,7 +740,7 @@
    "entry": 106.55609,
    "sl": 106.3856244848354,
    "tp": 106.89702103032919,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -8921,9 +8921,10 @@
  "lastEvalT": 1796346000000,
  "adaptive": {
   "start": 100000,
-  "balance": 87077.13811994328,
+  "balance": 86565.7415744495,
   "startT": 1791967922952,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "ema_cross_up|long|3|1",
     "dir": "long",
@@ -8935,10 +8936,12 @@
     "tp": 107.07348654549378,
     "barT": 1796335200000,
     "openT": 1796335621407,
-    "deadline": 1796594821407
-   }
-  ],
-  "trades": [
+    "deadline": 1796594821407,
+    "exit": 106.3916244848354,
+    "closeT": 1796349600000,
+    "reason": "sl",
+    "pnl": -511.3965454937812
+   },
    {
     "key": "ema_cross_dn|short|2|1",
     "dir": "short",
@@ -9436,18 +9439,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 87307.05811994328
+  "equity": 86565.7415744495
  },
  "reportDay": "2026-12-04",
  "skipReview": {
-  "n": 421,
-  "wouldLose": 275,
+  "n": 424,
+  "wouldLose": 278,
   "wouldWin": 146
  },
  "version": 1,
- "lastRun": 1796350921766,
+ "lastRun": 1796351821908,
  "lastBarT": 1796349600000,
- "price": 106.63873,
+ "price": 106.38478,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9539,7 +9542,7 @@
  },
  "learned": {
   "bars": 3581,
-  "events": 1938,
+  "events": 1941,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9616,6 +9619,13 @@
   ]
  },
  "review": {
+  "ema_cross_up": {
+   "n": 7,
+   "wins": 1,
+   "recentLosses": 4,
+   "streak": 1,
+   "suspended": true
+  },
   "donchian_dn": {
    "n": 20,
    "wins": 11,
@@ -9642,13 +9652,6 @@
    "wins": 4,
    "recentLosses": 4,
    "streak": 2,
-   "suspended": true
-  },
-  "ema_cross_up": {
-   "n": 6,
-   "wins": 1,
-   "recentLosses": 4,
-   "streak": 0,
    "suspended": true
   },
   "pullback_dn": {
