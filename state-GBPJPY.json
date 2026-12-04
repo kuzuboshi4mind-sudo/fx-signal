@@ -9431,7 +9431,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 89666.95941951356
+  "equity": 89023.39941951357
  },
  "reportDay": "2026-12-04",
  "skipReview": {
@@ -9440,11 +9440,11 @@
   "wouldWin": 131
  },
  "version": 1,
- "lastRun": 1796371621314,
+ "lastRun": 1796372522336,
  "lastBarT": 1796371200000,
- "price": 208.26403,
- "equity": 97375.81406506938,
- "unreal": 991.7600000000562,
+ "price": 208.42492,
+ "equity": 96249.58406506942,
+ "unreal": -134.46999999990794,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -9534,7 +9534,7 @@
  },
  "learned": {
   "bars": 3587,
-  "events": 1812,
+  "events": 1813,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9702,7 +9702,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99387.11
+  "equity": 99548
  },
  "newsfree": {
   "start": 100000,
@@ -10171,6 +10171,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 91671.44521980471
+  "equity": 90706.10521980474
  }
 }

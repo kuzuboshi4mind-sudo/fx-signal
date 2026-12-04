@@ -3,25 +3,7 @@
  "startT": 1794521959845,
  "accounts": {
   "normal": {
-   "open": [
-    {
-     "symbol": "USD/JPY",
-     "dir": "short",
-     "name": "陰の包み足",
-     "openT": 1796353620540,
-     "entry": 160.8347,
-     "sl": 161.02241943586498,
-     "tp": 160.47426112827003,
-     "riskFrac": 1,
-     "leverage": 4.3,
-     "oanda": {
-      "bid": 160.83,
-      "ask": 160.838,
-      "spread": 0.8,
-      "gap": -0.5
-     }
-    }
-   ],
+   "open": [],
    "closed": [
     {
      "symbol": "EUR/JPY",
@@ -713,6 +695,27 @@
      },
      "exit": 173.7735320445415,
      "closeT": 1796360400000,
+     "reason": "sl",
+     "r": -1
+    },
+    {
+     "symbol": "USD/JPY",
+     "dir": "short",
+     "name": "陰の包み足",
+     "openT": 1796353620540,
+     "entry": 160.8347,
+     "sl": 161.02241943586498,
+     "tp": 160.47426112827003,
+     "riskFrac": 1,
+     "leverage": 4.3,
+     "oanda": {
+      "bid": 160.83,
+      "ask": 160.838,
+      "spread": 0.8,
+      "gap": -0.5
+     },
+     "exit": 161.02241943586498,
+     "closeT": 1796371200000,
      "reason": "sl",
      "r": -1
     }
