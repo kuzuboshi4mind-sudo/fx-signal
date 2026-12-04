@@ -9503,11 +9503,11 @@
   "wouldWin": 132
  },
  "version": 1,
- "lastRun": 1796404021434,
+ "lastRun": 1796404922166,
  "lastBarT": 1796403600000,
- "price": 208.88055,
- "equity": 94469.6109367404,
- "unreal": -59.99999999994543,
+ "price": 208.83915,
+ "equity": 94221.21093674033,
+ "unreal": -308.400000000006,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -9731,14 +9731,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9772,7 +9765,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100003.63000000002
+  "equity": 99962.23000000001
  },
  "newsfree": {
   "start": 100000,
@@ -10257,6 +10250,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 89181.84253837985
+  "equity": 88974.8425383798
  }
 }
