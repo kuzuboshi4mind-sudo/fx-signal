@@ -6,7 +6,18 @@
   "balance": 94529.61093674034,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "units": 6000,
+   "entry": 208.89055,
+   "sl": 208.57961329121645,
+   "tp": 209.4824234175671,
+   "barT": 1796403600000,
+   "openT": 1796404021434,
+   "deadline": 1796663221434
+  },
   "trades": [
    {
     "dir": "short",
@@ -699,6 +710,18 @@
   ]
  },
  "log": [
+  {
+   "t": 1796400000000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 208.88055,
+   "sl": 208.57961329121645,
+   "tp": 209.4824234175671,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1796382000000,
    "pattern": "macd_up",
@@ -8270,7 +8293,7 @@
    ]
   }
  ],
- "lastEvalT": 1796396400000,
+ "lastEvalT": 1796400000000,
  "adaptive": {
   "start": 100000,
   "balance": 88080.55763189693,
@@ -9480,11 +9503,11 @@
   "wouldWin": 132
  },
  "version": 1,
- "lastRun": 1796403120962,
- "lastBarT": 1796400000000,
- "price": 208.8122,
- "equity": 94529.61093674034,
- "unreal": 0,
+ "lastRun": 1796404021434,
+ "lastBarT": 1796403600000,
+ "price": 208.88055,
+ "equity": 94469.6109367404,
+ "unreal": -59.99999999994543,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -9573,7 +9596,7 @@
   }
  },
  "learned": {
-  "bars": 3595,
+  "bars": 3596,
   "events": 1818,
   "win": [
    {
@@ -9708,7 +9731,14 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9742,14 +9772,25 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99935.28
+  "equity": 100003.63000000002
  },
  "newsfree": {
   "start": 100000,
   "balance": 89231.8425383798,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "units": 5000,
+   "entry": 208.89055,
+   "sl": 208.57961329121645,
+   "tp": 209.4824234175671,
+   "barT": 1796403600000,
+   "openT": 1796404021434,
+   "deadline": 1796663221434
+  },
   "trades": [
    {
     "dir": "short",
@@ -10216,6 +10257,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 89231.8425383798
+  "equity": 89181.84253837985
  }
 }
