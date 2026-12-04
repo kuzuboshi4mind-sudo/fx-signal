@@ -20,6 +20,23 @@
       "spread": 1.6,
       "gap": -1.8
      }
+    },
+    {
+     "symbol": "USD/JPY",
+     "dir": "short",
+     "name": "陰の包み足",
+     "openT": 1796353620540,
+     "entry": 160.8347,
+     "sl": 161.02241943586498,
+     "tp": 160.47426112827003,
+     "riskFrac": 1,
+     "leverage": 4.3,
+     "oanda": {
+      "bid": 160.83,
+      "ask": 160.838,
+      "spread": 0.8,
+      "gap": -0.5
+     }
     }
    ],
    "closed": [

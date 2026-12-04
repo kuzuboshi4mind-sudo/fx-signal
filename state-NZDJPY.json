@@ -428,6 +428,39 @@
  },
  "log": [
   {
+   "t": 1796349600000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 86.61806,
+   "sl": 86.76300649584944,
+   "tp": 86.32816700830114,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796349600000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 86.61806,
+   "sl": 86.76300649584944,
+   "tp": 86.32816700830114,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796346000000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -451,7 +484,7 @@
    "entry": 86.7138,
    "sl": 86.57941834463746,
    "tp": 86.9825633107251,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8262,7 +8295,7 @@
    ]
   }
  ],
- "lastEvalT": 1796346000000,
+ "lastEvalT": 1796349600000,
  "adaptive": {
   "start": 100000,
   "balance": 97112.76208726248,
@@ -8872,14 +8905,14 @@
  },
  "reportDay": "2026-12-04",
  "skipReview": {
-  "n": 432,
-  "wouldLose": 298,
+  "n": 433,
+  "wouldLose": 299,
   "wouldWin": 134
  },
  "version": 1,
- "lastRun": 1796352722008,
- "lastBarT": 1796349600000,
- "price": 86.63203,
+ "lastRun": 1796353624438,
+ "lastBarT": 1796353200000,
+ "price": 86.61806,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -8970,8 +9003,8 @@
   }
  },
  "learned": {
-  "bars": 3581,
-  "events": 1910,
+  "bars": 3582,
+  "events": 1911,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -9074,7 +9107,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

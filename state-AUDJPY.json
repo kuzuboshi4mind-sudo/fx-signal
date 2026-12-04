@@ -684,6 +684,23 @@
  },
  "log": [
   {
+   "t": 1796349600000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 106.26777,
+   "sl": 106.46200587997562,
+   "tp": 105.87929824004875,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796346000000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -752,7 +769,7 @@
    "entry": 106.48661,
    "sl": 106.2843175399824,
    "tp": 106.89119492003522,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8918,7 +8935,7 @@
    ]
   }
  ],
- "lastEvalT": 1796346000000,
+ "lastEvalT": 1796349600000,
  "adaptive": {
   "start": 100000,
   "balance": 86565.7415744495,
@@ -9443,14 +9460,14 @@
  },
  "reportDay": "2026-12-04",
  "skipReview": {
-  "n": 424,
-  "wouldLose": 278,
+  "n": 425,
+  "wouldLose": 279,
   "wouldWin": 146
  },
  "version": 1,
- "lastRun": 1796352721648,
- "lastBarT": 1796349600000,
- "price": 106.36569,
+ "lastRun": 1796353623972,
+ "lastBarT": 1796353200000,
+ "price": 106.26777,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9541,8 +9558,8 @@
   }
  },
  "learned": {
-  "bars": 3581,
-  "events": 1941,
+  "bars": 3582,
+  "events": 1942,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9704,7 +9721,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

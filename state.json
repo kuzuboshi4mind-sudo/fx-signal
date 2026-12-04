@@ -6,7 +6,18 @@
   "balance": 96017.55942018349,
   "riskPct": 2,
   "startT": 1791866315262,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "units": 10000,
+   "entry": 160.8347,
+   "sl": 161.02241943586498,
+   "tp": 160.47426112827003,
+   "barT": 1796353200000,
+   "openT": 1796353620540,
+   "deadline": 1796612820540
+  },
   "trades": [
    {
     "dir": "short",
@@ -587,6 +598,18 @@
   ]
  },
  "log": [
+  {
+   "t": 1796349600000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 160.8397,
+   "sl": 161.02241943586498,
+   "tp": 160.47426112827003,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1796346000000,
    "pattern": "donchian_up",
@@ -8534,14 +8557,14 @@
    ]
   }
  ],
- "lastEvalT": 1796346000000,
+ "lastEvalT": 1796349600000,
  "reportDay": "2026-12-04",
  "version": 1,
- "lastRun": 1796352720473,
- "lastBarT": 1796349600000,
- "price": 160.84488,
- "equity": 96017.55942018349,
- "unreal": 0,
+ "lastRun": 1796353620540,
+ "lastBarT": 1796353200000,
+ "price": 160.8397,
+ "equity": 95967.55942018353,
+ "unreal": -49.999999999954525,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -8630,7 +8653,7 @@
   }
  },
  "learned": {
-  "bars": 3581,
+  "bars": 3582,
   "events": 1922,
   "win": [
    {
@@ -8746,7 +8769,14 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -10022,7 +10052,18 @@
   "balance": 97166.99691925664,
   "riskPct": 2,
   "startT": 1793840366022,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "units": 10000,
+   "entry": 160.8347,
+   "sl": 161.02241943586498,
+   "tp": 160.47426112827003,
+   "barT": 1796353200000,
+   "openT": 1796353620540,
+   "deadline": 1796612820540
+  },
   "trades": [
    {
     "dir": "short",
@@ -10281,6 +10322,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 97166.99691925664
+  "equity": 97116.99691925668
  }
 }
