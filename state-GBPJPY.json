@@ -746,7 +746,7 @@
    "entry": 208.41791,
    "sl": 208.66128038534083,
    "tp": 207.93116922931833,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -8268,22 +8268,10 @@
  "lastEvalT": 1796382000000,
  "adaptive": {
   "start": 100000,
-  "balance": 89100.23941951353,
+  "balance": 88080.55763189693,
   "startT": 1791953875407,
-  "positions": [
-   {
-    "key": "engulf_dn|short|3|1",
-    "dir": "short",
-    "pattern": "engulf_dn",
-    "name": "陰の包み足",
-    "units": 2000,
-    "entry": 208.40571,
-    "sl": 208.66063044690415,
-    "tp": 207.64094865928752,
-    "barT": 1796353200000,
-    "openT": 1796353622302,
-    "deadline": 1796612822302
-   },
+  "positions": [],
+  "trades": [
    {
     "key": "engulf_dn|short|2|1",
     "dir": "short",
@@ -8295,10 +8283,29 @@
     "tp": 207.89586910619167,
     "barT": 1796353200000,
     "openT": 1796353622302,
-    "deadline": 1796612822302
-   }
-  ],
-  "trades": [
+    "deadline": 1796612822302,
+    "exit": 208.66063044690415,
+    "closeT": 1796385600000,
+    "reason": "sl",
+    "pnl": -509.84089380830255
+   },
+   {
+    "key": "engulf_dn|short|3|1",
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 2000,
+    "entry": 208.40571,
+    "sl": 208.66063044690415,
+    "tp": 207.64094865928752,
+    "barT": 1796353200000,
+    "openT": 1796353622302,
+    "deadline": 1796612822302,
+    "exit": 208.66063044690415,
+    "closeT": 1796385600000,
+    "reason": "sl",
+    "pnl": -509.84089380830255
+   },
    {
     "key": "ema_cross_dn|short|2|1.5",
     "dir": "short",
@@ -9459,7 +9466,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88469.75941951349
+  "equity": 88080.55763189693
  },
  "reportDay": "2026-12-04",
  "skipReview": {
@@ -9468,11 +9475,11 @@
   "wouldWin": 131
  },
  "version": 1,
- "lastRun": 1796386021484,
+ "lastRun": 1796386921286,
  "lastBarT": 1796385600000,
- "price": 208.56333,
- "equity": 95280.71406506927,
- "unreal": -1103.3400000000597,
+ "price": 208.50891,
+ "equity": 95661.65406506942,
+ "unreal": -722.399999999908,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -9562,7 +9569,7 @@
  },
  "learned": {
   "bars": 3591,
-  "events": 1813,
+  "events": 1814,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9605,14 +9612,6 @@
     "avgR": 0.3997837509596634
    },
    {
-    "name": "陰の包み足",
-    "dir": "short",
-    "key": "*",
-    "n": 132,
-    "winRate": 0.42424242424242425,
-    "avgR": 0.2642693407939367
-   },
-   {
     "name": "RSI買われすぎ反落",
     "dir": "short",
     "key": "*",
@@ -9623,10 +9622,18 @@
    {
     "name": "陰の包み足",
     "dir": "short",
+    "key": "*",
+    "n": 133,
+    "winRate": 0.42105263157894735,
+    "avgR": 0.2546090839693467
+   },
+   {
+    "name": "陰の包み足",
+    "dir": "short",
     "key": "with|range",
-    "n": 23,
-    "winRate": 0.43478260869565216,
-    "avgR": 0.2809135009865269
+    "n": 24,
+    "winRate": 0.4166666666666667,
+    "avgR": 0.22668607107556582
    },
    {
     "name": "RSI売られすぎ反発",
@@ -9639,6 +9646,13 @@
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 18,
+   "wins": 8,
+   "recentLosses": 4,
+   "streak": 1,
+   "suspended": true
+  },
   "engulf_up": {
    "n": 12,
    "wins": 4,
@@ -9657,13 +9671,6 @@
    "n": 4,
    "wins": 3,
    "recentLosses": 1,
-   "streak": 0,
-   "suspended": false
-  },
-  "engulf_dn": {
-   "n": 17,
-   "wins": 8,
-   "recentLosses": 3,
    "streak": 0,
    "suspended": false
   },
@@ -9696,17 +9703,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9740,7 +9737,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99686.41000000002
+  "equity": 99631.99
  },
  "newsfree": {
   "start": 100000,
@@ -10209,6 +10206,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 89875.64521980462
+  "equity": 90202.16521980474
  }
 }
