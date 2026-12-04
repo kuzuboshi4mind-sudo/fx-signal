@@ -695,6 +695,18 @@
  },
  "log": [
   {
+   "t": 1796378400000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 208.30146,
+   "sl": 208.04469793448274,
+   "tp": 208.81498413103452,
+   "status": "open",
+   "shadow": true,
+   "skipped": false
+  },
+  {
    "t": 1796360400000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -8237,7 +8249,7 @@
    ]
   }
  ],
- "lastEvalT": 1796374800000,
+ "lastEvalT": 1796378400000,
  "adaptive": {
   "start": 100000,
   "balance": 89100.23941951353,
@@ -9431,7 +9443,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 89556.75941951349
+  "equity": 89517.23941951356
  },
  "reportDay": "2026-12-04",
  "skipReview": {
@@ -9440,11 +9452,11 @@
   "wouldWin": 131
  },
  "version": 1,
- "lastRun": 1796381521301,
- "lastBarT": 1796378400000,
- "price": 208.29158,
- "equity": 97182.96406506925,
- "unreal": 798.9099999999212,
+ "lastRun": 1796382421580,
+ "lastBarT": 1796382000000,
+ "price": 208.30146,
+ "equity": 97113.80406506939,
+ "unreal": 729.7500000000525,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -9533,7 +9545,7 @@
   }
  },
  "learned": {
-  "bars": 3589,
+  "bars": 3590,
   "events": 1813,
   "win": [
    {
@@ -9668,7 +9680,16 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9702,7 +9723,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99414.66000000003
+  "equity": 99424.54000000001
  },
  "newsfree": {
   "start": 100000,
@@ -10171,6 +10192,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 91506.14521980459
+  "equity": 91446.8652198047
  }
 }
