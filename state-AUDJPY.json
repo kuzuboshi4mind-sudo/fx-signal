@@ -691,7 +691,7 @@
    "entry": 106.28616,
    "sl": 106.47510045997736,
    "tp": 105.90827908004528,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -707,7 +707,7 @@
    "entry": 106.28616,
    "sl": 106.47510045997736,
    "tp": 105.90827908004528,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -722,7 +722,7 @@
    "entry": 106.26777,
    "sl": 106.46200587997562,
    "tp": 105.87929824004875,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8969,7 +8969,7 @@
  "lastEvalT": 1796356800000,
  "adaptive": {
   "start": 100000,
-  "balance": 86565.7415744495,
+  "balance": 87699.38433431365,
   "startT": 1791967922952,
   "positions": [
    {
@@ -8984,7 +8984,9 @@
     "barT": 1796356800000,
     "openT": 1796357222369,
     "deadline": 1796616422369
-   },
+   }
+  ],
+  "trades": [
    {
     "key": "ema_cross_dn|short|2|1",
     "dir": "short",
@@ -8996,10 +8998,12 @@
     "tp": 105.90227908004528,
     "barT": 1796356800000,
     "openT": 1796357222369,
-    "deadline": 1796616422369
-   }
-  ],
-  "trades": [
+    "deadline": 1796616422369,
+    "exit": 105.90227908004528,
+    "closeT": 1796360400000,
+    "reason": "tp",
+    "pnl": 1133.6427598641592
+   },
    {
     "key": "ema_cross_up|long|3|1",
     "dir": "long",
@@ -9514,18 +9518,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88384.76157444945
+  "equity": 88787.24433431363
  },
  "reportDay": "2026-12-04",
  "skipReview": {
-  "n": 425,
+  "n": 428,
   "wouldLose": 279,
-  "wouldWin": 146
+  "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796362622001,
+ "lastRun": 1796363522491,
  "lastBarT": 1796360400000,
- "price": 105.97699,
+ "price": 105.91754,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9617,7 +9621,7 @@
  },
  "learned": {
   "bars": 3584,
-  "events": 1942,
+  "events": 1945,
   "win": [
    {
     "name": "RSI買われすぎ反落",
