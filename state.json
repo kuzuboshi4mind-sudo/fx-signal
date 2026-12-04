@@ -604,6 +604,37 @@
  },
  "log": [
   {
+   "t": 1796389200000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 160.58645,
+   "sl": 160.77935568715122,
+   "tp": 160.20063862569756,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1796389200000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 160.58645,
+   "sl": 160.77935568715122,
+   "tp": 160.20063862569756,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796378400000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -8659,12 +8690,12 @@
    ]
   }
  ],
- "lastEvalT": 1796385600000,
+ "lastEvalT": 1796389200000,
  "reportDay": "2026-12-04",
  "version": 1,
- "lastRun": 1796392320714,
- "lastBarT": 1796389200000,
- "price": 160.62321,
+ "lastRun": 1796393220459,
+ "lastBarT": 1796392800000,
+ "price": 160.58645,
  "equity": 94140.36506153371,
  "unreal": 0,
  "config": {
@@ -8755,7 +8786,7 @@
   }
  },
  "learned": {
-  "bars": 3592,
+  "bars": 3593,
   "events": 1931,
   "win": [
    {
@@ -8879,7 +8910,25 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
