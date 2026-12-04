@@ -707,7 +707,7 @@
    "entry": 105.5853,
    "sl": 105.81408229216154,
    "tp": 105.12773541567692,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -723,7 +723,7 @@
    "entry": 105.5853,
    "sl": 105.81408229216154,
    "tp": 105.12773541567692,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9098,7 +9098,7 @@
    ]
   }
  ],
- "lastEvalT": 1796378400000,
+ "lastEvalT": 1796382000000,
  "adaptive": {
   "start": 100000,
   "balance": 89399.8484741099,
@@ -9657,14 +9657,14 @@
  },
  "reportDay": "2026-12-04",
  "skipReview": {
-  "n": 433,
-  "wouldLose": 284,
+  "n": 435,
+  "wouldLose": 286,
   "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796385121906,
- "lastBarT": 1796382000000,
- "price": 105.77692,
+ "lastRun": 1796386022128,
+ "lastBarT": 1796385600000,
+ "price": 105.84814,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9755,8 +9755,8 @@
   }
  },
  "learned": {
-  "bars": 3590,
-  "events": 1950,
+  "bars": 3591,
+  "events": 1952,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9826,9 +9826,9 @@
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "*",
-    "n": 180,
-    "winRate": 0.36666666666666664,
-    "avgR": 0.0862507054099574
+    "n": 181,
+    "winRate": 0.36464088397790057,
+    "avgR": 0.080176873319421
    }
   ]
  },
