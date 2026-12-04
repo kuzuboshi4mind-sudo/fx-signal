@@ -588,6 +588,22 @@
  },
  "log": [
   {
+   "t": 1796346000000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 161.08757,
+   "sl": 160.9142759921454,
+   "tp": 161.4341580157092,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796328000000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -8518,12 +8534,12 @@
    ]
   }
  ],
- "lastEvalT": 1796342400000,
+ "lastEvalT": 1796346000000,
  "reportDay": "2026-12-04",
  "version": 1,
- "lastRun": 1796349121004,
- "lastBarT": 1796346000000,
- "price": 161.01675,
+ "lastRun": 1796350020196,
+ "lastBarT": 1796349600000,
+ "price": 161.08757,
  "equity": 96017.55942018349,
  "unreal": 0,
  "config": {
@@ -8614,8 +8630,8 @@
   }
  },
  "learned": {
-  "bars": 3580,
-  "events": 1920,
+  "bars": 3581,
+  "events": 1921,
   "win": [
    {
     "name": "陰の包み足",
@@ -8730,7 +8746,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,

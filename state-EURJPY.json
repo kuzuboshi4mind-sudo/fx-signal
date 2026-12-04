@@ -583,6 +583,21 @@
  },
  "log": [
   {
+   "t": 1796346000000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 174.16078,
+   "sl": 173.9608655409458,
+   "tp": 174.56060891810833,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796342400000,
    "pattern": "pullback_dn",
    "name": "下降トレンドの戻り",
@@ -648,7 +663,7 @@
    "entry": 173.70538,
    "sl": 173.47517402798894,
    "tp": 174.1657919440221,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -664,7 +679,7 @@
    "entry": 173.70538,
    "sl": 173.47517402798894,
    "tp": 174.1657919440221,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -680,7 +695,7 @@
    "entry": 173.70538,
    "sl": 173.47517402798894,
    "tp": 174.1657919440221,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8399,7 +8414,7 @@
    ]
   }
  ],
- "lastEvalT": 1796342400000,
+ "lastEvalT": 1796346000000,
  "adaptive": {
   "start": 100000,
   "balance": 113336.46255191878,
@@ -9223,20 +9238,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 114143.49255191881
+  "equity": 114274.08255191873
  },
  "reportDay": "2026-12-04",
  "skipReview": {
-  "n": 425,
+  "n": 428,
   "wouldLose": 284,
-  "wouldWin": 141
+  "wouldWin": 144
  },
  "version": 1,
- "lastRun": 1796349121428,
- "lastBarT": 1796346000000,
- "price": 174.11725,
- "equity": 126551.50235485176,
- "unreal": 1056.4000000002238,
+ "lastRun": 1796350020586,
+ "lastBarT": 1796349600000,
+ "price": 174.16078,
+ "equity": 126986.80235485152,
+ "unreal": 1491.6999999999803,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -9325,8 +9340,8 @@
   }
  },
  "learned": {
-  "bars": 3580,
-  "events": 1819,
+  "bars": 3581,
+  "events": 1822,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9401,12 +9416,12 @@
     "avgR": 0.13044307321879084
    },
    {
-    "name": "MACD売りクロス",
-    "dir": "short",
-    "key": "against|trend",
-    "n": 22,
-    "winRate": 0.36363636363636365,
-    "avgR": 0.09006255245360287
+    "name": "RSI売られすぎ反発",
+    "dir": "long",
+    "key": "*",
+    "n": 53,
+    "winRate": 0.33962264150943394,
+    "avgR": 0.09731707194914627
    }
   ]
  },
@@ -9482,7 +9497,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9895,6 +9919,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 112378.686243344
+  "equity": 112770.45624334378
  }
 }
