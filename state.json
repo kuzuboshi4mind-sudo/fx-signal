@@ -599,6 +599,22 @@
  },
  "log": [
   {
+   "t": 1796360400000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 160.73668,
+   "sl": 160.90902157091668,
+   "tp": 160.39199685816666,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796353200000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -606,7 +622,7 @@
    "entry": 160.85118,
    "sl": 160.67394409526824,
    "tp": 161.20565180946355,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -650,7 +666,7 @@
    "entry": 160.8737,
    "sl": 160.68120846522723,
    "tp": 161.25868306954558,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8573,14 +8589,14 @@
    ]
   }
  ],
- "lastEvalT": 1796356800000,
+ "lastEvalT": 1796360400000,
  "reportDay": "2026-12-04",
  "version": 1,
- "lastRun": 1796363520967,
- "lastBarT": 1796360400000,
- "price": 160.76239,
- "equity": 96740.65942018337,
- "unreal": 723.0999999998744,
+ "lastRun": 1796364420767,
+ "lastBarT": 1796364000000,
+ "price": 160.73668,
+ "equity": 96997.7594201834,
+ "unreal": 980.1999999999111,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -8669,8 +8685,8 @@
   }
  },
  "learned": {
-  "bars": 3584,
-  "events": 1922,
+  "bars": 3585,
+  "events": 1923,
   "win": [
    {
     "name": "陰の包み足",
@@ -8785,7 +8801,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -9768,8 +9794,8 @@
   "equity": 106576.3247340755
  },
  "skipReview": {
-  "n": 418,
-  "wouldLose": 291,
+  "n": 420,
+  "wouldLose": 293,
   "wouldWin": 127
  },
  "latest": {
@@ -10331,6 +10357,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 97890.09691925651
+  "equity": 98147.19691925654
  }
 }

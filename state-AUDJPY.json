@@ -684,6 +684,39 @@
  },
  "log": [
   {
+   "t": 1796360400000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 105.86215,
+   "sl": 106.06273697824578,
+   "tp": 105.46097604350842,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796360400000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 105.86215,
+   "sl": 106.06273697824578,
+   "tp": 105.46097604350842,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796353200000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -8966,7 +8999,7 @@
    ]
   }
  ],
- "lastEvalT": 1796356800000,
+ "lastEvalT": 1796360400000,
  "adaptive": {
   "start": 100000,
   "balance": 87699.38433431365,
@@ -9518,7 +9551,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88787.24433431363
+  "equity": 88953.41433431364
  },
  "reportDay": "2026-12-04",
  "skipReview": {
@@ -9527,9 +9560,9 @@
   "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796363522491,
- "lastBarT": 1796360400000,
- "price": 105.91754,
+ "lastRun": 1796364422282,
+ "lastBarT": 1796364000000,
+ "price": 105.86215,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9620,7 +9653,7 @@
   }
  },
  "learned": {
-  "bars": 3584,
+  "bars": 3585,
   "events": 1945,
   "win": [
    {
@@ -9783,7 +9816,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
