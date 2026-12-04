@@ -595,7 +595,7 @@
    "entry": 174.08148,
    "sl": 173.86737709057113,
    "tp": 174.50968581885775,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -610,7 +610,7 @@
    "entry": 173.87494,
    "sl": 174.08856544092342,
    "tp": 173.44768911815322,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8483,9 +8483,10 @@
  "lastEvalT": 1796385600000,
  "adaptive": {
   "start": 100000,
-  "balance": 113336.46255191878,
+  "balance": 115439.31475110777,
   "startT": 1791953874927,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -8497,10 +8498,12 @@
     "tp": 174.549190733063,
     "barT": 1796320800000,
     "openT": 1796321221566,
-    "deadline": 1796407621566
-   }
-  ],
-  "trades": [
+    "deadline": 1796407621566,
+    "exit": 174.549190733063,
+    "closeT": 1796389200000,
+    "reason": "tp",
+    "pnl": 2102.8521991889875
+   },
    {
     "key": "ema_cross_dn|short|3|1",
     "dir": "short",
@@ -9304,18 +9307,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 113729.2525519188
+  "equity": 115439.31475110777
  },
  "reportDay": "2026-12-04",
  "skipReview": {
-  "n": 430,
-  "wouldLose": 286,
-  "wouldWin": 144
+  "n": 432,
+  "wouldLose": 287,
+  "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796390521001,
+ "lastRun": 1796391421520,
  "lastBarT": 1796389200000,
- "price": 173.97917,
+ "price": 174.28486,
  "equity": 123114.3228002666,
  "unreal": 0,
  "config": {
@@ -9407,7 +9410,7 @@
  },
  "learned": {
   "bars": 3592,
-  "events": 1825,
+  "events": 1827,
   "win": [
    {
     "name": "RSI買われすぎ反落",
