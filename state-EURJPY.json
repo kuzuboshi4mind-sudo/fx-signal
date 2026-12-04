@@ -588,6 +588,21 @@
  },
  "log": [
   {
+   "t": 1796396400000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 174.03857,
+   "sl": 173.79277958985324,
+   "tp": 174.5301508202935,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796382000000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -8480,7 +8495,7 @@
    ]
   }
  ],
- "lastEvalT": 1796392800000,
+ "lastEvalT": 1796396400000,
  "adaptive": {
   "start": 100000,
   "balance": 115439.31475110777,
@@ -9316,9 +9331,9 @@
   "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796399520848,
- "lastBarT": 1796396400000,
- "price": 173.96256,
+ "lastRun": 1796400421360,
+ "lastBarT": 1796400000000,
+ "price": 174.03857,
  "equity": 123114.3228002666,
  "unreal": 0,
  "config": {
@@ -9409,7 +9424,7 @@
   }
  },
  "learned": {
-  "bars": 3594,
+  "bars": 3595,
   "events": 1827,
   "win": [
    {
@@ -9566,7 +9581,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
