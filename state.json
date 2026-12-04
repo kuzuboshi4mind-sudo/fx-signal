@@ -599,6 +599,22 @@
  },
  "log": [
   {
+   "t": 1796353200000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 160.85118,
+   "sl": 160.67394409526824,
+   "tp": 161.20565180946355,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796349600000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -8557,14 +8573,14 @@
    ]
   }
  ],
- "lastEvalT": 1796349600000,
+ "lastEvalT": 1796353200000,
  "reportDay": "2026-12-04",
  "version": 1,
- "lastRun": 1796356320643,
- "lastBarT": 1796353200000,
- "price": 160.8537,
- "equity": 95827.55942018343,
- "unreal": -190.00000000005457,
+ "lastRun": 1796357220680,
+ "lastBarT": 1796356800000,
+ "price": 160.85118,
+ "equity": 95852.75942018347,
+ "unreal": -164.80000000001382,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -8653,7 +8669,7 @@
   }
  },
  "learned": {
-  "bars": 3582,
+  "bars": 3583,
   "events": 1922,
   "win": [
    {
@@ -8769,7 +8785,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -10315,6 +10341,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 96976.99691925658
+  "equity": 97002.19691925662
  }
 }

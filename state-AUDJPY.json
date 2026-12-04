@@ -684,6 +684,37 @@
  },
  "log": [
   {
+   "t": 1796353200000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 106.28616,
+   "sl": 106.47510045997736,
+   "tp": 105.90827908004528,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796353200000,
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "entry": 106.28616,
+   "sl": 106.47510045997736,
+   "tp": 105.90827908004528,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796349600000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -8935,12 +8966,39 @@
    ]
   }
  ],
- "lastEvalT": 1796349600000,
+ "lastEvalT": 1796353200000,
  "adaptive": {
   "start": 100000,
   "balance": 86565.7415744495,
   "startT": 1791967922952,
-  "positions": [],
+  "positions": [
+   {
+    "key": "ema_cross_dn|short|3|1",
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 3000,
+    "entry": 106.28016,
+    "sl": 106.46910045997735,
+    "tp": 105.71333862006792,
+    "barT": 1796356800000,
+    "openT": 1796357222369,
+    "deadline": 1796616422369
+   },
+   {
+    "key": "ema_cross_dn|short|2|1",
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 3000,
+    "entry": 106.28016,
+    "sl": 106.46910045997735,
+    "tp": 105.90227908004528,
+    "barT": 1796356800000,
+    "openT": 1796357222369,
+    "deadline": 1796616422369
+   }
+  ],
   "trades": [
    {
     "key": "ema_cross_up|long|3|1",
@@ -9456,7 +9514,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 86565.7415744495
+  "equity": 86529.7415744495
  },
  "reportDay": "2026-12-04",
  "skipReview": {
@@ -9465,9 +9523,9 @@
   "wouldWin": 146
  },
  "version": 1,
- "lastRun": 1796356322168,
- "lastBarT": 1796353200000,
- "price": 106.3015,
+ "lastRun": 1796357222369,
+ "lastBarT": 1796356800000,
+ "price": 106.28616,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9558,7 +9616,7 @@
   }
  },
  "learned": {
-  "bars": 3582,
+  "bars": 3583,
   "events": 1942,
   "win": [
    {
@@ -9721,7 +9779,25 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
