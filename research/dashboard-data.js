@@ -50,7 +50,7 @@ try { navRows = rd('nav.json').points.map((p) => ({ at: jst(p.t), nav: Math.roun
 
 // 4) 20年予測（2026-11-19 に示したシナリオ、利益は再投資）
 const proj = [];
-const sc = { 本番: { base: BASE, rates: { 悪い: -0.05, ふつう: 0.04, 良い: 0.08, とても良い: 0.14 } }, デモ: { base: 2200000, rates: { 悪い: -0.05, ふつう: 0.05, 良い: 0.15, とても良い: 0.25 } } };
+const sc = { 本番: { base: BASE, rates: { 悪い: -0.073, ふつう: 0.035, 良い: 0.069, とても良い: 0.136 } }, デモ: { base: 2200000, rates: { 悪い: -0.05, ふつう: 0.05, 良い: 0.15, とても良い: 0.25 } } };
 for (const [side, { base, rates }] of Object.entries(sc)) for (const [name, r] of Object.entries(rates)) for (let y = 0; y <= 20; y++) proj.push({ side, scenario: name, year: y, value: Math.round(base * Math.pow(1 + r, y)) });
 
 const out = { live_trades: liveRows, live_open: liveOpen, demo_accounts: sumRows, demo_daily: demoDaily, live_nav: navRows, projection: proj };
