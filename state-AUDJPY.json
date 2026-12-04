@@ -9551,7 +9551,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88953.41433431364
+  "equity": 88869.74433431364
  },
  "reportDay": "2026-12-04",
  "skipReview": {
@@ -9560,9 +9560,9 @@
   "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796364422282,
+ "lastRun": 1796365322069,
  "lastBarT": 1796364000000,
- "price": 105.86215,
+ "price": 105.89004,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9816,27 +9816,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "直近の実績不振で一時停止",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
