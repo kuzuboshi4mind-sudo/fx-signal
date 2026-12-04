@@ -8328,7 +8328,7 @@
    ]
   }
  ],
- "lastEvalT": 1796360400000,
+ "lastEvalT": 1796364000000,
  "adaptive": {
   "start": 100000,
   "balance": 97112.76208726248,
@@ -8943,9 +8943,9 @@
   "wouldWin": 134
  },
  "version": 1,
- "lastRun": 1796367122587,
- "lastBarT": 1796364000000,
- "price": 86.62392,
+ "lastRun": 1796368022930,
+ "lastBarT": 1796367600000,
+ "price": 86.53772,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -9036,7 +9036,7 @@
   }
  },
  "learned": {
-  "bars": 3585,
+  "bars": 3586,
   "events": 1913,
   "win": [
    {
@@ -9086,6 +9086,14 @@
     "n": 24,
     "winRate": 0.375,
     "avgR": 0.08245159177950363
+   },
+   {
+    "name": "MACD売りクロス",
+    "dir": "short",
+    "key": "against|trend",
+    "n": 20,
+    "winRate": 0.35,
+    "avgR": 0.004798975521284499
    }
   ]
  },

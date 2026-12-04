@@ -599,6 +599,22 @@
  },
  "log": [
   {
+   "t": 1796364000000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 160.88478,
+   "sl": 160.71057139843452,
+   "tp": 161.23319720313097,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796360400000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -8589,14 +8605,14 @@
    ]
   }
  ],
- "lastEvalT": 1796360400000,
+ "lastEvalT": 1796364000000,
  "reportDay": "2026-12-04",
  "version": 1,
- "lastRun": 1796367120662,
- "lastBarT": 1796364000000,
- "price": 160.81994,
- "equity": 96165.15942018344,
- "unreal": 147.59999999995443,
+ "lastRun": 1796368020677,
+ "lastBarT": 1796367600000,
+ "price": 160.88478,
+ "equity": 95516.7594201834,
+ "unreal": -500.8000000000834,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -8685,7 +8701,7 @@
   }
  },
  "learned": {
-  "bars": 3585,
+  "bars": 3586,
   "events": 1924,
   "win": [
    {
@@ -8801,7 +8817,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -10347,6 +10373,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 97314.59691925658
+  "equity": 96666.19691925654
  }
 }

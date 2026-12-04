@@ -684,6 +684,22 @@
  },
  "log": [
   {
+   "t": 1796364000000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 105.86218,
+   "sl": 105.65529709162891,
+   "tp": 106.27594581674217,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796360400000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -8999,7 +9015,7 @@
    ]
   }
  ],
- "lastEvalT": 1796360400000,
+ "lastEvalT": 1796364000000,
  "adaptive": {
   "start": 100000,
   "balance": 87699.38433431365,
@@ -9551,7 +9567,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88649.57433431363
+  "equity": 88953.32433431366
  },
  "reportDay": "2026-12-04",
  "skipReview": {
@@ -9560,9 +9576,9 @@
   "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796367122171,
- "lastBarT": 1796364000000,
- "price": 105.96343,
+ "lastRun": 1796368022443,
+ "lastBarT": 1796367600000,
+ "price": 105.86218,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -9653,7 +9669,7 @@
   }
  },
  "learned": {
-  "bars": 3585,
+  "bars": 3586,
   "events": 1947,
   "win": [
    {
@@ -9816,7 +9832,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
