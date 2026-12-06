@@ -611,7 +611,7 @@
    "entry": 160.58645,
    "sl": 160.77935568715122,
    "tp": 160.20063862569756,
-   "status": "open",
+   "status": "expired",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -626,7 +626,7 @@
    "entry": 160.58645,
    "sl": 160.77935568715122,
    "tp": 160.20063862569756,
-   "status": "open",
+   "status": "expired",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8693,7 +8693,7 @@
  "lastEvalT": 1796414400000,
  "reportDay": "2026-12-06",
  "version": 1,
- "lastRun": 1796561520872,
+ "lastRun": 1796562420527,
  "lastBarT": 1796418000000,
  "price": 160.71725,
  "equity": 94140.36506153371,
@@ -8786,8 +8786,8 @@
   }
  },
  "learned": {
-  "bars": 3568,
-  "events": 1913,
+  "bars": 3567,
+  "events": 1912,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -8811,7 +8811,7 @@
     "key": "against|range",
     "n": 33,
     "winRate": 0.42424242424242425,
-    "avgR": 0.2513232295623186
+    "avgR": 0.25132322956147835
    },
    {
     "name": "陰の包み足",
@@ -8827,7 +8827,7 @@
     "key": "against|range",
     "n": 21,
     "winRate": 0.38095238095238093,
-    "avgR": 0.12092538039189771
+    "avgR": 0.12092538039133832
    }
   ]
  },
