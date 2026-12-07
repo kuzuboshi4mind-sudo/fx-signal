@@ -604,6 +604,22 @@
  },
  "log": [
   {
+   "t": 1796634000000,
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "entry": 160.46614,
+   "sl": 160.61990552688584,
+   "tp": 160.1586089462283,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796626800000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -8771,12 +8787,12 @@
    ]
   }
  ],
- "lastEvalT": 1796630400000,
+ "lastEvalT": 1796634000000,
  "reportDay": "2026-12-07",
  "version": 1,
- "lastRun": 1796637120262,
- "lastBarT": 1796634000000,
- "price": 160.51129,
+ "lastRun": 1796638020606,
+ "lastBarT": 1796637600000,
+ "price": 160.46614,
  "equity": 94140.36506153371,
  "unreal": 0,
  "config": {
@@ -8892,7 +8908,7 @@
     "key": "against|range",
     "n": 33,
     "winRate": 0.42424242424242425,
-    "avgR": 0.2513232295600977
+    "avgR": 0.2513232295598932
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -8900,7 +8916,7 @@
     "key": "*",
     "n": 35,
     "winRate": 0.37142857142857144,
-    "avgR": 0.13416255661310805
+    "avgR": 0.1341625566069644
    },
    {
     "name": "陰の包み足",
@@ -8991,12 +9007,49 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
   "startT": 1791916832223,
-  "positions": [],
+  "positions": [
+   {
+    "key": "ema_cross_dn|long|3|1",
+    "dir": "long",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)（逆向き）",
+    "units": 4000,
+    "entry": 160.47114,
+    "sl": 160.31737447311414,
+    "tp": 160.93243658065754,
+    "barT": 1796637600000,
+    "openT": 1796638020606,
+    "deadline": 1796724420606
+   },
+   {
+    "key": "ema_cross_dn|long|2|1",
+    "dir": "long",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)（逆向き）",
+    "units": 4000,
+    "entry": 160.47114,
+    "sl": 160.31737447311414,
+    "tp": 160.7786710537717,
+    "barT": 1796637600000,
+    "openT": 1796638020606,
+    "deadline": 1796724420606
+   }
+  ],
   "trades": [
    {
     "key": "pullback_dn|long|3|1",
@@ -9971,7 +10024,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 106576.3247340755
+  "equity": 106536.32473407555
  },
  "skipReview": {
   "n": 431,
