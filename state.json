@@ -6,7 +6,18 @@
   "balance": 94140.36506153371,
   "riskPct": 2,
   "startT": 1791866315262,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "units": 11000,
+   "entry": 160.36402,
+   "sl": 160.52610298925114,
+   "tp": 160.05485402149773,
+   "barT": 1796641200000,
+   "openT": 1796641620631,
+   "deadline": 1796728020631
+  },
   "trades": [
    {
     "dir": "short",
@@ -603,6 +614,33 @@
   ]
  },
  "log": [
+  {
+   "t": 1796637600000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 160.36902,
+   "sl": 160.52610298925114,
+   "tp": 160.05485402149773,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1796637600000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 160.36902,
+   "sl": 160.52610298925114,
+   "tp": 160.05485402149773,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1796634000000,
    "pattern": "ema_cross_dn",
@@ -8787,14 +8825,14 @@
    ]
   }
  ],
- "lastEvalT": 1796634000000,
+ "lastEvalT": 1796637600000,
  "reportDay": "2026-12-07",
  "version": 1,
- "lastRun": 1796640720772,
- "lastBarT": 1796637600000,
- "price": 160.39935,
- "equity": 94140.36506153371,
- "unreal": 0,
+ "lastRun": 1796641620631,
+ "lastBarT": 1796641200000,
+ "price": 160.36902,
+ "equity": 94085.36506153375,
+ "unreal": -54.99999999994998,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -8908,7 +8946,7 @@
     "key": "against|range",
     "n": 33,
     "winRate": 0.42424242424242425,
-    "avgR": 0.2513232295598932
+    "avgR": 0.25132322956030995
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -8916,7 +8954,7 @@
     "key": "*",
     "n": 35,
     "winRate": 0.37142857142857144,
-    "avgR": 0.1341625566069644
+    "avgR": 0.13416255661948326
    },
    {
     "name": "陰の包み足",
@@ -9007,25 +9045,28 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
-  "balance": 106576.3247340755,
+  "balance": 105323.84473407564,
   "startT": 1791916832223,
-  "positions": [
-   {
-    "key": "ema_cross_dn|long|3|1",
-    "dir": "long",
-    "pattern": "ema_cross_dn",
-    "name": "デッドクロス(EMA20/50)（逆向き）",
-    "units": 4000,
-    "entry": 160.47114,
-    "sl": 160.31737447311414,
-    "tp": 160.93243658065754,
-    "barT": 1796637600000,
-    "openT": 1796638020606,
-    "deadline": 1796724420606
-   },
+  "positions": [],
+  "trades": [
    {
     "key": "ema_cross_dn|long|2|1",
     "dir": "long",
@@ -9037,10 +9078,29 @@
     "tp": 160.7786710537717,
     "barT": 1796637600000,
     "openT": 1796638020606,
-    "deadline": 1796724420606
-   }
-  ],
-  "trades": [
+    "deadline": 1796724420606,
+    "exit": 160.31458,
+    "closeT": 1796641200000,
+    "reason": "sl",
+    "pnl": -626.2399999999388
+   },
+   {
+    "key": "ema_cross_dn|long|3|1",
+    "dir": "long",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)（逆向き）",
+    "units": 4000,
+    "entry": 160.47114,
+    "sl": 160.31737447311414,
+    "tp": 160.93243658065754,
+    "barT": 1796637600000,
+    "openT": 1796638020606,
+    "deadline": 1796724420606,
+    "exit": 160.31458,
+    "closeT": 1796641200000,
+    "reason": "sl",
+    "pnl": -626.2399999999388
+   },
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -10014,7 +10074,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 106002.00473407556
+  "equity": 105323.84473407564
  },
  "skipReview": {
   "n": 432,
@@ -10308,7 +10368,18 @@
   "balance": 95289.80256060685,
   "riskPct": 2,
   "startT": 1793840366022,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "units": 11000,
+   "entry": 160.36402,
+   "sl": 160.52610298925114,
+   "tp": 160.05485402149773,
+   "barT": 1796641200000,
+   "openT": 1796641620631,
+   "deadline": 1796728020631
+  },
   "trades": [
    {
     "dir": "short",
@@ -10583,6 +10654,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 95289.80256060685
+  "equity": 95234.8025606069
  }
 }
