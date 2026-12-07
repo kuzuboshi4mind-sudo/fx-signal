@@ -588,6 +588,34 @@
  },
  "log": [
   {
+   "t": 1796652000000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 174.20838,
+   "sl": 174.4062088381304,
+   "tp": 173.8127223237392,
+   "status": "open",
+   "shadow": true,
+   "skipped": false
+  },
+  {
+   "t": 1796652000000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 174.20838,
+   "sl": 174.4062088381304,
+   "tp": 173.8127223237392,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796648400000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -595,7 +623,7 @@
    "entry": 174.30431,
    "sl": 174.11951125124418,
    "tp": 174.6739074975116,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -611,7 +639,7 @@
    "entry": 174.25774,
    "sl": 174.07042127363232,
    "tp": 174.6323774527354,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -627,7 +655,7 @@
    "entry": 174.22325,
    "sl": 174.03958367929633,
    "tp": 174.59058264140734,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -642,7 +670,7 @@
    "entry": 174.22325,
    "sl": 174.03958367929633,
    "tp": 174.59058264140734,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -658,7 +686,7 @@
    "entry": 174.22325,
    "sl": 174.03958367929633,
    "tp": 174.59058264140734,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -690,7 +718,7 @@
    "entry": 174.2557,
    "sl": 174.07699107184663,
    "tp": 174.61311785630673,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -706,7 +734,7 @@
    "entry": 174.2557,
    "sl": 174.07699107184663,
    "tp": 174.61311785630673,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8733,7 +8761,7 @@
    ]
   }
  ],
- "lastEvalT": 1796648400000,
+ "lastEvalT": 1796652000000,
  "adaptive": {
   "start": 100000,
   "balance": 115439.31475110777,
@@ -9574,18 +9602,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 115870.65475110775
+  "equity": 116054.46475110776
  },
- "reportDay": "2026-12-07",
+ "reportDay": "2026-12-08",
  "skipReview": {
-  "n": 438,
-  "wouldLose": 293,
+  "n": 445,
+  "wouldLose": 300,
   "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796655121088,
- "lastBarT": 1796652000000,
- "price": 174.14711,
+ "lastRun": 1796656021009,
+ "lastBarT": 1796655600000,
+ "price": 174.20838,
  "equity": 123114.3228002666,
  "unreal": 0,
  "config": {
@@ -9677,7 +9705,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1815,
+  "events": 1817,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9685,7 +9713,7 @@
     "key": "against|trend",
     "n": 26,
     "winRate": 0.46153846153846156,
-    "avgR": 0.4337156449871949
+    "avgR": 0.43371564497996223
    },
    {
     "name": "ボリバン上限から回帰",
@@ -9693,7 +9721,7 @@
     "key": "against|trend",
     "n": 24,
     "winRate": 0.4166666666666667,
-    "avgR": 0.38383712784010465
+    "avgR": 0.38383712783200385
    },
    {
     "name": "陰の包み足",
@@ -9707,9 +9735,9 @@
     "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "key": "against|range",
-    "n": 21,
-    "winRate": 0.42857142857142855,
-    "avgR": 0.2642860651469546
+    "n": 20,
+    "winRate": 0.45,
+    "avgR": 0.32881911295875965
    },
    {
     "name": "デッドクロス(EMA20/50)",
@@ -9717,15 +9745,15 @@
     "key": "*",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21824561507728746
+    "avgR": 0.21824561507704054
    },
    {
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 141,
-    "winRate": 0.3829787234042553,
-    "avgR": 0.14813615727344884
+    "n": 140,
+    "winRate": 0.38571428571428573,
+    "avgR": 0.15652552190462232
    },
    {
     "name": "MACD買いクロス",
@@ -9733,7 +9761,7 @@
     "key": "*",
     "n": 126,
     "winRate": 0.3492063492063492,
-    "avgR": 0.11672939933606225
+    "avgR": 0.1167293993302685
    },
    {
     "name": "ボリバン下限から回帰",
@@ -9741,7 +9769,7 @@
     "key": "with|range",
     "n": 17,
     "winRate": 0.35294117647058826,
-    "avgR": 0.13044307326658225
+    "avgR": 0.13044307322236037
    },
    {
     "name": "MACD売りクロス",
@@ -9749,7 +9777,7 @@
     "key": "against|trend",
     "n": 22,
     "winRate": 0.36363636363636365,
-    "avgR": 0.09006255245496074
+    "avgR": 0.09006255245370429
    },
    {
     "name": "20本安値ブレイク",
@@ -9757,7 +9785,7 @@
     "key": "*",
     "n": 139,
     "winRate": 0.3597122302158273,
-    "avgR": 0.0638015243191978
+    "avgR": 0.0638015243189864
    }
   ]
  },
@@ -9833,7 +9861,25 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
