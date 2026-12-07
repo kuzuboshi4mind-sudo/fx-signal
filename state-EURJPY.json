@@ -595,7 +595,7 @@
    "entry": 174.06366,
    "sl": 174.22796346108825,
    "tp": 173.73505307782352,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -612,7 +612,7 @@
    "entry": 174.06366,
    "sl": 174.22796346108825,
    "tp": 173.73505307782352,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -628,7 +628,7 @@
    "entry": 174.06938,
    "sl": 174.23107911194117,
    "tp": 173.74598177611762,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -645,7 +645,7 @@
    "entry": 174.10047,
    "sl": 174.26792465053535,
    "tp": 173.76556069892933,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9447,18 +9447,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 115696.65475110777
+  "equity": 116066.85475110778
  },
  "reportDay": "2026-12-07",
  "skipReview": {
-  "n": 433,
-  "wouldLose": 288,
+  "n": 437,
+  "wouldLose": 292,
   "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796631720639,
+ "lastRun": 1796632621586,
  "lastBarT": 1796630400000,
- "price": 174.08911,
+ "price": 174.21251,
  "equity": 123114.3228002666,
  "unreal": 0,
  "config": {
@@ -9550,7 +9550,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1812,
+  "events": 1815,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9596,9 +9596,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 140,
-    "winRate": 0.38571428571428573,
-    "avgR": 0.15642991356547448
+    "n": 141,
+    "winRate": 0.3829787234042553,
+    "avgR": 0.14813615726786866
    },
    {
     "name": "MACD買いクロス",
