@@ -9557,9 +9557,9 @@
   "wouldWin": 132
  },
  "version": 1,
- "lastRun": 1796634421550,
+ "lastRun": 1796635321392,
  "lastBarT": 1796634000000,
- "price": 208.92224,
+ "price": 208.8075,
  "equity": 92663.99068403908,
  "unreal": 0,
  "config": {
@@ -9793,18 +9793,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9838,7 +9827,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100045.32
+  "equity": 99930.58000000002
  },
  "newsfree": {
   "start": 100000,
