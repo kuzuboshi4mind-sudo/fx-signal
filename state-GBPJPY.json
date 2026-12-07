@@ -716,6 +716,21 @@
  },
  "log": [
   {
+   "t": 1796641200000,
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "entry": 208.44446,
+   "sl": 208.6688291464187,
+   "tp": 207.99572170716257,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796637600000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -8395,12 +8410,26 @@
    ]
   }
  ],
- "lastEvalT": 1796637600000,
+ "lastEvalT": 1796641200000,
  "adaptive": {
   "start": 100000,
   "balance": 88080.55763189693,
   "startT": 1791953875407,
-  "positions": [],
+  "positions": [
+   {
+    "key": "ema_cross_dn|short|2|1.5",
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 1000,
+    "entry": 208.43446,
+    "sl": 208.77101371962806,
+    "tp": 207.98572170716258,
+    "barT": 1796644800000,
+    "openT": 1796645221326,
+    "deadline": 1796731621326
+   }
+  ],
   "trades": [
    {
     "key": "engulf_dn|short|2|1",
@@ -9596,7 +9625,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88080.55763189693
+  "equity": 88070.55763189694
  },
  "reportDay": "2026-12-07",
  "skipReview": {
@@ -9605,9 +9634,9 @@
   "wouldWin": 132
  },
  "version": 1,
- "lastRun": 1796644321170,
- "lastBarT": 1796641200000,
- "price": 208.60986,
+ "lastRun": 1796645221326,
+ "lastBarT": 1796644800000,
+ "price": 208.44446,
  "equity": 92663.99068403908,
  "unreal": 0,
  "config": {
@@ -9707,7 +9736,7 @@
     "key": "against|trend",
     "n": 25,
     "winRate": 0.52,
-    "avgR": 0.5357599701564291
+    "avgR": 0.5357599701564304
    },
    {
     "name": "陰の包み足",
@@ -9739,7 +9768,7 @@
     "key": "against|trend",
     "n": 28,
     "winRate": 0.4642857142857143,
-    "avgR": 0.3675488959167285
+    "avgR": 0.3675488959734362
    },
    {
     "name": "RSI買われすぎ反落",
@@ -9747,7 +9776,7 @@
     "key": "*",
     "n": 39,
     "winRate": 0.4358974358974359,
-    "avgR": 0.3069530707964833
+    "avgR": 0.30695307079650536
    },
    {
     "name": "陰の包み足",
@@ -9755,7 +9784,7 @@
     "key": "*",
     "n": 133,
     "winRate": 0.42105263157894735,
-    "avgR": 0.25469932176227517
+    "avgR": 0.2546993217759479
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -9763,7 +9792,7 @@
     "key": "against|range",
     "n": 22,
     "winRate": 0.45454545454545453,
-    "avgR": 0.33459819511589156
+    "avgR": 0.33459819518544465
    },
    {
     "name": "RSI売られすぎ反発",
@@ -9841,7 +9870,16 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9875,7 +9913,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99732.94000000002
+  "equity": 99567.54000000001
  },
  "newsfree": {
   "start": 100000,
