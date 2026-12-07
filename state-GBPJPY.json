@@ -739,7 +739,7 @@
    "entry": 208.24298,
    "sl": 208.46783706453164,
    "tp": 207.79326587093666,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -755,7 +755,7 @@
    "entry": 208.24298,
    "sl": 208.46783706453164,
    "tp": 207.79326587093666,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -8457,7 +8457,7 @@
  "lastEvalT": 1796652000000,
  "adaptive": {
   "start": 100000,
-  "balance": 88080.55763189693,
+  "balance": 87181.12937377032,
   "startT": 1791953875407,
   "positions": [
    {
@@ -8472,6 +8472,25 @@
     "barT": 1796644800000,
     "openT": 1796645221326,
     "deadline": 1796731621326
+   }
+  ],
+  "trades": [
+   {
+    "key": "engulf_dn|short|2|1",
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 2000,
+    "entry": 208.23298,
+    "sl": 208.45783706453165,
+    "tp": 207.78326587093667,
+    "barT": 1796648400000,
+    "openT": 1796648821538,
+    "deadline": 1796735221538,
+    "exit": 208.45783706453165,
+    "closeT": 1796655600000,
+    "reason": "sl",
+    "pnl": -449.71412906329533
    },
    {
     "key": "engulf_dn|short|3|1",
@@ -8484,23 +8503,12 @@
     "tp": 207.55840880640503,
     "barT": 1796648400000,
     "openT": 1796648821538,
-    "deadline": 1796735221538
+    "deadline": 1796735221538,
+    "exit": 208.45783706453165,
+    "closeT": 1796655600000,
+    "reason": "sl",
+    "pnl": -449.71412906329533
    },
-   {
-    "key": "engulf_dn|short|2|1",
-    "dir": "short",
-    "pattern": "engulf_dn",
-    "name": "陰の包み足",
-    "units": 2000,
-    "entry": 208.23298,
-    "sl": 208.45783706453165,
-    "tp": 207.78326587093667,
-    "barT": 1796648400000,
-    "openT": 1796648821538,
-    "deadline": 1796735221538
-   }
-  ],
-  "trades": [
    {
     "key": "engulf_dn|short|2|1",
     "dir": "short",
@@ -9695,18 +9703,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 87798.98763189693
+  "equity": 87028.62937377032
  },
  "reportDay": "2026-12-08",
  "skipReview": {
-  "n": 406,
-  "wouldLose": 274,
+  "n": 407,
+  "wouldLose": 275,
   "wouldWin": 132
  },
  "version": 1,
- "lastRun": 1796656921346,
+ "lastRun": 1796657821158,
  "lastBarT": 1796655600000,
- "price": 208.32959,
+ "price": 208.58696,
  "equity": 92663.99068403908,
  "unreal": 0,
  "config": {
@@ -9798,7 +9806,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1789,
+  "events": 1791,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9852,9 +9860,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 132,
-    "winRate": 0.4166666666666667,
-    "avgR": 0.24179299755415667
+    "n": 133,
+    "winRate": 0.41353383458646614,
+    "avgR": 0.23228901751029568
    },
    {
     "name": "RSI売られすぎ反発",
@@ -9868,9 +9876,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "with|range",
-    "n": 25,
-    "winRate": 0.4,
-    "avgR": 0.1768340697460472
+    "n": 26,
+    "winRate": 0.38461538461538464,
+    "avgR": 0.1307159767450701
    },
    {
     "name": "RSI売られすぎ反発",
@@ -9883,19 +9891,19 @@
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 20,
+   "wins": 8,
+   "recentLosses": 4,
+   "streak": 3,
+   "suspended": true
+  },
   "engulf_up": {
    "n": 13,
    "wins": 5,
    "recentLosses": 3,
    "streak": 0,
    "suspended": false
-  },
-  "engulf_dn": {
-   "n": 19,
-   "wins": 8,
-   "recentLosses": 4,
-   "streak": 2,
-   "suspended": true
   },
   "rsi_rebound": {
    "n": 2,
@@ -9974,7 +9982,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99452.67000000001
+  "equity": 99710.04000000002
  },
  "newsfree": {
   "start": 100000,
