@@ -611,7 +611,7 @@
    "entry": 174.20838,
    "sl": 174.4062088381304,
    "tp": 173.8127223237392,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -623,7 +623,7 @@
    "entry": 174.20838,
    "sl": 174.4062088381304,
    "tp": 173.8127223237392,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9625,14 +9625,14 @@
  },
  "reportDay": "2026-12-08",
  "skipReview": {
-  "n": 445,
-  "wouldLose": 300,
+  "n": 446,
+  "wouldLose": 301,
   "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796681221161,
+ "lastRun": 1796682120817,
  "lastBarT": 1796680800000,
- "price": 174.37943,
+ "price": 174.40266,
  "equity": 123114.3228002666,
  "unreal": 0,
  "config": {
@@ -9724,7 +9724,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1814,
+  "events": 1816,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9778,9 +9778,9 @@
     "name": "MACD買いクロス",
     "dir": "long",
     "key": "*",
-    "n": 125,
-    "winRate": 0.352,
-    "avgR": 0.12585822908598954
+    "n": 126,
+    "winRate": 0.35714285714285715,
+    "avgR": 0.14059913937901877
    },
    {
     "name": "MACD売りクロス",
@@ -9810,10 +9810,10 @@
  },
  "review": {
   "engulf_dn": {
-   "n": 16,
+   "n": 17,
    "wins": 8,
    "recentLosses": 4,
-   "streak": 2,
+   "streak": 3,
    "suspended": true
   },
   "macd_up": {
