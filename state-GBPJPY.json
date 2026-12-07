@@ -9625,7 +9625,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88070.55763189694
+  "equity": 88093.69763189692
  },
  "reportDay": "2026-12-07",
  "skipReview": {
@@ -9634,9 +9634,9 @@
   "wouldWin": 132
  },
  "version": 1,
- "lastRun": 1796645221326,
+ "lastRun": 1796646121670,
  "lastBarT": 1796644800000,
- "price": 208.44446,
+ "price": 208.42132,
  "equity": 92663.99068403908,
  "unreal": 0,
  "config": {
@@ -9870,16 +9870,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "デッドクロス(EMA20/50)",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9913,7 +9904,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99567.54000000001
+  "equity": 99544.40000000002
  },
  "newsfree": {
   "start": 100000,

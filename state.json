@@ -8844,11 +8844,11 @@
  "lastEvalT": 1796641200000,
  "reportDay": "2026-12-07",
  "version": 1,
- "lastRun": 1796645220137,
+ "lastRun": 1796646120604,
  "lastBarT": 1796644800000,
- "price": 160.36742,
- "equity": 94102.96506153372,
- "unreal": -37.399999999990996,
+ "price": 160.36397,
+ "equity": 94140.91506153389,
+ "unreal": 0.5500000001745775,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -9061,17 +9061,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
@@ -10665,6 +10655,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 95252.40256060686
+  "equity": 95290.35256060703
  }
 }
