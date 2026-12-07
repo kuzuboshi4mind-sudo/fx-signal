@@ -9542,7 +9542,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 116099.07475110778
+  "equity": 116452.80475110776
  },
  "reportDay": "2026-12-07",
  "skipReview": {
@@ -9551,9 +9551,9 @@
   "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796641621805,
+ "lastRun": 1796642521302,
  "lastBarT": 1796641200000,
- "price": 174.22325,
+ "price": 174.34116,
  "equity": 123114.3228002666,
  "unreal": 0,
  "config": {
@@ -9801,34 +9801,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ゴールデンクロス(EMA20/50)",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
