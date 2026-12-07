@@ -739,7 +739,7 @@
    "entry": 208.71227,
    "sl": 208.9573595183165,
    "tp": 208.22209096336695,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9535,14 +9535,14 @@
  },
  "reportDay": "2026-12-07",
  "skipReview": {
-  "n": 403,
-  "wouldLose": 271,
+  "n": 404,
+  "wouldLose": 272,
   "wouldWin": 132
  },
  "version": 1,
- "lastRun": 1796612821204,
+ "lastRun": 1796613720780,
  "lastBarT": 1796612400000,
- "price": 208.94154,
+ "price": 208.99216,
  "equity": 92663.99068403908,
  "unreal": 0,
  "config": {
@@ -9776,17 +9776,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ゴールデンクロス(EMA20/50)",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -9820,7 +9810,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100064.62000000002
+  "equity": 100115.24000000003
  },
  "newsfree": {
   "start": 100000,
