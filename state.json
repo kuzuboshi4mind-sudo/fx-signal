@@ -8790,9 +8790,9 @@
  "lastEvalT": 1796634000000,
  "reportDay": "2026-12-07",
  "version": 1,
- "lastRun": 1796638020606,
+ "lastRun": 1796638920467,
  "lastBarT": 1796637600000,
- "price": 160.46614,
+ "price": 160.45057,
  "equity": 94140.36506153371,
  "unreal": 0,
  "config": {
@@ -8884,7 +8884,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1913,
+  "events": 1914,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -9007,17 +9007,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "デッドクロス(EMA20/50)",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106576.3247340755,
@@ -10024,7 +10014,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 106536.32473407555
+  "equity": 106411.76473407556
  },
  "skipReview": {
   "n": 431,
