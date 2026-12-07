@@ -9605,9 +9605,9 @@
   "wouldWin": 132
  },
  "version": 1,
- "lastRun": 1796643421889,
+ "lastRun": 1796644321170,
  "lastBarT": 1796641200000,
- "price": 208.47429,
+ "price": 208.60986,
  "equity": 92663.99068403908,
  "unreal": 0,
  "config": {
@@ -9699,7 +9699,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1788,
+  "events": 1789,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9875,7 +9875,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99597.37000000001
+  "equity": 99732.94000000002
  },
  "newsfree": {
   "start": 100000,
