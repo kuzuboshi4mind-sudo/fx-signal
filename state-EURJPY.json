@@ -9447,7 +9447,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 115620.30475110775
+  "equity": 115696.65475110777
  },
  "reportDay": "2026-12-07",
  "skipReview": {
@@ -9456,9 +9456,9 @@
   "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796630820808,
+ "lastRun": 1796631720639,
  "lastBarT": 1796630400000,
- "price": 174.06366,
+ "price": 174.08911,
  "equity": 123114.3228002666,
  "unreal": 0,
  "config": {
@@ -9550,7 +9550,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1810,
+  "events": 1812,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9706,27 +9706,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "下降トレンドの戻り",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "直近の実績不振で一時停止",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
