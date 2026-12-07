@@ -9844,9 +9844,9 @@
   "wouldWin": 151
  },
  "version": 1,
- "lastRun": 1796670421434,
+ "lastRun": 1796671321274,
  "lastBarT": 1796670000000,
- "price": 105.66965,
+ "price": 105.67799,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -10092,17 +10092,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,

@@ -8780,9 +8780,10 @@
  "lastEvalT": 1796666400000,
  "adaptive": {
   "start": 100000,
-  "balance": 115439.31475110777,
+  "balance": 116430.69475110773,
   "startT": 1791953874927,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -8794,10 +8795,12 @@
     "tp": 174.6654949647512,
     "barT": 1796410800000,
     "openT": 1796411221200,
-    "deadline": 1796670421200
-   }
-  ],
-  "trades": [
+    "deadline": 1796670421200,
+    "exit": 174.33379,
+    "closeT": 1796671320675,
+    "reason": "time",
+    "pnl": 991.379999999964
+   },
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -9618,7 +9621,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 116523.81475110778
+  "equity": 116430.69475110773
  },
  "reportDay": "2026-12-08",
  "skipReview": {
@@ -9627,9 +9630,9 @@
   "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796670420872,
+ "lastRun": 1796671320675,
  "lastBarT": 1796670000000,
- "price": 174.36483,
+ "price": 174.33379,
  "equity": 123114.3228002666,
  "unreal": 0,
  "config": {
@@ -9877,17 +9880,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
