@@ -691,7 +691,7 @@
    "entry": 105.3105,
    "sl": 105.12876896204553,
    "tp": 105.67396207590896,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -707,7 +707,7 @@
    "entry": 105.3105,
    "sl": 105.12876896204553,
    "tp": 105.67396207590896,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9936,14 +9936,14 @@
  },
  "reportDay": "2026-12-08",
  "skipReview": {
-  "n": 448,
-  "wouldLose": 291,
+  "n": 450,
+  "wouldLose": 293,
   "wouldWin": 157
  },
  "version": 1,
- "lastRun": 1796700121976,
+ "lastRun": 1796701021263,
  "lastBarT": 1796698800000,
- "price": 105.31317,
+ "price": 105.3693,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -10035,7 +10035,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1933,
+  "events": 1937,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -10081,9 +10081,9 @@
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "*",
-    "n": 181,
-    "winRate": 0.3756906077348066,
-    "avgR": 0.11335963771584492
+    "n": 182,
+    "winRate": 0.37362637362637363,
+    "avgR": 0.10714240939325054
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
