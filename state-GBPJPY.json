@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 90968.50028964474,
+  "balance": 94171.64252184358,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": {
-   "dir": "long",
-   "pattern": "donchian_up",
-   "name": "20本高値ブレイク",
-   "units": 8000,
-   "entry": 208.5942,
-   "sl": 208.3790036104876,
-   "tp": 208.99459277902486,
-   "barT": 1796716800000,
-   "openT": 1796717221264,
-   "deadline": 1796803621264
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "donchian_up",
+    "name": "20本高値ブレイク",
+    "units": 8000,
+    "entry": 208.5942,
+    "sl": 208.3790036104876,
+    "tp": 208.99459277902486,
+    "barT": 1796716800000,
+    "openT": 1796717221264,
+    "deadline": 1796803621264,
+    "exit": 208.99459277902486,
+    "closeT": 1796742000000,
+    "reason": "tp",
+    "pnl": 3203.142232198843
+   },
    {
     "dir": "long",
     "pattern": "engulf_up",
@@ -830,7 +835,7 @@
    "entry": 208.5842,
    "sl": 208.3790036104876,
    "tp": 208.99459277902486,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -842,7 +847,7 @@
    "entry": 208.5842,
    "sl": 208.3790036104876,
    "tp": 208.99459277902486,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -858,7 +863,7 @@
    "entry": 208.5842,
    "sl": 208.3790036104876,
    "tp": 208.99459277902486,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10024,16 +10029,16 @@
  },
  "reportDay": "2026-12-09",
  "skipReview": {
-  "n": 421,
+  "n": 423,
   "wouldLose": 286,
-  "wouldWin": 135
+  "wouldWin": 137
  },
  "version": 1,
- "lastRun": 1796744221024,
+ "lastRun": 1796745121396,
  "lastBarT": 1796742000000,
- "price": 208.86117,
- "equity": 93104.26028964463,
- "unreal": 2135.759999999891,
+ "price": 208.9373,
+ "equity": 94171.64252184358,
+ "unreal": 0,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10200,6 +10205,13 @@
   ]
  },
  "review": {
+  "donchian_up": {
+   "n": 2,
+   "wins": 1,
+   "recentLosses": 1,
+   "streak": 0,
+   "suspended": false
+  },
   "engulf_up": {
    "n": 15,
    "wins": 6,
@@ -10226,13 +10238,6 @@
    "wins": 3,
    "recentLosses": 1,
    "streak": 0,
-   "suspended": false
-  },
-  "donchian_up": {
-   "n": 1,
-   "wins": 0,
-   "recentLosses": 1,
-   "streak": 1,
    "suspended": false
   },
   "bb_break_dn": {
@@ -10291,26 +10296,31 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99984.25
+  "equity": 100060.38
  },
  "newsfree": {
   "start": 100000,
-  "balance": 85981.66860006774,
+  "balance": 88784.41805324174,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": {
-   "dir": "long",
-   "pattern": "donchian_up",
-   "name": "20本高値ブレイク",
-   "units": 7000,
-   "entry": 208.5942,
-   "sl": 208.3790036104876,
-   "tp": 208.99459277902486,
-   "barT": 1796716800000,
-   "openT": 1796717221264,
-   "deadline": 1796803621264
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "donchian_up",
+    "name": "20本高値ブレイク",
+    "units": 7000,
+    "entry": 208.5942,
+    "sl": 208.3790036104876,
+    "tp": 208.99459277902486,
+    "barT": 1796716800000,
+    "openT": 1796717221264,
+    "deadline": 1796803621264,
+    "exit": 208.99459277902486,
+    "closeT": 1796742000000,
+    "reason": "tp",
+    "pnl": 2802.7494531739876
+   },
    {
     "dir": "long",
     "pattern": "engulf_up",
@@ -10808,6 +10818,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 87850.45860006765
+  "equity": 88784.41805324174
  }
 }
