@@ -3,7 +3,25 @@
  "startT": 1794521959845,
  "accounts": {
   "normal": {
-   "open": [],
+   "open": [
+    {
+     "symbol": "USD/JPY",
+     "dir": "long",
+     "name": "ゴールデンクロス(EMA20/50)",
+     "openT": 1796753220859,
+     "entry": 160.72607,
+     "sl": 160.59540228507532,
+     "tp": 160.97240542984932,
+     "riskFrac": 1,
+     "leverage": 6.2,
+     "oanda": {
+      "bid": 160.755,
+      "ask": 160.763,
+      "spread": 0.8,
+      "gap": 3.7
+     }
+    }
+   ],
    "closed": [
     {
      "symbol": "EUR/JPY",
