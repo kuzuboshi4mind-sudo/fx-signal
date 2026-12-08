@@ -9972,9 +9972,9 @@
   "wouldWin": 157
  },
  "version": 1,
- "lastRun": 1796713621586,
+ "lastRun": 1796714522044,
  "lastBarT": 1796713200000,
- "price": 105.53506,
+ "price": 105.50994,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -10220,25 +10220,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "下降トレンドの戻り",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
