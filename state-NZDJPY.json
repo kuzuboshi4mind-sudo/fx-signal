@@ -9567,9 +9567,9 @@
   "wouldWin": 135
  },
  "version": 1,
- "lastRun": 1796749621593,
+ "lastRun": 1796750521779,
  "lastBarT": 1796749200000,
- "price": 86.96887,
+ "price": 86.96496,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -9764,27 +9764,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
