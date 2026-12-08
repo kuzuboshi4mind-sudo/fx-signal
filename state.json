@@ -620,6 +620,22 @@
  },
  "log": [
   {
+   "t": 1796709600000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 160.41568,
+   "sl": 160.55419471379724,
+   "tp": 160.13865057240557,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796706000000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -627,7 +643,7 @@
    "entry": 160.58411,
    "sl": 160.44877646206453,
    "tp": 160.85477707587097,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8911,12 +8927,12 @@
    ]
   }
  ],
- "lastEvalT": 1796706000000,
+ "lastEvalT": 1796709600000,
  "reportDay": "2026-12-08",
  "version": 1,
- "lastRun": 1796712720319,
- "lastBarT": 1796709600000,
- "price": 160.49024,
+ "lastRun": 1796713620283,
+ "lastBarT": 1796713200000,
+ "price": 160.41568,
  "equity": 92357.45217977125,
  "unreal": 0,
  "config": {
@@ -9008,7 +9024,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1908,
+  "events": 1907,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -9024,7 +9040,7 @@
     "key": "against|range",
     "n": 54,
     "winRate": 0.42592592592592593,
-    "avgR": 0.25706750010970353
+    "avgR": 0.2570675001097036
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -9032,7 +9048,7 @@
     "key": "against|range",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21405151239114256
+    "avgR": 0.21405151239138512
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -9040,7 +9056,7 @@
     "key": "*",
     "n": 34,
     "winRate": 0.38235294117647056,
-    "avgR": 0.16862095719623127
+    "avgR": 0.16862095719623765
    },
    {
     "name": "ボリバン上限から回帰",
@@ -9139,7 +9155,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
@@ -10156,8 +10182,8 @@
   "equity": 105323.84473407564
  },
  "skipReview": {
-  "n": 437,
-  "wouldLose": 307,
+  "n": 438,
+  "wouldLose": 308,
   "wouldWin": 130
  },
  "latest": {
