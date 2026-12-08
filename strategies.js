@@ -476,6 +476,34 @@
         if (c[i - 1].c < dn(i - 1) && c[i].c >= dn(i)) return 'long';
         return null;
       } },
+    // 2026-12-08 追加（火曜リサーチ第12弾）
+    { id: 'asia_fake', name: '東京の値幅のだまし抜け（ロンドン）', source: '東京時間（日本時間9〜15時）の高値・安値の外に損切り注文がたまり、ロンドン勢の最初の抜けは戻されやすいという説：16〜19時に一度終値で抜けたあと、次の足で値幅の内側へ戻ったら逆張り。公開の検証は少なく、Trader\'s Second Brain の検証では12市場中1市場（豪ドル円）だけプラス（https://traderssecondbrain.com/strategies/london-breakout-false-break-reversal）。抜けに乗る london_bo は不合格済み。利確 ATR×2・損切り ATR×1・8本',
+      exit: { type: 'atr', tp: 2, sl: 1, maxBars: 8 },
+      signal: (c, d, x, i) => {
+        const h = jst(c[i].t).getUTCHours();
+        if (h < 17 || h > 20) return null;
+        const day = jst(c[i].t).toISOString().slice(0, 10);
+        let hi = -Infinity, lo = Infinity, seen = 0;
+        for (let k = i - 1; k >= 0 && k > i - 16; k--) {
+          const dk = jst(c[k].t), hk = dk.getUTCHours();
+          if (dk.toISOString().slice(0, 10) !== day) break;
+          if (hk >= 9 && hk <= 15) { hi = Math.max(hi, c[k].h); lo = Math.min(lo, c[k].l); seen++; }
+        }
+        if (seen < 5) return null;
+        const hp = jst(c[i - 1].t).getUTCHours();
+        if (hp < 16) return null;
+        if (c[i - 1].c > hi && c[i].c <= hi) return 'short';
+        if (c[i - 1].c < lo && c[i].c >= lo) return 'long';
+        return null;
+      } },
+    { id: 'bb_trend_pb', name: '200EMAの流れの中のボリバン下限（上限）からの戻り', source: 'ボリンジャーバンドの逆張りを、長期の流れ（200EMA）の方向だけに絞る：200EMAより上で、下限（20本・2σ）の外で終えた足のあと内側へ戻ったら買い（下なら逆）、中心線（20本平均）に届いたら手じまう。Backtrex の10年のドル円以外の検証では、流れの絞り込みなしは費用負けで、200EMAでの絞り込みを次の課題としていた（https://backtrex.com/en/backtests/bollinger-stochastic-usd-cad）。最初の損切り ATR×1.5・24本',
+      exit: { type: 'rule', sl: 1.5, maxBars: 24, when: (c, d, x, j, dir) => { const m = (d.bbUp[j] + d.bbLo[j]) / 2; return dir === 'long' ? c[j].c >= m : c[j].c <= m; } },
+      signal: (c, d, x, i) => {
+        if (isNaN(d.ema200[i]) || isNaN(d.bbLo[i - 1])) return null;
+        if (c[i].c > d.ema200[i] && c[i - 1].c < d.bbLo[i - 1] && c[i].c >= d.bbLo[i]) return 'long';
+        if (c[i].c < d.ema200[i] && c[i - 1].c > d.bbUp[i - 1] && c[i].c <= d.bbUp[i]) return 'short';
+        return null;
+      } },
   ];
 
   // 月の最後の足か（次の足が別の月）。最後の足は判定しない
