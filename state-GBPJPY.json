@@ -810,7 +810,7 @@
    "entry": 208.52112,
    "sl": 208.72424303485954,
    "tp": 208.1148739302809,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -873,7 +873,7 @@
    "entry": 208.30527,
    "sl": 208.0955963480589,
    "tp": 208.7246173038822,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -1014,7 +1014,7 @@
    "entry": 208.53405,
    "sl": 208.75875847750336,
    "tp": 208.0846330449933,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1030,7 +1030,7 @@
    "entry": 208.53405,
    "sl": 208.75875847750336,
    "tp": 208.0846330449933,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9953,20 +9953,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 85979.9554373067
+  "equity": 85881.32543730667
  },
  "reportDay": "2026-12-08",
  "skipReview": {
-  "n": 411,
-  "wouldLose": 279,
+  "n": 414,
+  "wouldLose": 282,
   "wouldWin": 132
  },
  "version": 1,
- "lastRun": 1796724421259,
+ "lastRun": 1796725321362,
  "lastBarT": 1796724000000,
- "price": 208.6691,
- "equity": 91567.70028964462,
- "unreal": 599.1999999998825,
+ "price": 208.76773,
+ "equity": 92356.74028964473,
+ "unreal": 1388.2399999999961,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10126,11 +10126,11 @@
  },
  "review": {
   "engulf_up": {
-   "n": 14,
-   "wins": 5,
-   "recentLosses": 4,
-   "streak": 1,
-   "suspended": true
+   "n": 15,
+   "wins": 6,
+   "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
   },
   "engulf_dn": {
    "n": 21,
@@ -10216,7 +10216,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99792.18000000001
+  "equity": 99890.81000000001
  },
  "newsfree": {
   "start": 100000,
@@ -10733,6 +10733,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 86505.96860006764
+  "equity": 87196.37860006774
  }
 }
