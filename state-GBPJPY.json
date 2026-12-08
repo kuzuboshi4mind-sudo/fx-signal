@@ -750,7 +750,7 @@
    "entry": 208.58292,
    "sl": 208.7904066474044,
    "tp": 208.1679467051912,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -841,7 +841,7 @@
    "entry": 208.40319,
    "sl": 208.2012170719972,
    "tp": 208.80713585600557,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -857,7 +857,7 @@
    "entry": 208.3425,
    "sl": 208.12404672255298,
    "tp": 208.77940655489402,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -939,7 +939,7 @@
    "entry": 208.32953,
    "sl": 208.1044555829349,
    "tp": 208.77967883413024,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8673,9 +8673,10 @@
  "lastEvalT": 1796720400000,
  "adaptive": {
   "start": 100000,
-  "balance": 86214.59543730668,
+  "balance": 85878.04171767861,
   "startT": 1791953875407,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "ema_cross_dn|short|2|1.5",
     "dir": "short",
@@ -8687,10 +8688,12 @@
     "tp": 207.98572170716258,
     "barT": 1796644800000,
     "openT": 1796645221326,
-    "deadline": 1796731621326
-   }
-  ],
-  "trades": [
+    "deadline": 1796731621326,
+    "exit": 208.77101371962806,
+    "closeT": 1796724000000,
+    "reason": "sl",
+    "pnl": -336.553719628057
+   },
    {
     "key": "engulf_dn|short|2|1",
     "dir": "short",
@@ -9953,20 +9956,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 85881.32543730667
+  "equity": 85878.04171767861
  },
  "reportDay": "2026-12-08",
  "skipReview": {
-  "n": 414,
-  "wouldLose": 282,
-  "wouldWin": 132
+  "n": 418,
+  "wouldLose": 283,
+  "wouldWin": 135
  },
  "version": 1,
- "lastRun": 1796725321362,
+ "lastRun": 1796726221490,
  "lastBarT": 1796724000000,
- "price": 208.76773,
- "equity": 92356.74028964473,
- "unreal": 1388.2399999999961,
+ "price": 208.81096,
+ "equity": 92702.58028964468,
+ "unreal": 1734.079999999949,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10056,7 +10059,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1794,
+  "events": 1797,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -10089,6 +10092,14 @@
     "n": 20,
     "winRate": 0.5,
     "avgR": 0.47191591225665713
+   },
+   {
+    "name": "陽の包み足",
+    "dir": "long",
+    "key": "against|range",
+    "n": 45,
+    "winRate": 0.4222222222222222,
+    "avgR": 0.31423370412825063
    },
    {
     "name": "RSI買われすぎ反落",
@@ -10216,7 +10227,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99890.81000000001
+  "equity": 99934.04000000001
  },
  "newsfree": {
   "start": 100000,
@@ -10733,6 +10744,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 87196.37860006774
+  "equity": 87498.98860006769
  }
 }
