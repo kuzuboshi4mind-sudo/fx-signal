@@ -766,7 +766,7 @@
    "entry": 208.64148,
    "sl": 208.85457721003917,
    "tp": 208.21528557992167,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10024,16 +10024,16 @@
  },
  "reportDay": "2026-12-08",
  "skipReview": {
-  "n": 420,
-  "wouldLose": 285,
+  "n": 421,
+  "wouldLose": 286,
   "wouldWin": 135
  },
  "version": 1,
- "lastRun": 1796738820857,
+ "lastRun": 1796739721337,
  "lastBarT": 1796738400000,
- "price": 208.73925,
- "equity": 92128.90028964472,
- "unreal": 1160.3999999999814,
+ "price": 208.81455,
+ "equity": 92731.30028964471,
+ "unreal": 1762.7999999999702,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10123,7 +10123,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1798,
+  "events": 1799,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -10257,17 +10257,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ゴールデンクロス(EMA20/50)",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10301,7 +10291,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99862.33000000002
+  "equity": 99937.63000000002
  },
  "newsfree": {
   "start": 100000,
@@ -10818,6 +10808,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 86997.01860006772
+  "equity": 87524.11860006771
  }
 }
