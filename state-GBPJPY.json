@@ -6,7 +6,18 @@
   "balance": 90968.50028964474,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "units": 8000,
+   "entry": 208.5942,
+   "sl": 208.3790036104876,
+   "tp": 208.99459277902486,
+   "barT": 1796716800000,
+   "openT": 1796717221264,
+   "deadline": 1796803621264
+  },
   "trades": [
    {
     "dir": "long",
@@ -732,6 +743,50 @@
  },
  "log": [
   {
+   "t": 1796713200000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 208.5842,
+   "sl": 208.3790036104876,
+   "tp": 208.99459277902486,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
+   "t": 1796713200000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 208.5842,
+   "sl": 208.3790036104876,
+   "tp": 208.99459277902486,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1796713200000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 208.5842,
+   "sl": 208.3790036104876,
+   "tp": 208.99459277902486,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796709600000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -814,7 +869,7 @@
    "entry": 208.41013,
    "sl": 208.6276854713212,
    "tp": 207.97501905735763,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -927,7 +982,7 @@
    "entry": 208.4124,
    "sl": 208.63529215768168,
    "tp": 207.96661568463662,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -8599,7 +8654,7 @@
    ]
   }
  ],
- "lastEvalT": 1796709600000,
+ "lastEvalT": 1796713200000,
  "adaptive": {
   "start": 100000,
   "balance": 86214.59543730668,
@@ -9882,20 +9937,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 86102.46543730667
+  "equity": 86064.85543730667
  },
  "reportDay": "2026-12-08",
  "skipReview": {
-  "n": 407,
-  "wouldLose": 275,
+  "n": 409,
+  "wouldLose": 277,
   "wouldWin": 132
  },
  "version": 1,
- "lastRun": 1796716321164,
- "lastBarT": 1796713200000,
- "price": 208.54659,
- "equity": 90968.50028964474,
- "unreal": 0,
+ "lastRun": 1796717221264,
+ "lastBarT": 1796716800000,
+ "price": 208.5842,
+ "equity": 90888.50028964481,
+ "unreal": -79.99999999992724,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -9985,7 +10040,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1789,
+  "events": 1790,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -9993,7 +10048,7 @@
     "key": "against|trend",
     "n": 25,
     "winRate": 0.52,
-    "avgR": 0.5357599701564243
+    "avgR": 0.5357599701564313
    },
    {
     "name": "陰の包み足",
@@ -10017,7 +10072,7 @@
     "key": "against|range",
     "n": 20,
     "winRate": 0.5,
-    "avgR": 0.47191591219474754
+    "avgR": 0.4719159122148687
    },
    {
     "name": "RSI買われすぎ反落",
@@ -10025,7 +10080,7 @@
     "key": "*",
     "n": 39,
     "winRate": 0.4358974358974359,
-    "avgR": 0.3069530707964078
+    "avgR": 0.30695307079651774
    },
    {
     "name": "陰の包み足",
@@ -10033,7 +10088,7 @@
     "key": "*",
     "n": 134,
     "winRate": 0.41044776119402987,
-    "avgR": 0.22293840919229502
+    "avgR": 0.2229384092009208
    },
    {
     "name": "RSI売られすぎ反発",
@@ -10041,7 +10096,7 @@
     "key": "against|trend",
     "n": 40,
     "winRate": 0.375,
-    "avgR": 0.19690919858589806
+    "avgR": 0.1969091985858981
    },
    {
     "name": "RSI売られすぎ反発",
@@ -10049,7 +10104,7 @@
     "key": "*",
     "n": 53,
     "winRate": 0.33962264150943394,
-    "avgR": 0.06764225465246779
+    "avgR": 0.06764225465373228
    }
   ]
  },
@@ -10111,7 +10166,32 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10145,14 +10225,25 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99669.67000000003
+  "equity": 99707.28000000003
  },
  "newsfree": {
   "start": 100000,
   "balance": 85981.66860006774,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "units": 7000,
+   "entry": 208.5942,
+   "sl": 208.3790036104876,
+   "tp": 208.99459277902486,
+   "barT": 1796716800000,
+   "openT": 1796717221264,
+   "deadline": 1796803621264
+  },
   "trades": [
    {
     "dir": "long",
@@ -10651,6 +10742,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 85981.66860006774
+  "equity": 85911.6686000678
  }
 }
