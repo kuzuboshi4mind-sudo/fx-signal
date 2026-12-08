@@ -501,7 +501,7 @@
    "entry": 86.80056,
    "sl": 86.67777237806055,
    "tp": 87.04613524387892,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9595,14 +9595,14 @@
  },
  "reportDay": "2026-12-09",
  "skipReview": {
-  "n": 471,
+  "n": 472,
   "wouldLose": 336,
-  "wouldWin": 135
+  "wouldWin": 136
  },
  "version": 1,
- "lastRun": 1796760422682,
+ "lastRun": 1796761323236,
  "lastBarT": 1796760000000,
- "price": 87.01451,
+ "price": 87.05624,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -9694,7 +9694,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1908,
+  "events": 1909,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -9797,18 +9797,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
