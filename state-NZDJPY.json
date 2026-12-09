@@ -462,7 +462,7 @@
    "entry": 87.37508,
    "sl": 87.5212132357657,
    "tp": 87.0828135284686,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -9783,11 +9783,11 @@
   "wouldWin": 138
  },
  "version": 1,
- "lastRun": 1796819822024,
+ "lastRun": 1796820722269,
  "lastBarT": 1796817600000,
- "price": 87.49183,
- "equity": 101012.04100844532,
- "unreal": -1253.159999999923,
+ "price": 87.50775,
+ "equity": 100821.00100844521,
+ "unreal": -1444.2000000000235,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -9877,7 +9877,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1906,
+  "events": 1907,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -9915,13 +9915,20 @@
     "name": "MACD売りクロス",
     "dir": "short",
     "key": "against|trend",
-    "n": 20,
-    "winRate": 0.35,
-    "avgR": 0.00479897563704168
+    "n": 21,
+    "winRate": 0.3333333333333333,
+    "avgR": -0.04467789707479049
    }
   ]
  },
  "review": {
+  "macd_dn": {
+   "n": 1,
+   "wins": 0,
+   "recentLosses": 1,
+   "streak": 1,
+   "suspended": false
+  },
   "ema_cross_up": {
    "n": 10,
    "wins": 2,
@@ -10221,6 +10228,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 94156.56182007011
+  "equity": 93981.44182007002
  }
 }
