@@ -831,7 +831,7 @@
    "entry": 209.45505,
    "sl": 209.2703644613973,
    "tp": 209.82442107720544,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10245,14 +10245,14 @@
  },
  "reportDay": "2026-12-09",
  "skipReview": {
-  "n": 432,
+  "n": 433,
   "wouldLose": 288,
-  "wouldWin": 144
+  "wouldWin": 145
  },
  "version": 1,
- "lastRun": 1796800021126,
+ "lastRun": 1796800921308,
  "lastBarT": 1796799600000,
- "price": 209.76071,
+ "price": 209.83543,
  "equity": 90713.24297138765,
  "unreal": 0,
  "config": {
@@ -10344,7 +10344,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1797,
+  "events": 1799,
   "win": [
    {
     "name": "ボリバン下抜けブレイク",
@@ -10419,12 +10419,12 @@
     "avgR": 0.23642845750534958
    },
    {
-    "name": "RSI売られすぎ反発",
+    "name": "20本高値ブレイク",
     "dir": "long",
     "key": "*",
-    "n": 53,
-    "winRate": 0.33962264150943394,
-    "avgR": 0.06764225465163341
+    "n": 245,
+    "winRate": 0.3469387755102041,
+    "avgR": 0.060619523035279184
    }
   ]
  },
@@ -10520,7 +10520,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100883.79000000001
+  "equity": 100958.51000000002
  },
  "newsfree": {
   "start": 100000,
