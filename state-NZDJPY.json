@@ -9783,11 +9783,11 @@
   "wouldWin": 138
  },
  "version": 1,
- "lastRun": 1796818024467,
+ "lastRun": 1796818922578,
  "lastBarT": 1796817600000,
- "price": 87.49408,
- "equity": 100985.04100844527,
- "unreal": -1280.1599999999667,
+ "price": 87.46688,
+ "equity": 101311.4410084452,
+ "unreal": -953.7600000000452,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -9972,17 +9972,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10231,6 +10221,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 94131.81182007007
+  "equity": 94431.01182007
  }
 }
