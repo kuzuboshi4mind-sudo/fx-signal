@@ -428,6 +428,39 @@
  },
  "log": [
   {
+   "t": 1796774400000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 87.54691,
+   "sl": 87.43199603760495,
+   "tp": 87.7767379247901,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796774400000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 87.54691,
+   "sl": 87.43199603760495,
+   "tp": 87.7767379247901,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796760000000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -485,7 +518,7 @@
    "entry": 86.96887,
    "sl": 86.84528822393996,
    "tp": 87.21603355212008,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -502,7 +535,7 @@
    "entry": 86.96887,
    "sl": 86.84528822393996,
    "tp": 87.21603355212008,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9002,7 +9035,7 @@
    ]
   }
  ],
- "lastEvalT": 1796770800000,
+ "lastEvalT": 1796774400000,
  "adaptive": {
   "start": 100000,
   "balance": 97112.76208726248,
@@ -9612,14 +9645,14 @@
  },
  "reportDay": "2026-12-09",
  "skipReview": {
-  "n": 475,
+  "n": 477,
   "wouldLose": 339,
-  "wouldWin": 136
+  "wouldWin": 138
  },
  "version": 1,
- "lastRun": 1796777522703,
- "lastBarT": 1796774400000,
- "price": 87.12724,
+ "lastRun": 1796778422072,
+ "lastBarT": 1796778000000,
+ "price": 87.54691,
  "equity": 102265.20100844523,
  "unreal": 0,
  "config": {
@@ -9711,7 +9744,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1904,
+  "events": 1907,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -9719,7 +9752,7 @@
     "key": "against|trend",
     "n": 28,
     "winRate": 0.4642857142857143,
-    "avgR": 0.3498232855832759
+    "avgR": 0.3498232855862313
    },
    {
     "name": "20本安値ブレイク",
@@ -9727,7 +9760,7 @@
     "key": "against|range",
     "n": 22,
     "winRate": 0.45454545454545453,
-    "avgR": 0.316650704723951
+    "avgR": 0.3166507047239825
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -9735,15 +9768,15 @@
     "key": "*",
     "n": 106,
     "winRate": 0.37735849056603776,
-    "avgR": 0.10898553881189642
+    "avgR": 0.1089855388132761
    },
    {
     "name": "20本高値ブレイク",
     "dir": "long",
     "key": "with|trend",
-    "n": 71,
-    "winRate": 0.38028169014084506,
-    "avgR": 0.11263914434992718
+    "n": 70,
+    "winRate": 0.37142857142857144,
+    "avgR": 0.08621254889907948
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -9751,7 +9784,7 @@
     "key": "with|trend",
     "n": 24,
     "winRate": 0.375,
-    "avgR": 0.08245159177889168
+    "avgR": 0.08245159178236348
    },
    {
     "name": "MACD売りクロス",
@@ -9759,7 +9792,7 @@
     "key": "against|trend",
     "n": 20,
     "winRate": 0.35,
-    "avgR": 0.004798975518654869
+    "avgR": 0.004798975533573868
    }
   ]
  },
@@ -9814,7 +9847,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
