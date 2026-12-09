@@ -9013,11 +9013,11 @@
  "lastEvalT": 1796770800000,
  "reportDay": "2026-12-09",
  "version": 1,
- "lastRun": 1796774820264,
+ "lastRun": 1796775720673,
  "lastBarT": 1796774400000,
- "price": 160.78049,
- "equity": 93119.33217977115,
- "unreal": 761.8799999999055,
+ "price": 160.83834,
+ "equity": 93929.23217977118,
+ "unreal": 1571.779999999933,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -9238,17 +9238,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
@@ -10858,6 +10848,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 94268.7696788443
+  "equity": 95078.66967884432
  }
 }
