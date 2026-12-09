@@ -10430,11 +10430,11 @@
   "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796836021099,
+ "lastRun": 1796836921329,
  "lastBarT": 1796835600000,
- "price": 210.17727,
- "equity": 92417.80358307822,
- "unreal": -1327.0399999998972,
+ "price": 210.23466,
+ "equity": 92876.9235830782,
+ "unreal": -867.9199999999128,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10666,14 +10666,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI買われすぎ反落",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10707,7 +10700,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 101300.35
+  "equity": 101357.74
  },
  "newsfree": {
   "start": 100000,
@@ -11288,6 +11281,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 87224.78552276138
+  "equity": 87683.90552276136
  }
 }
