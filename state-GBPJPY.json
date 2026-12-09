@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 93744.84358307811,
+  "balance": 92057.76599770045,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": {
-   "dir": "long",
-   "pattern": "donchian_up",
-   "name": "20本高値ブレイク",
-   "units": 8000,
-   "entry": 210.34314999999998,
-   "sl": 210.13226530182777,
-   "tp": 210.73491939634442,
-   "barT": 1796821200000,
-   "openT": 1796821621422,
-   "deadline": 1796908021422
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "donchian_up",
+    "name": "20本高値ブレイク",
+    "units": 8000,
+    "entry": 210.34314999999998,
+    "sl": 210.13226530182777,
+    "tp": 210.73491939634442,
+    "barT": 1796821200000,
+    "openT": 1796821621422,
+    "deadline": 1796908021422,
+    "exit": 210.13226530182777,
+    "closeT": 1796842800000,
+    "reason": "sl",
+    "pnl": -1687.077585377665
+   },
    {
     "dir": "long",
     "pattern": "donchian_up",
@@ -807,6 +812,21 @@
  },
  "log": [
   {
+   "t": 1796839200000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 209.9858,
+   "sl": 210.19742702417122,
+   "tp": 209.5625459516576,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796832000000,
    "pattern": "rsi_fall",
    "name": "RSI買われすぎ反落",
@@ -814,7 +834,7 @@
    "entry": 210.17727,
    "sl": 210.39543915229322,
    "tp": 209.74093169541354,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -826,7 +846,7 @@
    "entry": 210.38799,
    "sl": 210.59309185709748,
    "tp": 209.97778628580505,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -869,7 +889,7 @@
    "entry": 210.33315,
    "sl": 210.13226530182777,
    "tp": 210.73491939634442,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -9135,7 +9155,7 @@
    ]
   }
  ],
- "lastEvalT": 1796835600000,
+ "lastEvalT": 1796839200000,
  "adaptive": {
   "start": 100000,
   "balance": 85878.04171767861,
@@ -10425,16 +10445,16 @@
  },
  "reportDay": "2026-12-10",
  "skipReview": {
-  "n": 440,
+  "n": 441,
   "wouldLose": 291,
-  "wouldWin": 149
+  "wouldWin": 150
  },
  "version": 1,
- "lastRun": 1796842321980,
- "lastBarT": 1796839200000,
- "price": 210.33947,
- "equity": 93715.40358307831,
- "unreal": -29.439999999794964,
+ "lastRun": 1796843221989,
+ "lastBarT": 1796842800000,
+ "price": 209.9858,
+ "equity": 92057.76599770045,
+ "unreal": 0,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10524,7 +10544,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1800,
+  "events": 1803,
   "win": [
    {
     "name": "陰の包み足",
@@ -10543,20 +10563,20 @@
     "avgR": 0.42569820652629
    },
    {
-    "name": "RSI買われすぎ反落",
-    "dir": "short",
-    "key": "against|trend",
-    "n": 27,
-    "winRate": 0.48148148148148145,
-    "avgR": 0.4199661963152629
-   },
-   {
     "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "key": "against|range",
     "n": 18,
     "winRate": 0.5,
-    "avgR": 0.4724292844476143
+    "avgR": 0.4724292844473113
+   },
+   {
+    "name": "RSI買われすぎ反落",
+    "dir": "short",
+    "key": "against|trend",
+    "n": 28,
+    "winRate": 0.4642857142857143,
+    "avgR": 0.36843461797893
    },
    {
     "name": "陽の包み足",
@@ -10572,15 +10592,15 @@
     "key": "*",
     "n": 132,
     "winRate": 0.4090909090909091,
-    "avgR": 0.21928442465791312
+    "avgR": 0.21928442465783862
    },
    {
     "name": "RSI買われすぎ反落",
     "dir": "short",
     "key": "*",
-    "n": 41,
-    "winRate": 0.4146341463414634,
-    "avgR": 0.24185994652663806
+    "n": 42,
+    "winRate": 0.40476190476190477,
+    "avgR": 0.21174618596401307
    },
    {
     "name": "RSI売られすぎ反発",
@@ -10596,27 +10616,27 @@
     "key": "with|range",
     "n": 19,
     "winRate": 0.42105263157894735,
-    "avgR": 0.23642845749623245
+    "avgR": 0.2364284574960194
    },
    {
     "name": "20本高値ブレイク",
     "dir": "long",
     "key": "with|trend",
-    "n": 77,
-    "winRate": 0.37662337662337664,
-    "avgR": 0.14758247052162585
+    "n": 79,
+    "winRate": 0.3670886075949367,
+    "avgR": 0.11789421574923405
    }
   ]
  },
  "review": {
-  "donchian_up": {
-   "n": 5,
-   "wins": 3,
-   "recentLosses": 2,
-   "streak": 1,
-   "suspended": false
-  },
   "rsi_fall": {
+   "n": 7,
+   "wins": 3,
+   "recentLosses": 3,
+   "streak": 3,
+   "suspended": true
+  },
+  "donchian_up": {
    "n": 6,
    "wins": 3,
    "recentLosses": 2,
@@ -10666,7 +10686,16 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10700,26 +10729,31 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 101462.55000000002
+  "equity": 101108.88000000003
  },
  "newsfree": {
   "start": 100000,
-  "balance": 88551.82552276127,
+  "balance": 86864.7479373836,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": {
-   "dir": "long",
-   "pattern": "donchian_up",
-   "name": "20本高値ブレイク",
-   "units": 8000,
-   "entry": 210.34314999999998,
-   "sl": 210.13226530182777,
-   "tp": 210.73491939634442,
-   "barT": 1796821200000,
-   "openT": 1796821621422,
-   "deadline": 1796908021422
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "donchian_up",
+    "name": "20本高値ブレイク",
+    "units": 8000,
+    "entry": 210.34314999999998,
+    "sl": 210.13226530182777,
+    "tp": 210.73491939634442,
+    "barT": 1796821200000,
+    "openT": 1796821621422,
+    "deadline": 1796908021422,
+    "exit": 210.13226530182777,
+    "closeT": 1796842800000,
+    "reason": "sl",
+    "pnl": -1687.077585377665
+   },
    {
     "dir": "long",
     "pattern": "donchian_up",
@@ -11281,6 +11315,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 88522.38552276147
+  "equity": 86864.7479373836
  }
 }
