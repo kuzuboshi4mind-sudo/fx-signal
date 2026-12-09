@@ -636,6 +636,22 @@
  },
  "log": [
   {
+   "t": 1796803200000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 161.21184,
+   "sl": 161.33796498660095,
+   "tp": 160.9595900267981,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796796000000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -9123,12 +9139,12 @@
    ]
   }
  ],
- "lastEvalT": 1796799600000,
+ "lastEvalT": 1796803200000,
  "reportDay": "2026-12-09",
  "version": 1,
- "lastRun": 1796806320230,
- "lastBarT": 1796803200000,
- "price": 161.20455,
+ "lastRun": 1796807220372,
+ "lastBarT": 1796806800000,
+ "price": 161.21184,
  "equity": 95806.1481976618,
  "unreal": 0,
  "config": {
@@ -9244,7 +9260,7 @@
     "key": "*",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.22037768032605065
+    "avgR": 0.22037768032607893
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -9252,7 +9268,7 @@
     "key": "against|range",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21405151239009815
+    "avgR": 0.21405151239121278
    },
    {
     "name": "陰の包み足",
@@ -9343,7 +9359,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,

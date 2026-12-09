@@ -3,7 +3,25 @@
  "startT": 1794521959845,
  "accounts": {
   "normal": {
-   "open": [],
+   "open": [
+    {
+     "symbol": "EUR/JPY",
+     "dir": "short",
+     "name": "ボリバン上限から回帰",
+     "openT": 1796807220773,
+     "entry": 175.13312,
+     "sl": 175.3010507899695,
+     "tp": 174.81525842006099,
+     "riskFrac": 1,
+     "leverage": 5.2,
+     "oanda": {
+      "bid": 175.138,
+      "ask": 175.156,
+      "spread": 1.8,
+      "gap": 0.5
+     }
+    }
+   ],
    "closed": [
     {
      "symbol": "EUR/JPY",
