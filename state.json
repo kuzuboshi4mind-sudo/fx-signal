@@ -636,6 +636,38 @@
  },
  "log": [
   {
+   "t": 1796788800000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 160.99947,
+   "sl": 160.88467239293925,
+   "tp": 161.2290652141215,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796788800000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 160.99947,
+   "sl": 160.88467239293925,
+   "tp": 161.2290652141215,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796778000000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -687,7 +719,7 @@
    "entry": 160.78049,
    "sl": 160.6760809266271,
    "tp": 160.98930814674577,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9059,12 +9091,12 @@
    ]
   }
  ],
- "lastEvalT": 1796785200000,
+ "lastEvalT": 1796788800000,
  "reportDay": "2026-12-09",
  "version": 1,
- "lastRun": 1796791920871,
- "lastBarT": 1796788800000,
- "price": 160.98449,
+ "lastRun": 1796792820075,
+ "lastBarT": 1796792400000,
+ "price": 160.99947,
  "equity": 95806.1481976618,
  "unreal": 0,
  "config": {
@@ -9172,7 +9204,15 @@
     "key": "against|range",
     "n": 55,
     "winRate": 0.41818181818181815,
-    "avgR": 0.23385745115770692
+    "avgR": 0.23385745115770704
+   },
+   {
+    "name": "ゴールデンクロス(EMA20/50)",
+    "dir": "long",
+    "key": "*",
+    "n": 35,
+    "winRate": 0.4,
+    "avgR": 0.22037768032572974
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -9180,15 +9220,7 @@
     "key": "against|range",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21405151237206585
-   },
-   {
-    "name": "ゴールデンクロス(EMA20/50)",
-    "dir": "long",
-    "key": "*",
-    "n": 34,
-    "winRate": 0.38235294117647056,
-    "avgR": 0.16862095719573306
+    "avgR": 0.21405151237744924
    },
    {
     "name": "ボリバン上限から回帰",
@@ -9287,7 +9319,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
@@ -10304,9 +10355,9 @@
   "equity": 105323.84473407564
  },
  "skipReview": {
-  "n": 444,
+  "n": 445,
   "wouldLose": 313,
-  "wouldWin": 131
+  "wouldWin": 132
  },
  "latest": {
   "start": 100000,
