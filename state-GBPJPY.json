@@ -787,7 +787,7 @@
    "entry": 209.66707,
    "sl": 209.48416877222954,
    "tp": 210.0328724555409,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10245,14 +10245,14 @@
  },
  "reportDay": "2026-12-09",
  "skipReview": {
-  "n": 434,
+  "n": 435,
   "wouldLose": 288,
-  "wouldWin": 146
+  "wouldWin": 147
  },
  "version": 1,
- "lastRun": 1796801821574,
+ "lastRun": 1796802721582,
  "lastBarT": 1796799600000,
- "price": 209.87742,
+ "price": 209.98158,
  "equity": 90713.24297138765,
  "unreal": 0,
  "config": {
@@ -10344,7 +10344,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1799,
+  "events": 1800,
   "win": [
    {
     "name": "ボリバン下抜けブレイク",
@@ -10421,10 +10421,10 @@
    {
     "name": "20本高値ブレイク",
     "dir": "long",
-    "key": "*",
-    "n": 245,
-    "winRate": 0.3469387755102041,
-    "avgR": 0.060619523035279184
+    "key": "with|trend",
+    "n": 75,
+    "winRate": 0.37333333333333335,
+    "avgR": 0.13885378234136728
    }
   ]
  },
@@ -10520,7 +10520,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 101000.50000000001
+  "equity": 101104.66000000002
  },
  "newsfree": {
   "start": 100000,
