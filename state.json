@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 95806.1481976618,
+  "balance": 94063.78283276097,
   "riskPct": 2,
   "startT": 1791866315262,
-  "pos": {
-   "dir": "short",
-   "pattern": "macd_dn",
-   "name": "MACD売りクロス",
-   "units": 14000,
-   "entry": 161.16143,
-   "sl": 161.28588466892148,
-   "tp": 160.927520662157,
-   "barT": 1796832000000,
-   "openT": 1796832420659,
-   "deadline": 1796918820659
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "macd_dn",
+    "name": "MACD売りクロス",
+    "units": 14000,
+    "entry": 161.16143,
+    "sl": 161.28588466892148,
+    "tp": 160.927520662157,
+    "barT": 1796832000000,
+    "openT": 1796832420659,
+    "deadline": 1796918820659,
+    "exit": 161.28588466892148,
+    "closeT": 1796839200000,
+    "reason": "sl",
+    "pnl": -1742.3653649008202
+   },
    {
     "dir": "long",
     "pattern": "ema_cross_up",
@@ -654,7 +659,7 @@
    "entry": 161.16643,
    "sl": 161.28588466892148,
    "tp": 160.927520662157,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -670,7 +675,7 @@
    "entry": 161.16643,
    "sl": 161.28588466892148,
    "tp": 160.927520662157,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -9213,11 +9218,11 @@
  "lastEvalT": 1796835600000,
  "reportDay": "2026-12-10",
  "version": 1,
- "lastRun": 1796840520230,
+ "lastRun": 1796841420784,
  "lastBarT": 1796839200000,
- "price": 161.2517,
- "equity": 94542.36819766174,
- "unreal": -1263.7800000000539,
+ "price": 161.29925,
+ "equity": 94063.78283276097,
+ "unreal": 0,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -9307,7 +9312,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1900,
+  "events": 1902,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -9352,6 +9357,13 @@
   ]
  },
  "review": {
+  "macd_dn": {
+   "n": 1,
+   "wins": 0,
+   "recentLosses": 1,
+   "streak": 1,
+   "suspended": false
+  },
   "bb_revert_dn": {
    "n": 3,
    "wins": 1,
@@ -10447,8 +10459,8 @@
   "equity": 105323.84473407564
  },
  "skipReview": {
-  "n": 450,
-  "wouldLose": 316,
+  "n": 451,
+  "wouldLose": 317,
   "wouldWin": 134
  },
  "latest": {
@@ -10735,22 +10747,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 96955.58569673494,
+  "balance": 95088.76566291263,
   "riskPct": 2,
   "startT": 1793840366022,
-  "pos": {
-   "dir": "short",
-   "pattern": "macd_dn",
-   "name": "MACD売りクロス",
-   "units": 15000,
-   "entry": 161.16143,
-   "sl": 161.28588466892148,
-   "tp": 160.927520662157,
-   "barT": 1796832000000,
-   "openT": 1796832420659,
-   "deadline": 1796918820659
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "macd_dn",
+    "name": "MACD売りクロス",
+    "units": 15000,
+    "entry": 161.16143,
+    "sl": 161.28588466892148,
+    "tp": 160.927520662157,
+    "barT": 1796832000000,
+    "openT": 1796832420659,
+    "deadline": 1796918820659,
+    "exit": 161.28588466892148,
+    "closeT": 1796839200000,
+    "reason": "sl",
+    "pnl": -1866.8200338223073
+   },
    {
     "dir": "long",
     "pattern": "ema_cross_up",
@@ -11056,6 +11073,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 95601.53569673488
+  "equity": 95088.76566291263
  }
 }
