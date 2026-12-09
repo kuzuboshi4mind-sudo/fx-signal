@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 102265.20100844523,
+  "balance": 100252.6669485617,
   "riskPct": 2,
   "startT": 1791967923493,
-  "pos": {
-   "dir": "short",
-   "pattern": "bb_revert_dn",
-   "name": "ボリバン上限から回帰",
-   "units": 12000,
-   "entry": 87.3874,
-   "sl": 87.55511117165696,
-   "tp": 87.08197765668609,
-   "barT": 1796785200000,
-   "openT": 1796785622908,
-   "deadline": 1796872022908
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "bb_revert_dn",
+    "name": "ボリバン上限から回帰",
+    "units": 12000,
+    "entry": 87.3874,
+    "sl": 87.55511117165696,
+    "tp": 87.08197765668609,
+    "barT": 1796785200000,
+    "openT": 1796785622908,
+    "deadline": 1796872022908,
+    "exit": 87.55511117165696,
+    "closeT": 1796821200000,
+    "reason": "sl",
+    "pnl": -2012.534059883535
+   },
    {
     "dir": "short",
     "pattern": "bb_revert_dn",
@@ -490,7 +495,7 @@
    "entry": 87.3974,
    "sl": 87.55511117165696,
    "tp": 87.08197765668609,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -502,7 +507,7 @@
    "entry": 87.3974,
    "sl": 87.55511117165696,
    "tp": 87.08197765668609,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9134,7 +9139,7 @@
    ]
   }
  ],
- "lastEvalT": 1796814000000,
+ "lastEvalT": 1796817600000,
  "adaptive": {
   "start": 100000,
   "balance": 95680.44208726236,
@@ -9778,16 +9783,16 @@
  },
  "reportDay": "2026-12-09",
  "skipReview": {
-  "n": 480,
-  "wouldLose": 342,
+  "n": 481,
+  "wouldLose": 343,
   "wouldWin": 138
  },
  "version": 1,
- "lastRun": 1796820722269,
- "lastBarT": 1796817600000,
- "price": 87.50775,
- "equity": 100821.00100844521,
- "unreal": -1444.2000000000235,
+ "lastRun": 1796821622142,
+ "lastBarT": 1796821200000,
+ "price": 87.53091,
+ "equity": 100252.6669485617,
+ "unreal": 0,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -9883,9 +9888,9 @@
     "name": "ボリバン上限から回帰",
     "dir": "short",
     "key": "against|trend",
-    "n": 28,
-    "winRate": 0.4642857142857143,
-    "avgR": 0.3498232856067278
+    "n": 29,
+    "winRate": 0.4482758620689655,
+    "avgR": 0.3021844300789108
    },
    {
     "name": "20本安値ブレイク",
@@ -9893,15 +9898,7 @@
     "key": "against|range",
     "n": 22,
     "winRate": 0.45454545454545453,
-    "avgR": 0.31665070472419987
-   },
-   {
-    "name": "ボリバン下抜けブレイク",
-    "dir": "short",
-    "key": "*",
-    "n": 106,
-    "winRate": 0.37735849056603776,
-    "avgR": 0.10898553882284484
+    "avgR": 0.3166507047241372
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -9909,15 +9906,15 @@
     "key": "with|trend",
     "n": 24,
     "winRate": 0.375,
-    "avgR": 0.082451591806442
+    "avgR": 0.08245159179950215
    },
    {
     "name": "MACD売りクロス",
     "dir": "short",
     "key": "against|trend",
-    "n": 21,
-    "winRate": 0.3333333333333333,
-    "avgR": -0.04467789707479049
+    "n": 20,
+    "winRate": 0.35,
+    "avgR": 0.005047916445545831
    }
   ]
  },
@@ -9929,19 +9926,19 @@
    "streak": 1,
    "suspended": false
   },
+  "bb_revert_dn": {
+   "n": 2,
+   "wins": 1,
+   "recentLosses": 1,
+   "streak": 1,
+   "suspended": false
+  },
   "ema_cross_up": {
    "n": 10,
    "wins": 2,
    "recentLosses": 5,
    "streak": 7,
    "suspended": true
-  },
-  "bb_revert_dn": {
-   "n": 1,
-   "wins": 1,
-   "recentLosses": 0,
-   "streak": 0,
-   "suspended": false
   },
   "donchian_up": {
    "n": 8,
@@ -10003,22 +10000,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 95305.29182007004,
+  "balance": 93460.46893184347,
   "riskPct": 2,
   "startT": 1793840367577,
-  "pos": {
-   "dir": "short",
-   "pattern": "bb_revert_dn",
-   "name": "ボリバン上限から回帰",
-   "units": 11000,
-   "entry": 87.3874,
-   "sl": 87.55511117165696,
-   "tp": 87.08197765668609,
-   "barT": 1796785200000,
-   "openT": 1796785622908,
-   "deadline": 1796872022908
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "bb_revert_dn",
+    "name": "ボリバン上限から回帰",
+    "units": 11000,
+    "entry": 87.3874,
+    "sl": 87.55511117165696,
+    "tp": 87.08197765668609,
+    "barT": 1796785200000,
+    "openT": 1796785622908,
+    "deadline": 1796872022908,
+    "exit": 87.55511117165696,
+    "closeT": 1796821200000,
+    "reason": "sl",
+    "pnl": -1844.822888226574
+   },
    {
     "dir": "short",
     "pattern": "bb_revert_dn",
@@ -10228,6 +10230,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 93981.44182007002
+  "equity": 93460.46893184347
  }
 }
