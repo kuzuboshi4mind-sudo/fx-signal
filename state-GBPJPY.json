@@ -829,7 +829,7 @@
    "entry": 210.50033,
    "sl": 210.2960249231258,
    "tp": 210.90894015374838,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -841,7 +841,7 @@
    "entry": 210.50033,
    "sl": 210.2960249231258,
    "tp": 210.90894015374838,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10413,16 +10413,16 @@
  },
  "reportDay": "2026-12-10",
  "skipReview": {
-  "n": 439,
-  "wouldLose": 290,
+  "n": 440,
+  "wouldLose": 291,
   "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796829721078,
+ "lastRun": 1796830621504,
  "lastBarT": 1796828400000,
- "price": 210.43607,
- "equity": 94488.20358307827,
- "unreal": 743.3600000001661,
+ "price": 210.22947,
+ "equity": 92835.40358307821,
+ "unreal": -909.4399999999041,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10512,7 +10512,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1799,
+  "events": 1801,
   "win": [
    {
     "name": "陰の包み足",
@@ -10590,18 +10590,18 @@
     "name": "20本高値ブレイク",
     "dir": "long",
     "key": "with|trend",
-    "n": 76,
-    "winRate": 0.3815789473684211,
-    "avgR": 0.163004255726567
+    "n": 77,
+    "winRate": 0.37662337662337664,
+    "avgR": 0.14758247052416185
    }
   ]
  },
  "review": {
   "donchian_up": {
-   "n": 4,
+   "n": 5,
    "wins": 3,
-   "recentLosses": 1,
-   "streak": 0,
+   "recentLosses": 2,
+   "streak": 1,
    "suspended": false
   },
   "rsi_fall": {
@@ -10688,7 +10688,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 101559.15000000002
+  "equity": 101352.55
  },
  "newsfree": {
   "start": 100000,
@@ -11269,6 +11269,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 89295.18552276143
+  "equity": 87642.38552276137
  }
 }
