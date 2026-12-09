@@ -3,7 +3,25 @@
  "startT": 1794521959845,
  "accounts": {
   "normal": {
-   "open": [],
+   "open": [
+    {
+     "symbol": "EUR/JPY",
+     "dir": "short",
+     "name": "RSI買われすぎ反落",
+     "openT": 1796828821203,
+     "entry": 175.40423,
+     "sl": 175.57841405004532,
+     "tp": 175.07386189990942,
+     "riskFrac": 1,
+     "leverage": 5,
+     "oanda": {
+      "bid": 175.443,
+      "ask": 175.458,
+      "spread": 1.5,
+      "gap": 3.9
+     }
+    }
+   ],
    "closed": [
     {
      "symbol": "EUR/JPY",
