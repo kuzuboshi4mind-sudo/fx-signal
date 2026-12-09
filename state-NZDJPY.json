@@ -6,7 +6,18 @@
   "balance": 100252.6669485617,
   "riskPct": 2,
   "startT": 1791967923493,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "units": 13000,
+   "entry": 87.51235,
+   "sl": 87.66041269960031,
+   "tp": 87.24622460079937,
+   "barT": 1796839200000,
+   "openT": 1796839623240,
+   "deadline": 1796926023240
+  },
   "trades": [
    {
     "dir": "short",
@@ -443,6 +454,18 @@
   ]
  },
  "log": [
+  {
+   "t": 1796835600000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 87.52235,
+   "sl": 87.66041269960031,
+   "tp": 87.24622460079937,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1796832000000,
    "pattern": "engulf_dn",
@@ -9156,7 +9179,7 @@
    ]
   }
  ],
- "lastEvalT": 1796832000000,
+ "lastEvalT": 1796835600000,
  "adaptive": {
   "start": 100000,
   "balance": 95680.44208726236,
@@ -9805,11 +9828,11 @@
   "wouldWin": 139
  },
  "version": 1,
- "lastRun": 1796838722344,
- "lastBarT": 1796835600000,
- "price": 87.55725,
- "equity": 100252.6669485617,
- "unreal": 0,
+ "lastRun": 1796839623240,
+ "lastBarT": 1796839200000,
+ "price": 87.52235,
+ "equity": 100122.66694856163,
+ "unreal": -130.0000000000665,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -9899,7 +9922,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1905,
+  "events": 1904,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -9907,7 +9930,7 @@
     "key": "against|trend",
     "n": 29,
     "winRate": 0.4482758620689655,
-    "avgR": 0.3021844300595959
+    "avgR": 0.30218443003722595
    },
    {
     "name": "20本安値ブレイク",
@@ -9915,7 +9938,7 @@
     "key": "against|range",
     "n": 22,
     "winRate": 0.45454545454545453,
-    "avgR": 0.31665070472392504
+    "avgR": 0.31665070472367923
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -9923,7 +9946,7 @@
     "key": "with|trend",
     "n": 24,
     "winRate": 0.375,
-    "avgR": 0.08245159177600132
+    "avgR": 0.08245159174878354
    },
    {
     "name": "MACD売りクロス",
@@ -9931,7 +9954,7 @@
     "key": "against|trend",
     "n": 20,
     "winRate": 0.35,
-    "avgR": 0.005047916440756773
+    "avgR": 0.005047916435210275
    }
   ]
  },
@@ -9993,7 +10016,14 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10020,7 +10050,18 @@
   "balance": 93460.46893184347,
   "riskPct": 2,
   "startT": 1793840367577,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "units": 12000,
+   "entry": 87.51235,
+   "sl": 87.66041269960031,
+   "tp": 87.24622460079937,
+   "barT": 1796839200000,
+   "openT": 1796839623240,
+   "deadline": 1796926023240
+  },
   "trades": [
    {
     "dir": "short",
@@ -10247,6 +10288,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 93460.46893184347
+  "equity": 93340.46893184341
  }
 }
