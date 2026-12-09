@@ -819,7 +819,7 @@
    "entry": 209.9858,
    "sl": 210.19742702417122,
    "tp": 209.5625459516576,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10445,14 +10445,14 @@
  },
  "reportDay": "2026-12-10",
  "skipReview": {
-  "n": 441,
-  "wouldLose": 291,
+  "n": 442,
+  "wouldLose": 292,
   "wouldWin": 150
  },
  "version": 1,
- "lastRun": 1796843221989,
+ "lastRun": 1796844121578,
  "lastBarT": 1796842800000,
- "price": 209.9858,
+ "price": 209.72041,
  "equity": 92057.76599770045,
  "unreal": 0,
  "config": {
@@ -10544,7 +10544,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1803,
+  "events": 1804,
   "win": [
    {
     "name": "陰の包み足",
@@ -10686,16 +10686,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10729,7 +10720,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 101108.88000000003
+  "equity": 100843.49
  },
  "newsfree": {
   "start": 100000,

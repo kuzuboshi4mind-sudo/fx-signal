@@ -643,7 +643,7 @@
    "entry": 175.24259,
    "sl": 175.41624940522942,
    "tp": 174.89527118954118,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9319,9 +9319,10 @@
  "lastEvalT": 1796839200000,
  "adaptive": {
   "start": 100000,
-  "balance": 116430.69475110773,
+  "balance": 118448.90335165136,
   "startT": 1791953874927,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "rsi_fall|short|3|1",
     "dir": "short",
@@ -9333,10 +9334,12 @@
     "tp": 174.8996778498641,
     "barT": 1796828400000,
     "openT": 1796828821203,
-    "deadline": 1796915221203
-   }
-  ],
-  "trades": [
+    "deadline": 1796915221203,
+    "exit": 174.8996778498641,
+    "closeT": 1796842800000,
+    "reason": "tp",
+    "pnl": 2018.2086005436304
+   },
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -10174,18 +10177,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 117853.85475110778
+  "equity": 118448.90335165136
  },
  "reportDay": "2026-12-10",
  "skipReview": {
-  "n": 473,
+  "n": 474,
   "wouldLose": 311,
-  "wouldWin": 162
+  "wouldWin": 163
  },
  "version": 1,
- "lastRun": 1796843220827,
+ "lastRun": 1796844120815,
  "lastBarT": 1796842800000,
- "price": 175.04844,
+ "price": 174.83582,
  "equity": 122544.93704187078,
  "unreal": 0,
  "config": {
@@ -10277,7 +10280,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1820,
+  "events": 1821,
   "win": [
    {
     "name": "陽の包み足",
