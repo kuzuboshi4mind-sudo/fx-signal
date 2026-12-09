@@ -10418,11 +10418,11 @@
   "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796828821602,
+ "lastRun": 1796829721078,
  "lastBarT": 1796828400000,
- "price": 210.38799,
- "equity": 94103.56358307828,
- "unreal": 358.7200000001758,
+ "price": 210.43607,
+ "equity": 94488.20358307827,
+ "unreal": 743.3600000001661,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10654,16 +10654,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10697,7 +10688,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 101511.07000000002
+  "equity": 101559.15000000002
  },
  "newsfree": {
   "start": 100000,
@@ -11278,6 +11269,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 88910.54552276144
+  "equity": 89295.18552276143
  }
 }
