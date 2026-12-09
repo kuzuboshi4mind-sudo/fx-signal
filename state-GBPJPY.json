@@ -10206,9 +10206,9 @@
   "wouldWin": 142
  },
  "version": 1,
- "lastRun": 1796782021880,
+ "lastRun": 1796782921311,
  "lastBarT": 1796781600000,
- "price": 209.55226,
+ "price": 209.57337,
  "equity": 92461.10064595263,
  "unreal": 0,
  "config": {
@@ -10300,7 +10300,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1800,
+  "events": 1801,
   "win": [
    {
     "name": "陰の包み足",
@@ -10434,17 +10434,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10478,7 +10468,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100675.34000000001
+  "equity": 100696.45000000003
  },
  "newsfree": {
   "start": 100000,

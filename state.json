@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 92357.45217977125,
+  "balance": 95806.1481976618,
   "riskPct": 2,
   "startT": 1791866315262,
-  "pos": {
-   "dir": "long",
-   "pattern": "ema_cross_up",
-   "name": "ゴールデンクロス(EMA20/50)",
-   "units": 14000,
-   "entry": 160.72607,
-   "sl": 160.59540228507532,
-   "tp": 160.97240542984932,
-   "barT": 1796752800000,
-   "openT": 1796753220859,
-   "deadline": 1796839620859
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "ema_cross_up",
+    "name": "ゴールデンクロス(EMA20/50)",
+    "units": 14000,
+    "entry": 160.72607,
+    "sl": 160.59540228507532,
+    "tp": 160.97240542984932,
+    "barT": 1796752800000,
+    "openT": 1796753220859,
+    "deadline": 1796839620859,
+    "exit": 160.97240542984932,
+    "closeT": 1796781600000,
+    "reason": "tp",
+    "pnl": 3448.6960178905406
+   },
    {
     "dir": "short",
     "pattern": "bb_break_dn",
@@ -698,7 +703,7 @@
    "entry": 160.72107,
    "sl": 160.59540228507532,
    "tp": 160.97240542984932,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -9057,11 +9062,11 @@
  "lastEvalT": 1796778000000,
  "reportDay": "2026-12-09",
  "version": 1,
- "lastRun": 1796782020946,
+ "lastRun": 1796782920255,
  "lastBarT": 1796781600000,
- "price": 160.93496,
- "equity": 95281.9121797712,
- "unreal": 2924.4599999999537,
+ "price": 160.95343,
+ "equity": 95806.1481976618,
+ "unreal": 0,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -9151,7 +9156,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1900,
+  "events": 1901,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -9204,6 +9209,13 @@
   ]
  },
  "review": {
+  "ema_cross_up": {
+   "n": 7,
+   "wins": 4,
+   "recentLosses": 2,
+   "streak": 0,
+   "suspended": false
+  },
   "engulf_dn": {
    "n": 8,
    "wins": 3,
@@ -9223,13 +9235,6 @@
    "wins": 1,
    "recentLosses": 1,
    "streak": 1,
-   "suspended": false
-  },
-  "ema_cross_up": {
-   "n": 6,
-   "wins": 3,
-   "recentLosses": 3,
-   "streak": 2,
    "suspended": false
   },
   "bb_revert_up": {
@@ -9282,14 +9287,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
@@ -10594,22 +10592,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 93506.8896788444,
+  "balance": 96955.58569673494,
   "riskPct": 2,
   "startT": 1793840366022,
-  "pos": {
-   "dir": "long",
-   "pattern": "ema_cross_up",
-   "name": "ゴールデンクロス(EMA20/50)",
-   "units": 14000,
-   "entry": 160.72607,
-   "sl": 160.59540228507532,
-   "tp": 160.97240542984932,
-   "barT": 1796752800000,
-   "openT": 1796753220859,
-   "deadline": 1796839620859
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "ema_cross_up",
+    "name": "ゴールデンクロス(EMA20/50)",
+    "units": 14000,
+    "entry": 160.72607,
+    "sl": 160.59540228507532,
+    "tp": 160.97240542984932,
+    "barT": 1796752800000,
+    "openT": 1796753220859,
+    "deadline": 1796839620859,
+    "exit": 160.97240542984932,
+    "closeT": 1796781600000,
+    "reason": "tp",
+    "pnl": 3448.6960178905406
+   },
    {
     "dir": "short",
     "pattern": "bb_break_dn",
@@ -10899,6 +10902,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 96431.34967884434
+  "equity": 96955.58569673494
  }
 }
