@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 92461.10064595263,
+  "balance": 90713.24297138765,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": {
-   "dir": "short",
-   "pattern": "rsi_fall",
-   "name": "RSI買われすぎ反落",
-   "units": 9000,
-   "entry": 209.41059,
-   "sl": 209.604796408285,
-   "tp": 209.05217718343002,
-   "barT": 1796785200000,
-   "openT": 1796785621835,
-   "deadline": 1796872021835
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "rsi_fall",
+    "name": "RSI買われすぎ反落",
+    "units": 9000,
+    "entry": 209.41059,
+    "sl": 209.604796408285,
+    "tp": 209.05217718343002,
+    "barT": 1796785200000,
+    "openT": 1796785621835,
+    "deadline": 1796872021835,
+    "exit": 209.604796408285,
+    "closeT": 1796792400000,
+    "reason": "sl",
+    "pnl": -1747.8576745649832
+   },
    {
     "dir": "short",
     "pattern": "rsi_fall",
@@ -782,7 +787,7 @@
    "entry": 209.42059,
    "sl": 209.604796408285,
    "tp": 209.05217718343002,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -854,7 +859,7 @@
    "entry": 209.2233,
    "sl": 209.0315469772027,
    "tp": 209.60680604559454,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -870,7 +875,7 @@
    "entry": 209.21783,
    "sl": 209.01928443698753,
    "tp": 209.61492112602488,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10224,16 +10229,16 @@
  },
  "reportDay": "2026-12-09",
  "skipReview": {
-  "n": 430,
+  "n": 432,
   "wouldLose": 288,
-  "wouldWin": 142
+  "wouldWin": 144
  },
  "version": 1,
- "lastRun": 1796794621514,
+ "lastRun": 1796795521214,
  "lastBarT": 1796792400000,
- "price": 209.55524,
- "equity": 91159.25064595276,
- "unreal": -1301.8499999998596,
+ "price": 209.58098,
+ "equity": 90713.24297138765,
+ "unreal": 0,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10323,7 +10328,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1796,
+  "events": 1797,
   "win": [
    {
     "name": "ボリバン下抜けブレイク",
@@ -10409,10 +10414,10 @@
  },
  "review": {
   "rsi_fall": {
-   "n": 5,
+   "n": 6,
    "wins": 3,
    "recentLosses": 2,
-   "streak": 1,
+   "streak": 2,
    "suspended": false
   },
   "donchian_up": {
@@ -10499,26 +10504,31 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100678.32
+  "equity": 100704.06000000003
  },
  "newsfree": {
   "start": 100000,
-  "balance": 87073.87617735079,
+  "balance": 85520.2249110708,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": {
-   "dir": "short",
-   "pattern": "rsi_fall",
-   "name": "RSI買われすぎ反落",
-   "units": 8000,
-   "entry": 209.41059,
-   "sl": 209.604796408285,
-   "tp": 209.05217718343002,
-   "barT": 1796785200000,
-   "openT": 1796785621835,
-   "deadline": 1796872021835
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "rsi_fall",
+    "name": "RSI買われすぎ反落",
+    "units": 8000,
+    "entry": 209.41059,
+    "sl": 209.604796408285,
+    "tp": 209.05217718343002,
+    "barT": 1796785200000,
+    "openT": 1796785621835,
+    "deadline": 1796872021835,
+    "exit": 209.604796408285,
+    "closeT": 1796792400000,
+    "reason": "sl",
+    "pnl": -1553.651266279985
+   },
    {
     "dir": "short",
     "pattern": "rsi_fall",
@@ -11048,6 +11058,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 85916.6761773509
+  "equity": 85520.2249110708
  }
 }

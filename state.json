@@ -675,7 +675,7 @@
    "entry": 160.93496,
    "sl": 161.04457649693887,
    "tp": 160.71572700612225,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -9094,9 +9094,9 @@
  "lastEvalT": 1796788800000,
  "reportDay": "2026-12-09",
  "version": 1,
- "lastRun": 1796794620346,
+ "lastRun": 1796795520172,
  "lastBarT": 1796792400000,
- "price": 160.99184,
+ "price": 161.04614,
  "equity": 95806.1481976618,
  "unreal": 0,
  "config": {
@@ -9241,6 +9241,13 @@
   ]
  },
  "review": {
+  "bb_revert_dn": {
+   "n": 3,
+   "wins": 1,
+   "recentLosses": 2,
+   "streak": 2,
+   "suspended": false
+  },
   "ema_cross_up": {
    "n": 7,
    "wins": 4,
@@ -9260,13 +9267,6 @@
    "wins": 1,
    "recentLosses": 2,
    "streak": 2,
-   "suspended": false
-  },
-  "bb_revert_dn": {
-   "n": 2,
-   "wins": 1,
-   "recentLosses": 1,
-   "streak": 1,
    "suspended": false
   },
   "bb_revert_up": {
