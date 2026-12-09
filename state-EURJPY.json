@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 123114.3228002666,
+  "balance": 120763.29174069336,
   "riskPct": 2,
   "startT": 1791953874927,
-  "pos": {
-   "dir": "short",
-   "pattern": "bb_revert_dn",
-   "name": "ボリバン上限から回帰",
-   "units": 14000,
-   "entry": 175.13312,
-   "sl": 175.3010507899695,
-   "tp": 174.81525842006099,
-   "barT": 1796806800000,
-   "openT": 1796807220773,
-   "deadline": 1796893620773
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "bb_revert_dn",
+    "name": "ボリバン上限から回帰",
+    "units": 14000,
+    "entry": 175.13312,
+    "sl": 175.3010507899695,
+    "tp": 174.81525842006099,
+    "barT": 1796806800000,
+    "openT": 1796807220773,
+    "deadline": 1796893620773,
+    "exit": 175.3010507899695,
+    "closeT": 1796810400000,
+    "reason": "sl",
+    "pnl": -2351.031059573245
+   },
    {
     "dir": "long",
     "pattern": "macd_up",
@@ -638,7 +643,7 @@
    "entry": 175.13912,
    "sl": 175.3010507899695,
    "tp": 174.81525842006099,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -10004,11 +10009,11 @@
   "wouldWin": 155
  },
  "version": 1,
- "lastRun": 1796810820792,
+ "lastRun": 1796811721037,
  "lastBarT": 1796810400000,
- "price": 175.23101,
- "equity": 121743.8628002665,
- "unreal": -1370.4600000000937,
+ "price": 175.30281,
+ "equity": 120763.29174069336,
+ "unreal": 0,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -10098,7 +10103,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1810,
+  "events": 1812,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -10120,9 +10125,9 @@
     "name": "ボリバン上限から回帰",
     "dir": "short",
     "key": "against|trend",
-    "n": 21,
-    "winRate": 0.47619047619047616,
-    "avgR": 0.5851451407443561
+    "n": 22,
+    "winRate": 0.45454545454545453,
+    "avgR": 0.5122509782820642
    },
    {
     "name": "陰の包み足",
@@ -10183,6 +10188,13 @@
   ]
  },
  "review": {
+  "bb_revert_dn": {
+   "n": 5,
+   "wins": 3,
+   "recentLosses": 2,
+   "streak": 1,
+   "suspended": false
+  },
   "engulf_dn": {
    "n": 17,
    "wins": 8,
@@ -10196,13 +10208,6 @@
    "recentLosses": 4,
    "streak": 1,
    "suspended": true
-  },
-  "bb_revert_dn": {
-   "n": 4,
-   "wins": 3,
-   "recentLosses": 1,
-   "streak": 0,
-   "suspended": false
   },
   "rsi_fall": {
    "n": 1,
@@ -10254,26 +10259,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10285,22 +10271,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 109285.22464421736,
+  "balance": 107102.12437461363,
   "riskPct": 2,
   "startT": 1793840366495,
-  "pos": {
-   "dir": "short",
-   "pattern": "bb_revert_dn",
-   "name": "ボリバン上限から回帰",
-   "units": 13000,
-   "entry": 175.13312,
-   "sl": 175.3010507899695,
-   "tp": 174.81525842006099,
-   "barT": 1796806800000,
-   "openT": 1796807220773,
-   "deadline": 1796893620773
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "bb_revert_dn",
+    "name": "ボリバン上限から回帰",
+    "units": 13000,
+    "entry": 175.13312,
+    "sl": 175.3010507899695,
+    "tp": 174.81525842006099,
+    "barT": 1796806800000,
+    "openT": 1796807220773,
+    "deadline": 1796893620773,
+    "exit": 175.3010507899695,
+    "closeT": 1796810400000,
+    "reason": "sl",
+    "pnl": -2183.1002696037276
+   },
    {
     "dir": "long",
     "pattern": "macd_up",
@@ -10702,6 +10693,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 108012.65464421728
+  "equity": 107102.12437461363
  }
 }
