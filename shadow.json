@@ -3,25 +3,7 @@
  "startT": 1794521959845,
  "accounts": {
   "normal": {
-   "open": [
-    {
-     "symbol": "EUR/JPY",
-     "dir": "short",
-     "name": "ボリバン上限から回帰",
-     "openT": 1796821620915,
-     "entry": 175.37621,
-     "sl": 175.542908069875,
-     "tp": 175.06081386024994,
-     "riskFrac": 1,
-     "leverage": 5.3,
-     "oanda": {
-      "bid": 175.363,
-      "ask": 175.379,
-      "spread": 1.6,
-      "gap": -1.3
-     }
-    }
-   ],
+   "open": [],
    "closed": [
     {
      "symbol": "EUR/JPY",
@@ -799,6 +781,27 @@
      "closeT": 1796810400000,
      "reason": "sl",
      "r": -1
+    },
+    {
+     "symbol": "EUR/JPY",
+     "dir": "short",
+     "name": "ボリバン上限から回帰",
+     "openT": 1796821620915,
+     "entry": 175.37621,
+     "sl": 175.542908069875,
+     "tp": 175.06081386024994,
+     "riskFrac": 1,
+     "leverage": 5.3,
+     "oanda": {
+      "bid": 175.363,
+      "ask": 175.379,
+      "spread": 1.6,
+      "gap": -1.3
+     },
+     "exit": 175.55572,
+     "closeT": 1796824320777,
+     "reason": "sl",
+     "r": -1.0768570993929438
     }
    ]
   },
