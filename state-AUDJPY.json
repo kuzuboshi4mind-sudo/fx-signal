@@ -10121,9 +10121,9 @@
   "wouldWin": 158
  },
  "version": 1,
- "lastRun": 1796778421607,
+ "lastRun": 1796779322120,
  "lastBarT": 1796778000000,
- "price": 105.94458,
+ "price": 105.87874,
  "equity": 109473.56084053221,
  "unreal": 0,
  "config": {
@@ -10377,37 +10377,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "直近の実績不振で一時停止",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
