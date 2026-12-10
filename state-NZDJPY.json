@@ -10056,9 +10056,9 @@
   "wouldWin": 142
  },
  "version": 1,
- "lastRun": 1796922425092,
+ "lastRun": 1796923323579,
  "lastBarT": 1796922000000,
- "price": 86.75107,
+ "price": 86.74327,
  "equity": 103712.29713816992,
  "unreal": 0,
  "config": {
@@ -10252,25 +10252,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "デッドクロス(EMA20/50)",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,

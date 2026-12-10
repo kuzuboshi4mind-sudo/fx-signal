@@ -10521,7 +10521,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 90773.33772005294
+  "equity": 90718.0977200529
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10530,11 +10530,11 @@
   "wouldWin": 170
  },
  "version": 1,
- "lastRun": 1796922423826,
+ "lastRun": 1796923323159,
  "lastBarT": 1796922000000,
- "price": 105.41738,
- "equity": 115846.58950989164,
- "unreal": 2285.579999999996,
+ "price": 105.43119,
+ "equity": 115694.67950989156,
+ "unreal": 2133.669999999924,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -10778,22 +10778,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "デッドクロス(EMA20/50)",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11158,6 +11143,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 123625.90382196609
+  "equity": 123473.99382196601
  }
 }
