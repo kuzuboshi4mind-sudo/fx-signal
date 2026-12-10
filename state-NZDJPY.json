@@ -9934,7 +9934,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96754.31854098589
+  "equity": 96763.15854098588
  },
  "reportDay": "2026-12-10",
  "skipReview": {
@@ -9943,9 +9943,9 @@
   "wouldWin": 140
  },
  "version": 1,
- "lastRun": 1796886422959,
+ "lastRun": 1796887322466,
  "lastBarT": 1796886000000,
- "price": 87.20898,
+ "price": 87.20456,
  "equity": 103712.29713816992,
  "unreal": 0,
  "config": {
@@ -10123,16 +10123,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
