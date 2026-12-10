@@ -659,7 +659,7 @@
    "entry": 161.12847,
    "sl": 160.9722947136761,
    "tp": 161.4408205726478,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -675,7 +675,7 @@
    "entry": 161.12847,
    "sl": 160.9722947136761,
    "tp": 161.4408205726478,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9248,12 +9248,12 @@
    ]
   }
  ],
- "lastEvalT": 1796857200000,
+ "lastEvalT": 1796860800000,
  "reportDay": "2026-12-10",
  "version": 1,
- "lastRun": 1796863920551,
- "lastBarT": 1796860800000,
- "price": 161.10584,
+ "lastRun": 1796864820129,
+ "lastBarT": 1796864400000,
+ "price": 160.93049,
  "equity": 94063.78283276097,
  "unreal": 0,
  "config": {
@@ -9345,7 +9345,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1903,
+  "events": 1905,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -9361,7 +9361,7 @@
     "key": "against|range",
     "n": 55,
     "winRate": 0.41818181818181815,
-    "avgR": 0.2338574511577054
+    "avgR": 0.23385745115770612
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -9369,7 +9369,7 @@
     "key": "*",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.22037768032362673
+    "avgR": 0.2203776803244828
    },
    {
     "name": "陰の包み足",
@@ -10484,8 +10484,8 @@
   "equity": 105323.84473407564
  },
  "skipReview": {
-  "n": 453,
-  "wouldLose": 318,
+  "n": 455,
+  "wouldLose": 320,
   "wouldWin": 135
  },
  "latest": {
