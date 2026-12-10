@@ -652,6 +652,38 @@
  },
  "log": [
   {
+   "t": 1796886000000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 161.03178,
+   "sl": 160.86496965461063,
+   "tp": 161.36540069077873,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796886000000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 161.03178,
+   "sl": 160.86496965461063,
+   "tp": 161.36540069077873,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796871600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -9345,12 +9377,12 @@
    ]
   }
  ],
- "lastEvalT": 1796882400000,
+ "lastEvalT": 1796886000000,
  "reportDay": "2026-12-10",
  "version": 1,
- "lastRun": 1796889120519,
- "lastBarT": 1796886000000,
- "price": 161.09826,
+ "lastRun": 1796890020902,
+ "lastBarT": 1796889600000,
+ "price": 161.03178,
  "equity": 94063.78283276097,
  "unreal": 0,
  "config": {
@@ -9441,7 +9473,7 @@
   }
  },
  "learned": {
-  "bars": 3562,
+  "bars": 3563,
   "events": 1906,
   "win": [
    {
@@ -9467,6 +9499,14 @@
     "n": 35,
     "winRate": 0.4,
     "avgR": 0.22037768032757907
+   },
+   {
+    "name": "ボリバン下限から回帰",
+    "dir": "long",
+    "key": "*",
+    "n": 91,
+    "winRate": 0.37362637362637363,
+    "avgR": 0.16013068943641096
    }
   ]
  },
@@ -9556,7 +9596,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,

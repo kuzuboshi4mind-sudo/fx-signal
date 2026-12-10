@@ -460,6 +460,22 @@
  },
  "log": [
   {
+   "t": 1796886000000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 87.01222,
+   "sl": 87.18422324476508,
+   "tp": 86.66821351046985,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796882400000,
    "pattern": "bb_break_dn",
    "name": "ボリバン下抜けブレイク",
@@ -9263,12 +9279,13 @@
    ]
   }
  ],
- "lastEvalT": 1796882400000,
+ "lastEvalT": 1796886000000,
  "adaptive": {
   "start": 100000,
-  "balance": 96285.03854098589,
+  "balance": 96989.62186522454,
   "startT": 1791967923493,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "pullback_up|short|2|1.5",
     "dir": "short",
@@ -9280,10 +9297,12 @@
     "tp": 87.09132833788067,
     "barT": 1796875200000,
     "openT": 1796875622445,
-    "deadline": 1796962022445
-   }
-  ],
-  "trades": [
+    "deadline": 1796962022445,
+    "exit": 87.09132833788067,
+    "closeT": 1796886000000,
+    "reason": "tp",
+    "pnl": 704.583324238655
+   },
    {
     "key": "pullback_up|short|2|1.5",
     "dir": "short",
@@ -9934,7 +9953,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96838.69854098586
+  "equity": 96989.62186522454
  },
  "reportDay": "2026-12-10",
  "skipReview": {
@@ -9943,9 +9962,9 @@
   "wouldWin": 140
  },
  "version": 1,
- "lastRun": 1796889122549,
- "lastBarT": 1796886000000,
- "price": 87.16679,
+ "lastRun": 1796890023002,
+ "lastBarT": 1796889600000,
+ "price": 87.01222,
  "equity": 103712.29713816992,
  "unreal": 0,
  "config": {
@@ -10036,7 +10055,7 @@
   }
  },
  "learned": {
-  "bars": 3562,
+  "bars": 3563,
   "events": 1906,
   "win": [
    {
@@ -10123,7 +10142,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
