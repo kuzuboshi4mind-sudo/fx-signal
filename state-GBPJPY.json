@@ -10577,7 +10577,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 87885.62517412179
+  "equity": 87896.90517412178
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10586,9 +10586,9 @@
   "wouldWin": 151
  },
  "version": 1,
- "lastRun": 1796918821527,
+ "lastRun": 1796919721996,
  "lastBarT": 1796918400000,
- "price": 209.33833,
+ "price": 209.33269,
  "equity": 92057.76599770045,
  "unreal": 0,
  "config": {
@@ -10822,16 +10822,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10865,7 +10856,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100461.41000000003
+  "equity": 100455.77000000003
  },
  "newsfree": {
   "start": 100000,
