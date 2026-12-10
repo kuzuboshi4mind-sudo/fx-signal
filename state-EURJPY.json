@@ -6,7 +6,18 @@
   "balance": 122544.93704187078,
   "riskPct": 2,
   "startT": 1791953874927,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "units": 10000,
+   "entry": 174.27949,
+   "sl": 174.52061817738132,
+   "tp": 173.81523364523738,
+   "barT": 1796925600000,
+   "openT": 1796926021454,
+   "deadline": 1797012421454
+  },
   "trades": [
    {
     "dir": "short",
@@ -636,6 +647,30 @@
  },
  "log": [
   {
+   "t": 1796922000000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 174.28549,
+   "sl": 174.52061817738132,
+   "tp": 173.81523364523738,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
+   "t": 1796922000000,
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "entry": 174.28549,
+   "sl": 174.52061817738132,
+   "tp": 173.81523364523738,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1796918400000,
    "pattern": "rsi_rebound",
    "name": "RSI売られすぎ反発",
@@ -689,7 +724,7 @@
    "entry": 174.75126,
    "sl": 174.97938667456603,
    "tp": 174.29500665086792,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9490,12 +9525,26 @@
    ]
   }
  ],
- "lastEvalT": 1796918400000,
+ "lastEvalT": 1796922000000,
  "adaptive": {
   "start": 100000,
   "balance": 118448.90335165136,
   "startT": 1791953874927,
-  "positions": [],
+  "positions": [
+   {
+    "key": "ema_cross_dn|short|3|1",
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 3000,
+    "entry": 174.27949,
+    "sl": 174.51461817738132,
+    "tp": 173.57410546785604,
+    "barT": 1796925600000,
+    "openT": 1796926021454,
+    "deadline": 1797012421454
+   }
+  ],
   "trades": [
    {
     "key": "rsi_fall|short|3|1",
@@ -10351,20 +10400,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 118448.90335165136
+  "equity": 118430.90335165136
  },
  "reportDay": "2026-12-11",
  "skipReview": {
-  "n": 482,
+  "n": 483,
   "wouldLose": 319,
-  "wouldWin": 163
+  "wouldWin": 164
  },
  "version": 1,
- "lastRun": 1796925121653,
- "lastBarT": 1796922000000,
- "price": 174.36028,
- "equity": 122544.93704187078,
- "unreal": 0,
+ "lastRun": 1796926021454,
+ "lastBarT": 1796925600000,
+ "price": 174.28549,
+ "equity": 122484.93704187078,
+ "unreal": -60.000000000002274,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -10453,7 +10502,7 @@
   }
  },
  "learned": {
-  "bars": 3572,
+  "bars": 3573,
   "events": 1825,
   "win": [
    {
@@ -10610,7 +10659,20 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10625,7 +10687,18 @@
   "balance": 108912.42157570051,
   "riskPct": 2,
   "startT": 1793840366495,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "units": 9000,
+   "entry": 174.27949,
+   "sl": 174.52061817738132,
+   "tp": 173.81523364523738,
+   "barT": 1796925600000,
+   "openT": 1796926021454,
+   "deadline": 1797012421454
+  },
   "trades": [
    {
     "dir": "short",
@@ -11076,6 +11149,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 108912.42157570051
+  "equity": 108858.42157570051
  }
 }

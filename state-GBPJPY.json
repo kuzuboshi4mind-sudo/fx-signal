@@ -812,6 +812,21 @@
  },
  "log": [
   {
+   "t": 1796922000000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 208.87949,
+   "sl": 209.17656839218284,
+   "tp": 208.28533321563432,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796914800000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -9260,7 +9275,7 @@
    ]
   }
  ],
- "lastEvalT": 1796918400000,
+ "lastEvalT": 1796922000000,
  "adaptive": {
   "start": 100000,
   "balance": 88491.60035878656,
@@ -10589,9 +10604,9 @@
   "wouldWin": 151
  },
  "version": 1,
- "lastRun": 1796925123271,
- "lastBarT": 1796922000000,
- "price": 208.9393,
+ "lastRun": 1796926022313,
+ "lastBarT": 1796925600000,
+ "price": 208.87949,
  "equity": 92057.76599770045,
  "unreal": 0,
  "config": {
@@ -10682,8 +10697,8 @@
   }
  },
  "learned": {
-  "bars": 3572,
-  "events": 1807,
+  "bars": 3573,
+  "events": 1809,
   "win": [
    {
     "name": "陰の包み足",
@@ -10758,12 +10773,12 @@
     "avgR": 0.19690919858589756
    },
    {
-    "name": "ボリバン下限から回帰",
-    "dir": "long",
-    "key": "with|range",
-    "n": 19,
-    "winRate": 0.42105263157894735,
-    "avgR": 0.2364284574858063
+    "name": "ボリバン下抜けブレイク",
+    "dir": "short",
+    "key": "*",
+    "n": 97,
+    "winRate": 0.3917525773195876,
+    "avgR": 0.17132996959499852
    }
   ]
  },
@@ -10825,7 +10840,16 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10859,7 +10883,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100062.38000000002
+  "equity": 100002.57000000002
  },
  "newsfree": {
   "start": 100000,

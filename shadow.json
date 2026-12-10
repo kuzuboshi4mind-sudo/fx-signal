@@ -3,7 +3,25 @@
  "startT": 1794521959845,
  "accounts": {
   "normal": {
-   "open": [],
+   "open": [
+    {
+     "symbol": "EUR/JPY",
+     "dir": "short",
+     "name": "陰の包み足",
+     "openT": 1796926021454,
+     "entry": 174.27949,
+     "sl": 174.52061817738132,
+     "tp": 173.81523364523738,
+     "riskFrac": 1,
+     "leverage": 3.6,
+     "oanda": {
+      "bid": 174.293,
+      "ask": 174.308,
+      "spread": 1.5,
+      "gap": 1.4
+     }
+    }
+   ],
    "closed": [
     {
      "symbol": "EUR/JPY",

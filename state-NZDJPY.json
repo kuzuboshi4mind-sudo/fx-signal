@@ -460,6 +460,21 @@
  },
  "log": [
   {
+   "t": 1796922000000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 86.62691,
+   "sl": 86.79366645280452,
+   "tp": 86.29339709439095,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796918400000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -9373,7 +9388,7 @@
    ]
   }
  ],
- "lastEvalT": 1796918400000,
+ "lastEvalT": 1796922000000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10056,9 +10071,9 @@
   "wouldWin": 142
  },
  "version": 1,
- "lastRun": 1796925125249,
- "lastBarT": 1796922000000,
- "price": 86.67599,
+ "lastRun": 1796926024517,
+ "lastBarT": 1796925600000,
+ "price": 86.62691,
  "equity": 103712.29713816992,
  "unreal": 0,
  "config": {
@@ -10149,8 +10164,8 @@
   }
  },
  "learned": {
-  "bars": 3572,
-  "events": 1910,
+  "bars": 3573,
+  "events": 1911,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -10172,9 +10187,9 @@
     "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "key": "*",
-    "n": 106,
-    "winRate": 0.3867924528301887,
-    "avgR": 0.137318377179608
+    "n": 107,
+    "winRate": 0.3925233644859813,
+    "avgR": 0.15444532236259573
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -10252,7 +10267,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
