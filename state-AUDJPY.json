@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 113561.00950989164,
+  "balance": 117867.81226334849,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": {
-   "dir": "short",
-   "pattern": "donchian_dn",
-   "name": "20本安値ブレイク",
-   "units": 11000,
-   "entry": 105.62516,
-   "sl": 105.82992376152076,
-   "tp": 105.23363247695846,
-   "barT": 1796918400000,
-   "openT": 1796918821862,
-   "deadline": 1797005221862
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "donchian_dn",
+    "name": "20本安値ブレイク",
+    "units": 11000,
+    "entry": 105.62516,
+    "sl": 105.82992376152076,
+    "tp": 105.23363247695846,
+    "barT": 1796918400000,
+    "openT": 1796918821862,
+    "deadline": 1797005221862,
+    "exit": 105.23363247695846,
+    "closeT": 1796925600000,
+    "reason": "tp",
+    "pnl": 4306.80275345685
+   },
    {
     "dir": "short",
     "pattern": "rsi_fall",
@@ -745,7 +750,7 @@
    "entry": 105.63116,
    "sl": 105.82992376152076,
    "tp": 105.23363247695846,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -10521,7 +10526,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 91406.41772005288
+  "equity": 91317.93772005294
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10530,11 +10535,11 @@
   "wouldWin": 170
  },
  "version": 1,
- "lastRun": 1796926023541,
+ "lastRun": 1796926922673,
  "lastBarT": 1796925600000,
- "price": 105.25911,
- "equity": 117587.5595098915,
- "unreal": 4026.5499999998583,
+ "price": 105.28123,
+ "equity": 117867.81226334849,
+ "unreal": 0,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -10693,6 +10698,13 @@
   ]
  },
  "review": {
+  "donchian_dn": {
+   "n": 21,
+   "wins": 12,
+   "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
+  },
   "rsi_fall": {
    "n": 4,
    "wins": 3,
@@ -10703,13 +10715,6 @@
   "ema_cross_up": {
    "n": 8,
    "wins": 2,
-   "recentLosses": 3,
-   "streak": 0,
-   "suspended": false
-  },
-  "donchian_dn": {
-   "n": 20,
-   "wins": 11,
    "recentLosses": 3,
    "streak": 0,
    "suspended": false
@@ -10790,22 +10795,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 121340.32382196609,
+  "balance": 125647.12657542294,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": {
-   "dir": "short",
-   "pattern": "donchian_dn",
-   "name": "20本安値ブレイク",
-   "units": 11000,
-   "entry": 105.62516,
-   "sl": 105.82992376152076,
-   "tp": 105.23363247695846,
-   "barT": 1796918400000,
-   "openT": 1796918821862,
-   "deadline": 1797005221862
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "donchian_dn",
+    "name": "20本安値ブレイク",
+    "units": 11000,
+    "entry": 105.62516,
+    "sl": 105.82992376152076,
+    "tp": 105.23363247695846,
+    "barT": 1796918400000,
+    "openT": 1796918821862,
+    "deadline": 1797005221862,
+    "exit": 105.23363247695846,
+    "closeT": 1796925600000,
+    "reason": "tp",
+    "pnl": 4306.80275345685
+   },
    {
     "dir": "short",
     "pattern": "rsi_fall",
@@ -11143,6 +11153,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 125366.87382196594
+  "equity": 125647.12657542294
  }
 }
