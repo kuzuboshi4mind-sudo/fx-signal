@@ -812,6 +812,22 @@
  },
  "log": [
   {
+   "t": 1796900400000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 209.82941,
+   "sl": 210.09076586411078,
+   "tp": 209.3066982717784,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796871600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -9201,12 +9217,39 @@
    ]
   }
  ],
- "lastEvalT": 1796896800000,
+ "lastEvalT": 1796900400000,
  "adaptive": {
   "start": 100000,
   "balance": 85878.04171767861,
   "startT": 1791953875407,
-  "positions": [],
+  "positions": [
+   {
+    "key": "engulf_dn|short|3|1",
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 2000,
+    "entry": 209.81941,
+    "sl": 210.0807658641108,
+    "tp": 209.03534240766763,
+    "barT": 1796904000000,
+    "openT": 1796904421184,
+    "deadline": 1796990821184
+   },
+   {
+    "key": "engulf_dn|short|2|1",
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 2000,
+    "entry": 209.81941,
+    "sl": 210.0807658641108,
+    "tp": 209.2966982717784,
+    "barT": 1796904000000,
+    "openT": 1796904421184,
+    "deadline": 1796990821184
+   }
+  ],
   "trades": [
    {
     "key": "ema_cross_dn|short|2|1.5",
@@ -10487,7 +10530,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 85878.04171767861
+  "equity": 85838.04171767866
  },
  "reportDay": "2026-12-10",
  "skipReview": {
@@ -10496,9 +10539,9 @@
   "wouldWin": 150
  },
  "version": 1,
- "lastRun": 1796903521186,
- "lastBarT": 1796900400000,
- "price": 209.8768,
+ "lastRun": 1796904421184,
+ "lastBarT": 1796904000000,
+ "price": 209.82941,
  "equity": 92057.76599770045,
  "unreal": 0,
  "config": {
@@ -10589,7 +10632,7 @@
   }
  },
  "learned": {
-  "bars": 3566,
+  "bars": 3567,
   "events": 1806,
   "win": [
    {
@@ -10732,7 +10775,17 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10766,7 +10819,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100999.88000000002
+  "equity": 100952.49
  },
  "newsfree": {
   "start": 100000,

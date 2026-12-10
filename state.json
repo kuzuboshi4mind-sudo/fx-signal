@@ -652,6 +652,23 @@
  },
  "log": [
   {
+   "t": 1796900400000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 161.16457,
+   "sl": 161.0074863120922,
+   "tp": 161.47873737581557,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796896800000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -9409,12 +9426,12 @@
    ]
   }
  ],
- "lastEvalT": 1796896800000,
+ "lastEvalT": 1796900400000,
  "reportDay": "2026-12-10",
  "version": 1,
- "lastRun": 1796903520608,
- "lastBarT": 1796900400000,
- "price": 161.15728,
+ "lastRun": 1796904420570,
+ "lastBarT": 1796904000000,
+ "price": 161.16457,
  "equity": 94063.78283276097,
  "unreal": 0,
  "config": {
@@ -9505,7 +9522,7 @@
   }
  },
  "learned": {
-  "bars": 3566,
+  "bars": 3567,
   "events": 1906,
   "win": [
    {
@@ -9628,7 +9645,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
