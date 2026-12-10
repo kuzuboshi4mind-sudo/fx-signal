@@ -9235,9 +9235,10 @@
  "lastEvalT": 1796860800000,
  "adaptive": {
   "start": 100000,
-  "balance": 95680.44208726236,
+  "balance": 96285.03854098589,
   "startT": 1791967923493,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "pullback_up|short|2|1.5",
     "dir": "short",
@@ -9249,10 +9250,12 @@
     "tp": 87.22827177313823,
     "barT": 1796846400000,
     "openT": 1796846824595,
-    "deadline": 1796933224595
-   }
-  ],
-  "trades": [
+    "deadline": 1796933224595,
+    "exit": 87.22827177313823,
+    "closeT": 1796864400000,
+    "reason": "tp",
+    "pnl": 604.5964537235307
+   },
    {
     "key": "rsi_fall|long|2|1",
     "dir": "long",
@@ -9886,7 +9889,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96052.70208726234
+  "equity": 96285.03854098589
  },
  "reportDay": "2026-12-10",
  "skipReview": {
@@ -9895,9 +9898,9 @@
   "wouldWin": 140
  },
  "version": 1,
- "lastRun": 1796866622148,
+ "lastRun": 1796867522447,
  "lastBarT": 1796864400000,
- "price": 87.34444,
+ "price": 87.26071,
  "equity": 103712.29713816992,
  "unreal": 0,
  "config": {
