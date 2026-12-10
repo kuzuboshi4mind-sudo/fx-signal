@@ -460,6 +460,22 @@
  },
  "log": [
   {
+   "t": 1796871600000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 87.45362,
+   "sl": 87.27747416894033,
+   "tp": 87.80591166211933,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796857200000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -9232,12 +9248,26 @@
    ]
   }
  ],
- "lastEvalT": 1796868000000,
+ "lastEvalT": 1796871600000,
  "adaptive": {
   "start": 100000,
   "balance": 96285.03854098589,
   "startT": 1791967923493,
-  "positions": [],
+  "positions": [
+   {
+    "key": "pullback_up|short|2|1.5",
+    "dir": "short",
+    "pattern": "pullback_up",
+    "name": "上昇トレンドの押し目（逆向き）",
+    "units": 2000,
+    "entry": 87.44362,
+    "sl": 87.7078387465895,
+    "tp": 87.09132833788067,
+    "barT": 1796875200000,
+    "openT": 1796875622445,
+    "deadline": 1796962022445
+   }
+  ],
   "trades": [
    {
     "key": "pullback_up|short|2|1.5",
@@ -9889,7 +9919,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96285.03854098589
+  "equity": 96265.03854098587
  },
  "reportDay": "2026-12-10",
  "skipReview": {
@@ -9898,9 +9928,9 @@
   "wouldWin": 140
  },
  "version": 1,
- "lastRun": 1796874722108,
- "lastBarT": 1796871600000,
- "price": 87.48334,
+ "lastRun": 1796875622445,
+ "lastBarT": 1796875200000,
+ "price": 87.45362,
  "equity": 103712.29713816992,
  "unreal": 0,
  "config": {
@@ -9992,7 +10022,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1906,
+  "events": 1905,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -10000,7 +10030,7 @@
     "key": "against|trend",
     "n": 29,
     "winRate": 0.4482758620689655,
-    "avgR": 0.3021844300519952
+    "avgR": 0.30218443006842916
    },
    {
     "name": "20本安値ブレイク",
@@ -10008,7 +10038,7 @@
     "key": "against|range",
     "n": 22,
     "winRate": 0.45454545454545453,
-    "avgR": 0.3166507047238414
+    "avgR": 0.31665070472402207
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -10016,7 +10046,7 @@
     "key": "with|trend",
     "n": 24,
     "winRate": 0.375,
-    "avgR": 0.08245159176675353
+    "avgR": 0.08245159178674895
    }
   ]
  },
@@ -10078,7 +10108,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
