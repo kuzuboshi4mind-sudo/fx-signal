@@ -849,7 +849,7 @@
    "entry": 209.34581,
    "sl": 209.62393410475636,
    "tp": 208.7895617904873,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -865,7 +865,7 @@
    "entry": 209.34581,
    "sl": 209.62393410475636,
    "tp": 208.7895617904873,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -10599,14 +10599,14 @@
  },
  "reportDay": "2026-12-11",
  "skipReview": {
-  "n": 445,
+  "n": 446,
   "wouldLose": 294,
-  "wouldWin": 151
+  "wouldWin": 152
  },
  "version": 1,
- "lastRun": 1796926922074,
+ "lastRun": 1796927823058,
  "lastBarT": 1796925600000,
- "price": 208.88599,
+ "price": 208.8236,
  "equity": 92057.76599770045,
  "unreal": 0,
  "config": {
@@ -10783,6 +10783,13 @@
   ]
  },
  "review": {
+  "bb_break_dn": {
+   "n": 9,
+   "wins": 5,
+   "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
+  },
   "rsi_fall": {
    "n": 8,
    "wins": 4,
@@ -10817,13 +10824,6 @@
    "recentLosses": 1,
    "streak": 1,
    "suspended": false
-  },
-  "bb_break_dn": {
-   "n": 8,
-   "wins": 4,
-   "recentLosses": 4,
-   "streak": 1,
-   "suspended": true
   },
   "macd_dn": {
    "n": 2,
@@ -10874,7 +10874,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100009.07
+  "equity": 99946.68000000002
  },
  "newsfree": {
   "start": 100000,
