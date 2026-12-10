@@ -774,7 +774,7 @@
    "entry": 105.41738,
    "sl": 105.63682634998356,
    "tp": 104.97848730003287,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -786,7 +786,7 @@
    "entry": 105.41738,
    "sl": 105.63682634998356,
    "tp": 104.97848730003287,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9981,7 +9981,7 @@
  "lastEvalT": 1796936400000,
  "adaptive": {
   "start": 100000,
-  "balance": 90797.33772005294,
+  "balance": 91675.12311998718,
   "startT": 1791967922952,
   "positions": [
    {
@@ -9996,7 +9996,9 @@
     "barT": 1796922000000,
     "openT": 1796922423826,
     "deadline": 1797008823826
-   },
+   }
+  ],
+  "trades": [
    {
     "key": "ema_cross_dn|short|2|1",
     "dir": "short",
@@ -10008,10 +10010,12 @@
     "tp": 104.97248730003287,
     "barT": 1796922000000,
     "openT": 1796922423826,
-    "deadline": 1797008823826
-   }
-  ],
-  "trades": [
+    "deadline": 1797008823826,
+    "exit": 104.97248730003287,
+    "closeT": 1796940000000,
+    "reason": "tp",
+    "pnl": 877.785399934254
+   },
    {
     "key": "ema_cross_up|long|3|1",
     "dir": "long",
@@ -10577,20 +10581,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 91967.41772005292
+  "equity": 92284.34311998717
  },
  "reportDay": "2026-12-11",
  "skipReview": {
-  "n": 480,
+  "n": 481,
   "wouldLose": 310,
-  "wouldWin": 170
+  "wouldWin": 171
  },
  "version": 1,
- "lastRun": 1796941323276,
+ "lastRun": 1796942222819,
  "lastBarT": 1796940000000,
- "price": 105.11886,
- "equity": 118900.49226334847,
- "unreal": 1032.6799999999848,
+ "price": 105.10677,
+ "equity": 119033.48226334849,
+ "unreal": 1165.6699999999914,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -10750,9 +10754,9 @@
  },
  "review": {
   "donchian_dn": {
-   "n": 21,
-   "wins": 12,
-   "recentLosses": 3,
+   "n": 22,
+   "wins": 13,
+   "recentLosses": 2,
    "streak": 0,
    "suspended": false
   },
@@ -11215,6 +11219,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 126679.80657542292
+  "equity": 126812.79657542294
  }
 }

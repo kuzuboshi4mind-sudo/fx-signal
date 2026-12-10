@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 122544.93704187078,
+  "balance": 127187.50058949704,
   "riskPct": 2,
   "startT": 1791953874927,
-  "pos": {
-   "dir": "short",
-   "pattern": "engulf_dn",
-   "name": "陰の包み足",
-   "units": 10000,
-   "entry": 174.27949,
-   "sl": 174.52061817738132,
-   "tp": 173.81523364523738,
-   "barT": 1796925600000,
-   "openT": 1796926021454,
-   "deadline": 1797012421454
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 10000,
+    "entry": 174.27949,
+    "sl": 174.52061817738132,
+    "tp": 173.81523364523738,
+    "barT": 1796925600000,
+    "openT": 1796926021454,
+    "deadline": 1797012421454,
+    "exit": 173.81523364523738,
+    "closeT": 1796940000000,
+    "reason": "tp",
+    "pnl": 4642.563547626252
+   },
    {
     "dir": "short",
     "pattern": "rsi_fall",
@@ -654,7 +659,7 @@
    "entry": 174.03834,
    "sl": 173.81821070584684,
    "tp": 174.47859858830634,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -685,7 +690,7 @@
    "entry": 174.12032,
    "sl": 174.35104687899693,
    "tp": 173.65886624200613,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -700,7 +705,7 @@
    "entry": 174.28549,
    "sl": 174.52061817738132,
    "tp": 173.81523364523738,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -712,7 +717,7 @@
    "entry": 174.28549,
    "sl": 174.52061817738132,
    "tp": 173.81523364523738,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -10446,20 +10451,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 119674.55335165141
+  "equity": 119440.31335165142
  },
  "reportDay": "2026-12-11",
  "skipReview": {
-  "n": 485,
-  "wouldLose": 320,
-  "wouldWin": 165
+  "n": 487,
+  "wouldLose": 321,
+  "wouldWin": 166
  },
  "version": 1,
- "lastRun": 1796941321600,
+ "lastRun": 1796942221121,
  "lastBarT": 1796940000000,
- "price": 173.87094,
- "equity": 126630.43704187097,
- "unreal": 4085.500000000195,
+ "price": 173.94902,
+ "equity": 127187.50058949704,
+ "unreal": 0,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -10549,7 +10554,7 @@
  },
  "learned": {
   "bars": 3577,
-  "events": 1830,
+  "events": 1832,
   "win": [
    {
     "name": "陽の包み足",
@@ -10635,9 +10640,16 @@
  },
  "review": {
   "engulf_dn": {
-   "n": 18,
-   "wins": 9,
+   "n": 19,
+   "wins": 10,
    "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
+  },
+  "ema_cross_dn": {
+   "n": 3,
+   "wins": 2,
+   "recentLosses": 1,
    "streak": 0,
    "suspended": false
   },
@@ -10690,13 +10702,6 @@
    "streak": 1,
    "suspended": false
   },
-  "ema_cross_dn": {
-   "n": 2,
-   "wins": 1,
-   "recentLosses": 1,
-   "streak": 0,
-   "suspended": false
-  },
   "macd_dn": {
    "n": 1,
    "wins": 0,
@@ -10717,22 +10722,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 108912.42157570051,
+  "balance": 113090.72876856415,
   "riskPct": 2,
   "startT": 1793840366495,
-  "pos": {
-   "dir": "short",
-   "pattern": "engulf_dn",
-   "name": "陰の包み足",
-   "units": 9000,
-   "entry": 174.27949,
-   "sl": 174.52061817738132,
-   "tp": 173.81523364523738,
-   "barT": 1796925600000,
-   "openT": 1796926021454,
-   "deadline": 1797012421454
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 9000,
+    "entry": 174.27949,
+    "sl": 174.52061817738132,
+    "tp": 173.81523364523738,
+    "barT": 1796925600000,
+    "openT": 1796926021454,
+    "deadline": 1797012421454,
+    "exit": 173.81523364523738,
+    "closeT": 1796940000000,
+    "reason": "tp",
+    "pnl": 4178.307192863627
+   },
    {
     "dir": "short",
     "pattern": "rsi_fall",
@@ -11182,6 +11192,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 112589.37157570069
+  "equity": 113090.72876856415
  }
 }

@@ -835,7 +835,7 @@
    "entry": 208.69638,
    "sl": 208.41792173191484,
    "tp": 209.25329653617032,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10668,18 +10668,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88576.81035878655
+  "equity": 88494.88035878654
  },
  "reportDay": "2026-12-11",
  "skipReview": {
-  "n": 448,
-  "wouldLose": 295,
+  "n": 449,
+  "wouldLose": 296,
   "wouldWin": 153
  },
  "version": 1,
- "lastRun": 1796941322184,
+ "lastRun": 1796942222155,
  "lastBarT": 1796940000000,
- "price": 208.61421,
+ "price": 208.69614,
  "equity": 90245.75781268184,
  "unreal": 0,
  "config": {
@@ -10771,7 +10771,7 @@
  },
  "learned": {
   "bars": 3577,
-  "events": 1810,
+  "events": 1811,
   "win": [
    {
     "name": "陰の包み足",
@@ -10954,7 +10954,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99737.29000000004
+  "equity": 99819.22000000003
  },
  "newsfree": {
   "start": 100000,
