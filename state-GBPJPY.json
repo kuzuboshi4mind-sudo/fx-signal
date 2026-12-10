@@ -10530,7 +10530,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 85838.04171767866
+  "equity": 85434.00171767864
  },
  "reportDay": "2026-12-10",
  "skipReview": {
@@ -10539,9 +10539,9 @@
   "wouldWin": 150
  },
  "version": 1,
- "lastRun": 1796904421184,
+ "lastRun": 1796905320962,
  "lastBarT": 1796904000000,
- "price": 209.82941,
+ "price": 209.93042,
  "equity": 92057.76599770045,
  "unreal": 0,
  "config": {
@@ -10775,17 +10775,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10819,7 +10809,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100952.49
+  "equity": 101053.50000000001
  },
  "newsfree": {
   "start": 100000,
