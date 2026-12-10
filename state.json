@@ -652,6 +652,22 @@
  },
  "log": [
   {
+   "t": 1796911200000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 161.63539,
+   "sl": 161.46571134390183,
+   "tp": 161.97474731219637,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796900400000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -9426,12 +9442,12 @@
    ]
   }
  ],
- "lastEvalT": 1796907600000,
- "reportDay": "2026-12-10",
+ "lastEvalT": 1796911200000,
+ "reportDay": "2026-12-11",
  "version": 1,
- "lastRun": 1796914320150,
- "lastBarT": 1796911200000,
- "price": 161.54994,
+ "lastRun": 1796915220137,
+ "lastBarT": 1796914800000,
+ "price": 161.63539,
  "equity": 94063.78283276097,
  "unreal": 0,
  "config": {
@@ -9522,7 +9538,7 @@
   }
  },
  "learned": {
-  "bars": 3569,
+  "bars": 3570,
   "events": 1911,
   "win": [
    {
@@ -9645,7 +9661,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,

@@ -460,6 +460,21 @@
  },
  "log": [
   {
+   "t": 1796911200000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 86.84234,
+   "sl": 87.00846130018006,
+   "tp": 86.51009739963986,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796904000000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -467,7 +482,7 @@
    "entry": 87.22288,
    "sl": 87.38260079784197,
    "tp": 86.90343840431606,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -516,7 +531,7 @@
    "entry": 87.20898,
    "sl": 87.3774858020547,
    "tp": 86.8719683958906,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9312,7 +9327,7 @@
    ]
   }
  ],
- "lastEvalT": 1796907600000,
+ "lastEvalT": 1796911200000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -9988,16 +10003,16 @@
   "pickTried": "2026-12-01",
   "equity": 96989.62186522454
  },
- "reportDay": "2026-12-10",
+ "reportDay": "2026-12-11",
  "skipReview": {
-  "n": 490,
+  "n": 492,
   "wouldLose": 350,
-  "wouldWin": 140
+  "wouldWin": 142
  },
  "version": 1,
- "lastRun": 1796914321505,
- "lastBarT": 1796911200000,
- "price": 86.96783,
+ "lastRun": 1796915222060,
+ "lastBarT": 1796914800000,
+ "price": 86.84234,
  "equity": 103712.29713816992,
  "unreal": 0,
  "config": {
@@ -10088,8 +10103,8 @@
   }
  },
  "learned": {
-  "bars": 3569,
-  "events": 1909,
+  "bars": 3570,
+  "events": 1910,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -10114,6 +10129,14 @@
     "n": 106,
     "winRate": 0.3867924528301887,
     "avgR": 0.137318377179608
+   },
+   {
+    "name": "ゴールデンクロス(EMA20/50)",
+    "dir": "long",
+    "key": "*",
+    "n": 34,
+    "winRate": 0.38235294117647056,
+    "avgR": 0.10833824206439745
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -10183,7 +10206,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

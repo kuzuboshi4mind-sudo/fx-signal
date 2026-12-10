@@ -700,6 +700,23 @@
  },
  "log": [
   {
+   "t": 1796911200000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 105.672,
+   "sl": 105.86577405086851,
+   "tp": 105.28445189826297,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796900400000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -9855,7 +9872,7 @@
    ]
   }
  ],
- "lastEvalT": 1796907600000,
+ "lastEvalT": 1796911200000,
  "adaptive": {
   "start": 100000,
   "balance": 90797.33772005294,
@@ -10429,16 +10446,16 @@
   "pickTried": "2026-12-01",
   "equity": 90797.33772005294
  },
- "reportDay": "2026-12-10",
+ "reportDay": "2026-12-11",
  "skipReview": {
   "n": 478,
   "wouldLose": 310,
   "wouldWin": 168
  },
  "version": 1,
- "lastRun": 1796914321154,
- "lastBarT": 1796911200000,
- "price": 105.90355,
+ "lastRun": 1796915221689,
+ "lastBarT": 1796914800000,
+ "price": 105.672,
  "equity": 113561.00950989164,
  "unreal": 0,
  "config": {
@@ -10529,7 +10546,7 @@
   }
  },
  "learned": {
-  "bars": 3569,
+  "bars": 3570,
   "events": 1940,
   "win": [
    {
@@ -10684,7 +10701,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
