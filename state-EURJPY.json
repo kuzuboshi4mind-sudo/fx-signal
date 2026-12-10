@@ -636,6 +636,22 @@
  },
  "log": [
   {
+   "t": 1796889600000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 174.92961,
+   "sl": 175.13927986464006,
+   "tp": 174.51027027071984,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796871600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -9380,7 +9396,7 @@
    ]
   }
  ],
- "lastEvalT": 1796886000000,
+ "lastEvalT": 1796889600000,
  "adaptive": {
   "start": 100000,
   "balance": 118448.90335165136,
@@ -10250,9 +10266,9 @@
   "wouldWin": 163
  },
  "version": 1,
- "lastRun": 1796892721276,
- "lastBarT": 1796889600000,
- "price": 174.86419,
+ "lastRun": 1796893621171,
+ "lastBarT": 1796893200000,
+ "price": 174.92961,
  "equity": 122544.93704187078,
  "unreal": 0,
  "config": {
@@ -10343,7 +10359,7 @@
   }
  },
  "learned": {
-  "bars": 3563,
+  "bars": 3564,
   "events": 1821,
   "win": [
    {
@@ -10500,7 +10516,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
