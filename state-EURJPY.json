@@ -636,6 +636,22 @@
  },
  "log": [
   {
+   "t": 1796918400000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 174.45366,
+   "sl": 174.21350196282012,
+   "tp": 174.93397607435978,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796914800000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -9474,7 +9490,7 @@
    ]
   }
  ],
- "lastEvalT": 1796914800000,
+ "lastEvalT": 1796918400000,
  "adaptive": {
   "start": 100000,
   "balance": 118448.90335165136,
@@ -10344,9 +10360,9 @@
   "wouldWin": 163
  },
  "version": 1,
- "lastRun": 1796921520730,
- "lastBarT": 1796918400000,
- "price": 174.33324,
+ "lastRun": 1796922422012,
+ "lastBarT": 1796922000000,
+ "price": 174.45366,
  "equity": 122544.93704187078,
  "unreal": 0,
  "config": {
@@ -10437,7 +10453,7 @@
   }
  },
  "learned": {
-  "bars": 3571,
+  "bars": 3572,
   "events": 1825,
   "win": [
    {
@@ -10594,7 +10610,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
