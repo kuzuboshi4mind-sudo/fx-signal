@@ -6,7 +6,18 @@
   "balance": 113561.00950989164,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "units": 11000,
+   "entry": 105.62516,
+   "sl": 105.82992376152076,
+   "tp": 105.23363247695846,
+   "barT": 1796918400000,
+   "openT": 1796918821862,
+   "deadline": 1797005221862
+  },
   "trades": [
    {
     "dir": "short",
@@ -699,6 +710,18 @@
   ]
  },
  "log": [
+  {
+   "t": 1796914800000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 105.63116,
+   "sl": 105.82992376152076,
+   "tp": 105.23363247695846,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1796911200000,
    "pattern": "bb_break_dn",
@@ -9872,7 +9895,7 @@
    ]
   }
  ],
- "lastEvalT": 1796911200000,
+ "lastEvalT": 1796914800000,
  "adaptive": {
   "start": 100000,
   "balance": 90797.33772005294,
@@ -10453,11 +10476,11 @@
   "wouldWin": 168
  },
  "version": 1,
- "lastRun": 1796917921888,
- "lastBarT": 1796914800000,
- "price": 105.67226,
- "equity": 113561.00950989164,
- "unreal": 0,
+ "lastRun": 1796918821862,
+ "lastBarT": 1796918400000,
+ "price": 105.63116,
+ "equity": 113495.00950989164,
+ "unreal": -66.0000000000025,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -10546,7 +10569,7 @@
   }
  },
  "learned": {
-  "bars": 3570,
+  "bars": 3571,
   "events": 1940,
   "win": [
    {
@@ -10701,7 +10724,14 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10716,7 +10746,18 @@
   "balance": 121340.32382196609,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "units": 11000,
+   "entry": 105.62516,
+   "sl": 105.82992376152076,
+   "tp": 105.23363247695846,
+   "barT": 1796918400000,
+   "openT": 1796918821862,
+   "deadline": 1797005221862
+  },
   "trades": [
    {
     "dir": "short",
@@ -11055,6 +11096,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 121340.32382196609
+  "equity": 121274.32382196609
  }
 }
