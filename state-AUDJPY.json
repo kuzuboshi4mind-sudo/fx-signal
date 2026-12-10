@@ -727,6 +727,34 @@
  },
  "log": [
   {
+   "t": 1796932800000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 105.14473,
+   "sl": 105.34671140883695,
+   "tp": 104.74076718232608,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
+   "t": 1796932800000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 105.14473,
+   "sl": 104.94274859116304,
+   "tp": 105.54869281767391,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796929200000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -9950,7 +9978,7 @@
    ]
   }
  ],
- "lastEvalT": 1796929200000,
+ "lastEvalT": 1796932800000,
  "adaptive": {
   "start": 100000,
   "balance": 90797.33772005294,
@@ -10549,7 +10577,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 91490.0977200529
+  "equity": 91863.93772005293
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10558,11 +10586,11 @@
   "wouldWin": 170
  },
  "version": 1,
- "lastRun": 1796935923370,
- "lastBarT": 1796932800000,
- "price": 105.23819,
- "equity": 117587.86226334842,
- "unreal": -279.95000000007053,
+ "lastRun": 1796936822456,
+ "lastBarT": 1796936400000,
+ "price": 105.14473,
+ "equity": 118615.9222633485,
+ "unreal": 748.1100000000112,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -10651,7 +10679,7 @@
   }
  },
  "learned": {
-  "bars": 3575,
+  "bars": 3576,
   "events": 1942,
   "win": [
    {
@@ -10806,7 +10834,23 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11187,6 +11231,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 125367.17657542287
+  "equity": 126395.23657542295
  }
 }
