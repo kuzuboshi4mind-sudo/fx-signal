@@ -460,6 +460,21 @@
  },
  "log": [
   {
+   "t": 1796882400000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 87.20898,
+   "sl": 87.3774858020547,
+   "tp": 86.8719683958906,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796871600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -9248,7 +9263,7 @@
    ]
   }
  ],
- "lastEvalT": 1796878800000,
+ "lastEvalT": 1796882400000,
  "adaptive": {
   "start": 100000,
   "balance": 96285.03854098589,
@@ -9919,7 +9934,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96660.2185409859
+  "equity": 96754.31854098589
  },
  "reportDay": "2026-12-10",
  "skipReview": {
@@ -9928,9 +9943,9 @@
   "wouldWin": 140
  },
  "version": 1,
- "lastRun": 1796885522362,
- "lastBarT": 1796882400000,
- "price": 87.25603,
+ "lastRun": 1796886422959,
+ "lastBarT": 1796886000000,
+ "price": 87.20898,
  "equity": 103712.29713816992,
  "unreal": 0,
  "config": {
@@ -10021,7 +10036,7 @@
   }
  },
  "learned": {
-  "bars": 3561,
+  "bars": 3562,
   "events": 1906,
   "win": [
    {
@@ -10108,7 +10123,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
