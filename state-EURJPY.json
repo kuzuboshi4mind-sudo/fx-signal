@@ -647,6 +647,22 @@
  },
  "log": [
   {
+   "t": 1796936400000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 174.03834,
+   "sl": 173.81821070584684,
+   "tp": 174.47859858830634,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796929200000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -9555,7 +9571,7 @@
    ]
   }
  ],
- "lastEvalT": 1796932800000,
+ "lastEvalT": 1796936400000,
  "adaptive": {
   "start": 100000,
   "balance": 118448.90335165136,
@@ -10430,7 +10446,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 119308.28335165138
+  "equity": 119172.35335165137
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10439,11 +10455,11 @@
   "wouldWin": 165
  },
  "version": 1,
- "lastRun": 1796939520689,
- "lastBarT": 1796936400000,
- "price": 173.99303,
- "equity": 125409.53704187083,
- "unreal": 2864.6000000000527,
+ "lastRun": 1796940421148,
+ "lastBarT": 1796940000000,
+ "price": 174.03834,
+ "equity": 124956.43704187083,
+ "unreal": 2411.5000000000464,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -10532,8 +10548,8 @@
   }
  },
  "learned": {
-  "bars": 3576,
-  "events": 1827,
+  "bars": 3577,
+  "events": 1828,
   "win": [
    {
     "name": "陽の包み足",
@@ -10689,7 +10705,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11166,6 +11192,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 111490.56157570056
+  "equity": 111082.77157570055
  }
 }
