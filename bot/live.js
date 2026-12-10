@@ -114,5 +114,5 @@ async function main() {
   if (events.length) await sendLine(message(events, cfg.riskPct ? `段階2・1回のリスク${cfg.riskPct}%` : `段階1・${cfg.units}通貨`));
 }
 
-if (require.main === module) main().catch(e => { console.error('本番の注文でエラー：' + e.message); });
+if (require.main === module) main().catch(async e => { console.error('本番の注文でエラー：' + e.message); await require('./alert.js').alertError('live', '本番の注文', e); });
 module.exports = { step, message };

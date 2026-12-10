@@ -50,5 +50,5 @@ async function main() {
   }
 }
 
-if (require.main === module) main().catch(e => { console.error('資産の記録でエラー：' + e.message); });
+if (require.main === module) main().catch(async e => { console.error('資産の記録でエラー：' + e.message); await require('./alert.js').alertError('nav', '資産の記録', e); });
 module.exports = { record, navGuard, dayStart, weekStart };
