@@ -460,6 +460,22 @@
  },
  "log": [
   {
+   "t": 1796857200000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 87.5604,
+   "sl": 87.3900662229618,
+   "tp": 87.9010675540764,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796846400000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -9216,7 +9232,7 @@
    ]
   }
  ],
- "lastEvalT": 1796853600000,
+ "lastEvalT": 1796857200000,
  "adaptive": {
   "start": 100000,
   "balance": 95680.44208726236,
@@ -9870,7 +9886,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 95541.60208726235
+  "equity": 95620.78208726236
  },
  "reportDay": "2026-12-10",
  "skipReview": {
@@ -9879,9 +9895,9 @@
   "wouldWin": 140
  },
  "version": 1,
- "lastRun": 1796860323308,
- "lastBarT": 1796857200000,
- "price": 87.59999,
+ "lastRun": 1796861222524,
+ "lastBarT": 1796860800000,
+ "price": 87.5604,
  "equity": 103712.29713816992,
  "unreal": 0,
  "config": {
@@ -9981,7 +9997,7 @@
     "key": "against|trend",
     "n": 29,
     "winRate": 0.4482758620689655,
-    "avgR": 0.3021844300111488
+    "avgR": 0.30218443001229217
    },
    {
     "name": "20本安値ブレイク",
@@ -9989,7 +10005,7 @@
     "key": "against|range",
     "n": 22,
     "winRate": 0.45454545454545453,
-    "avgR": 0.31665070472339274
+    "avgR": 0.31665070472340534
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -9997,7 +10013,7 @@
     "key": "with|trend",
     "n": 24,
     "winRate": 0.375,
-    "avgR": 0.08245159171705492
+    "avgR": 0.0824515917184461
    }
   ]
  },
@@ -10059,7 +10075,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10075,7 +10101,7 @@
   "startT": 1793332321641,
   "positions": [],
   "trades": [],
-  "lastDay": "2026-12-09",
+  "lastDay": "2026-12-10",
   "strategies": [
    "trend_stoch"
   ],

@@ -652,6 +652,39 @@
  },
  "log": [
   {
+   "t": 1796857200000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 161.12847,
+   "sl": 160.9722947136761,
+   "tp": 161.4408205726478,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796857200000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 161.12847,
+   "sl": 160.9722947136761,
+   "tp": 161.4408205726478,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796828400000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -9215,12 +9248,12 @@
    ]
   }
  ],
- "lastEvalT": 1796853600000,
+ "lastEvalT": 1796857200000,
  "reportDay": "2026-12-10",
  "version": 1,
- "lastRun": 1796860320694,
- "lastBarT": 1796857200000,
- "price": 161.09376,
+ "lastRun": 1796861220186,
+ "lastBarT": 1796860800000,
+ "price": 161.12847,
  "equity": 94063.78283276097,
  "unreal": 0,
  "config": {
@@ -9312,7 +9345,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1904,
+  "events": 1903,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -9328,7 +9361,7 @@
     "key": "against|range",
     "n": 55,
     "winRate": 0.41818181818181815,
-    "avgR": 0.2338574511577048
+    "avgR": 0.2338574511577054
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -9336,7 +9369,7 @@
     "key": "*",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.22037768032287464
+    "avgR": 0.22037768032362673
    },
    {
     "name": "陰の包み足",
@@ -9434,7 +9467,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
