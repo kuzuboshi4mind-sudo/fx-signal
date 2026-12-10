@@ -636,6 +636,22 @@
  },
  "log": [
   {
+   "t": 1796896800000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 175.22022,
+   "sl": 175.00404154528485,
+   "tp": 175.65257690943034,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796893200000,
    "pattern": "bb_revert_up",
    "name": "ボリバン下限から回帰",
@@ -9412,7 +9428,7 @@
    ]
   }
  ],
- "lastEvalT": 1796893200000,
+ "lastEvalT": 1796896800000,
  "adaptive": {
   "start": 100000,
   "balance": 118448.90335165136,
@@ -10282,9 +10298,9 @@
   "wouldWin": 163
  },
  "version": 1,
- "lastRun": 1796899920478,
- "lastBarT": 1796896800000,
- "price": 175.19387,
+ "lastRun": 1796900821037,
+ "lastBarT": 1796900400000,
+ "price": 175.22022,
  "equity": 122544.93704187078,
  "unreal": 0,
  "config": {
@@ -10375,7 +10391,7 @@
   }
  },
  "learned": {
-  "bars": 3565,
+  "bars": 3566,
   "events": 1822,
   "win": [
    {
@@ -10435,6 +10451,14 @@
     "avgR": 0.25583554222231747
    },
    {
+    "name": "MACD買いクロス",
+    "dir": "long",
+    "key": "against|trend",
+    "n": 49,
+    "winRate": 0.3673469387755102,
+    "avgR": 0.19693856737644835
+   },
+   {
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
@@ -10449,14 +10473,6 @@
     "n": 125,
     "winRate": 0.352,
     "avgR": 0.12605287114707217
-   },
-   {
-    "name": "ボリバン下限から回帰",
-    "dir": "long",
-    "key": "with|range",
-    "n": 16,
-    "winRate": 0.3125,
-    "avgR": 0.015371661449267215
    }
   ]
  },
@@ -10532,7 +10548,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
