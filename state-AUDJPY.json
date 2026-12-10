@@ -6,7 +6,18 @@
   "balance": 117867.81226334849,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "units": 11000,
+   "entry": 105.21274,
+   "sl": 105.42639920951672,
+   "tp": 104.80342158096656,
+   "barT": 1796932800000,
+   "openT": 1796933223932,
+   "deadline": 1797019623932
+  },
   "trades": [
    {
     "dir": "short",
@@ -715,6 +726,18 @@
   ]
  },
  "log": [
+  {
+   "t": 1796929200000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 105.21874,
+   "sl": 105.42639920951672,
+   "tp": 104.80342158096656,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1796918400000,
    "pattern": "donchian_dn",
@@ -9927,7 +9950,7 @@
    ]
   }
  ],
- "lastEvalT": 1796925600000,
+ "lastEvalT": 1796929200000,
  "adaptive": {
   "start": 100000,
   "balance": 90797.33772005294,
@@ -10526,7 +10549,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 91818.0177200529
+  "equity": 91567.89772005292
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10535,11 +10558,11 @@
   "wouldWin": 170
  },
  "version": 1,
- "lastRun": 1796932323051,
- "lastBarT": 1796929200000,
- "price": 105.15621,
- "equity": 117867.81226334849,
- "unreal": 0,
+ "lastRun": 1796933223932,
+ "lastBarT": 1796932800000,
+ "price": 105.21874,
+ "equity": 117801.81226334849,
+ "unreal": -66.0000000000025,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -10628,7 +10651,7 @@
   }
  },
  "learned": {
-  "bars": 3574,
+  "bars": 3575,
   "events": 1942,
   "win": [
    {
@@ -10783,7 +10806,14 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10798,7 +10828,18 @@
   "balance": 125647.12657542294,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "units": 11000,
+   "entry": 105.21274,
+   "sl": 105.42639920951672,
+   "tp": 104.80342158096656,
+   "barT": 1796932800000,
+   "openT": 1796933223932,
+   "deadline": 1797019623932
+  },
   "trades": [
    {
     "dir": "short",
@@ -11153,6 +11194,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 125647.12657542294
+  "equity": 125581.12657542294
  }
 }
