@@ -682,7 +682,7 @@
    "entry": 174.7869,
    "sl": 174.5487523198289,
    "tp": 175.2631953603422,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9659,7 +9659,7 @@
    ]
   }
  ],
- "lastEvalT": 1796983200000,
+ "lastEvalT": 1796986800000,
  "adaptive": {
   "start": 100000,
   "balance": 117743.51881950742,
@@ -10541,16 +10541,16 @@
  },
  "reportDay": "2026-12-11",
  "skipReview": {
-  "n": 490,
-  "wouldLose": 322,
+  "n": 491,
+  "wouldLose": 323,
   "wouldWin": 168
  },
  "version": 1,
- "lastRun": 1796989920756,
- "lastBarT": 1796986800000,
- "price": 174.5944,
- "equity": 127534.2005894971,
- "unreal": 346.7000000000553,
+ "lastRun": 1796990820765,
+ "lastBarT": 1796990400000,
+ "price": 174.51748,
+ "equity": 128303.4005894971,
+ "unreal": 1115.9000000000674,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -10639,8 +10639,8 @@
   }
  },
  "learned": {
-  "bars": 3590,
-  "events": 1836,
+  "bars": 3591,
+  "events": 1837,
   "win": [
    {
     "name": "陽の包み足",
@@ -11289,6 +11289,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 113402.7587685642
+  "equity": 114095.0387685642
  }
 }

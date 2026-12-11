@@ -471,6 +471,22 @@
  },
  "log": [
   {
+   "t": 1796986800000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 86.92652,
+   "sl": 87.0914239240265,
+   "tp": 86.59671215194697,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796979600000,
    "pattern": "bb_break_up",
    "name": "ボリバン上抜けブレイク",
@@ -9519,7 +9535,7 @@
    ]
   }
  ],
- "lastEvalT": 1796983200000,
+ "lastEvalT": 1796986800000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10202,11 +10218,11 @@
   "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796989921715,
- "lastBarT": 1796986800000,
- "price": 86.98093,
- "equity": 102738.1371381699,
- "unreal": -974.1600000000119,
+ "lastRun": 1796990821850,
+ "lastBarT": 1796990400000,
+ "price": 86.92652,
+ "equity": 102139.62713816986,
+ "unreal": -1572.6700000000592,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -10295,7 +10311,7 @@
   }
  },
  "learned": {
-  "bars": 3590,
+  "bars": 3591,
   "events": 1922,
   "win": [
    {
@@ -10398,7 +10414,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10432,7 +10458,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98885.98
+  "equity": 98994.8
  },
  "newsfree": {
   "start": 100000,
@@ -10693,6 +10719,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 95768.37372225105
+  "equity": 95224.273722251
  }
 }
