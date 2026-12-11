@@ -9623,9 +9623,10 @@
  "lastEvalT": 1796972400000,
  "adaptive": {
   "start": 100000,
-  "balance": 118448.90335165136,
+  "balance": 117743.51881950742,
   "startT": 1791953874927,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "ema_cross_dn|short|3|1",
     "dir": "short",
@@ -9637,10 +9638,12 @@
     "tp": 173.57410546785604,
     "barT": 1796925600000,
     "openT": 1796926021454,
-    "deadline": 1797012421454
-   }
-  ],
-  "trades": [
+    "deadline": 1797012421454,
+    "exit": 174.51461817738132,
+    "closeT": 1796976000000,
+    "reason": "sl",
+    "pnl": -705.3845321439383
+   },
    {
     "key": "rsi_fall|short|3|1",
     "dir": "short",
@@ -10495,7 +10498,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 118235.87335165136
+  "equity": 117743.51881950742
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10504,9 +10507,9 @@
   "wouldWin": 166
  },
  "version": 1,
- "lastRun": 1796977321220,
+ "lastRun": 1796978221126,
  "lastBarT": 1796976000000,
- "price": 174.3505,
+ "price": 174.49303,
  "equity": 127187.50058949704,
  "unreal": 0,
  "config": {
