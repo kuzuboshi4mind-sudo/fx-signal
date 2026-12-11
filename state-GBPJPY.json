@@ -846,7 +846,7 @@
    "entry": 208.62544,
    "sl": 208.36055041659608,
    "tp": 209.15521916680785,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -10718,7 +10718,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88769.35035878656
+  "equity": 88659.60035878656
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10727,11 +10727,11 @@
   "wouldWin": 153
  },
  "version": 1,
- "lastRun": 1796972821393,
+ "lastRun": 1796973721269,
  "lastBarT": 1796972400000,
- "price": 208.42167,
- "equity": 89053.31781268193,
- "unreal": -1192.4399999999196,
+ "price": 208.53142,
+ "equity": 89711.81781268187,
+ "unreal": -533.9399999999728,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10906,6 +10906,13 @@
   ]
  },
  "review": {
+  "rsi_rebound": {
+   "n": 3,
+   "wins": 1,
+   "recentLosses": 2,
+   "streak": 2,
+   "suspended": false
+  },
   "ema_cross_dn": {
    "n": 1,
    "wins": 0,
@@ -10947,13 +10954,6 @@
    "recentLosses": 4,
    "streak": 4,
    "suspended": true
-  },
-  "rsi_rebound": {
-   "n": 2,
-   "wins": 1,
-   "recentLosses": 1,
-   "streak": 1,
-   "suspended": false
   },
   "macd_dn": {
    "n": 2,
@@ -11004,7 +11004,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99544.75000000003
+  "equity": 99654.50000000001
  },
  "newsfree": {
   "start": 100000,
@@ -11617,6 +11617,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 84361.04111653482
+  "equity": 84909.79111653478
  }
 }
