@@ -460,6 +460,21 @@
  },
  "log": [
   {
+   "t": 1796943600000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 86.43392,
+   "sl": 86.60356360383628,
+   "tp": 86.09463279232746,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796940000000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -497,7 +512,7 @@
    "entry": 86.57858,
    "sl": 86.41511686525295,
    "tp": 86.90550626949411,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -527,7 +542,7 @@
    "entry": 86.75107,
    "sl": 86.9207146414818,
    "tp": 86.41178071703642,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -542,7 +557,7 @@
    "entry": 86.75107,
    "sl": 86.9207146414818,
    "tp": 86.41178071703642,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9433,7 +9448,7 @@
    ]
   }
  ],
- "lastEvalT": 1796940000000,
+ "lastEvalT": 1796943600000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10111,14 +10126,14 @@
  },
  "reportDay": "2026-12-11",
  "skipReview": {
-  "n": 496,
-  "wouldLose": 352,
-  "wouldWin": 144
+  "n": 499,
+  "wouldLose": 353,
+  "wouldWin": 146
  },
  "version": 1,
- "lastRun": 1796946723000,
- "lastBarT": 1796943600000,
- "price": 86.47817,
+ "lastRun": 1796947623497,
+ "lastBarT": 1796947200000,
+ "price": 86.43392,
  "equity": 103712.29713816992,
  "unreal": 0,
  "config": {
@@ -10209,8 +10224,8 @@
   }
  },
  "learned": {
-  "bars": 3578,
-  "events": 1915,
+  "bars": 3579,
+  "events": 1917,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -10312,7 +10327,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10326,13 +10350,27 @@
   "start": 100000,
   "balance": 100000,
   "startT": 1793332321641,
-  "positions": [],
+  "positions": [
+   {
+    "key": "trend_stoch",
+    "dir": "short",
+    "pattern": "trend_stoch",
+    "name": "順張り押し目（ストキャス）（日足）",
+    "units": 2000,
+    "entry": 86.42392,
+    "sl": 87.20032130309801,
+    "tp": 84.87111739380396,
+    "barT": 1796947200000,
+    "openT": 1796947623497,
+    "deadline": 1799885223497
+   }
+  ],
   "trades": [],
-  "lastDay": "2026-12-10",
+  "lastDay": "2026-12-11",
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100000
+  "equity": 99979.99999999999
  },
  "newsfree": {
   "start": 100000,
