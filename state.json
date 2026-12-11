@@ -652,6 +652,21 @@
  },
  "log": [
   {
+   "t": 1796976000000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 161.01466,
+   "sl": 161.19563510222028,
+   "tp": 160.65270979555942,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796972400000,
    "pattern": "bb_break_dn",
    "name": "ボリバン下抜けブレイク",
@@ -9570,12 +9585,12 @@
    ]
   }
  ],
- "lastEvalT": 1796972400000,
+ "lastEvalT": 1796976000000,
  "reportDay": "2026-12-11",
  "version": 1,
- "lastRun": 1796979120446,
- "lastBarT": 1796976000000,
- "price": 161.1214,
+ "lastRun": 1796980020238,
+ "lastBarT": 1796979600000,
+ "price": 161.01466,
  "equity": 94063.78283276097,
  "unreal": 0,
  "config": {
@@ -9666,7 +9681,7 @@
   }
  },
  "learned": {
-  "bars": 3587,
+  "bars": 3588,
   "events": 1919,
   "win": [
    {
@@ -9789,7 +9804,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
