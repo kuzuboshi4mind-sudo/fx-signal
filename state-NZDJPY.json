@@ -460,6 +460,22 @@
  },
  "log": [
   {
+   "t": 1796961600000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 86.56482,
+   "sl": 86.40082105873077,
+   "tp": 86.89281788253845,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796950800000,
    "pattern": "rsi_rebound",
    "name": "RSI売られすぎ反発",
@@ -9464,7 +9480,7 @@
    ]
   }
  ],
- "lastEvalT": 1796958000000,
+ "lastEvalT": 1796961600000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10147,9 +10163,9 @@
   "wouldWin": 146
  },
  "version": 1,
- "lastRun": 1796964722601,
- "lastBarT": 1796961600000,
- "price": 86.51081,
+ "lastRun": 1796965622452,
+ "lastBarT": 1796965200000,
+ "price": 86.56482,
  "equity": 103712.29713816992,
  "unreal": 0,
  "config": {
@@ -10240,7 +10256,7 @@
   }
  },
  "learned": {
-  "bars": 3583,
+  "bars": 3584,
   "events": 1918,
   "win": [
    {
@@ -10343,7 +10359,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10377,7 +10403,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99826.21999999997
+  "equity": 99718.2
  },
  "newsfree": {
   "start": 100000,

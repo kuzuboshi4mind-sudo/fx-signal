@@ -839,6 +839,18 @@
  },
  "log": [
   {
+   "t": 1796961600000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 208.62544,
+   "sl": 208.36055041659608,
+   "tp": 209.15521916680785,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1796950800000,
    "pattern": "rsi_rebound",
    "name": "RSI売られすぎ反発",
@@ -9372,7 +9384,7 @@
    ]
   }
  ],
- "lastEvalT": 1796958000000,
+ "lastEvalT": 1796961600000,
  "adaptive": {
   "start": 100000,
   "balance": 88491.60035878656,
@@ -10706,7 +10718,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88593.14035878655
+  "equity": 88565.58035878657
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10715,11 +10727,11 @@
   "wouldWin": 153
  },
  "version": 1,
- "lastRun": 1796964721454,
- "lastBarT": 1796961600000,
- "price": 208.59788,
- "equity": 90110.5778126819,
- "unreal": -135.17999999993435,
+ "lastRun": 1796965621312,
+ "lastBarT": 1796965200000,
+ "price": 208.62544,
+ "equity": 90275.93781268188,
+ "unreal": 30.18000000002985,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10808,7 +10820,7 @@
   }
  },
  "learned": {
-  "bars": 3583,
+  "bars": 3584,
   "events": 1812,
   "win": [
    {
@@ -10958,7 +10970,14 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10992,7 +11011,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99720.96000000002
+  "equity": 99748.52000000002
  },
  "newsfree": {
   "start": 100000,
@@ -11605,6 +11624,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 85242.09111653481
+  "equity": 85379.89111653478
  }
 }
