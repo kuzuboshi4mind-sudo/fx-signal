@@ -839,6 +839,50 @@
  },
  "log": [
   {
+   "t": 1796972400000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 208.60855,
+   "sl": 208.34564656532856,
+   "tp": 209.1343568693429,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796972400000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 208.60855,
+   "sl": 208.34564656532856,
+   "tp": 209.1343568693429,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1796972400000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 208.60855,
+   "sl": 208.34564656532856,
+   "tp": 209.1343568693429,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1796961600000,
    "pattern": "rsi_rebound",
    "name": "RSI売られすぎ反発",
@@ -9384,7 +9428,7 @@
    ]
   }
  ],
- "lastEvalT": 1796968800000,
+ "lastEvalT": 1796972400000,
  "adaptive": {
   "start": 100000,
   "balance": 88491.60035878656,
@@ -10718,7 +10762,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88453.25035878655
+  "equity": 88582.47035878655
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10727,11 +10771,11 @@
   "wouldWin": 153
  },
  "version": 1,
- "lastRun": 1796975522017,
- "lastBarT": 1796972400000,
- "price": 208.73777,
- "equity": 90949.91781268196,
- "unreal": 704.1600000001154,
+ "lastRun": 1796976421783,
+ "lastBarT": 1796976000000,
+ "price": 208.60855,
+ "equity": 90174.59781268194,
+ "unreal": -71.15999999990663,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10820,7 +10864,7 @@
   }
  },
  "learned": {
-  "bars": 3586,
+  "bars": 3587,
   "events": 1812,
   "win": [
    {
@@ -10970,7 +11014,32 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11004,7 +11073,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99860.85000000003
+  "equity": 99731.63000000002
  },
  "newsfree": {
   "start": 100000,
@@ -11617,6 +11686,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 85941.54111653485
+  "equity": 85295.44111653484
  }
 }

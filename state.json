@@ -652,6 +652,21 @@
  },
  "log": [
   {
+   "t": 1796972400000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 161.17305,
+   "sl": 161.35127626392952,
+   "tp": 160.8165974721409,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1796958000000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -9555,12 +9570,12 @@
    ]
   }
  ],
- "lastEvalT": 1796968800000,
+ "lastEvalT": 1796972400000,
  "reportDay": "2026-12-11",
  "version": 1,
- "lastRun": 1796975520948,
- "lastBarT": 1796972400000,
- "price": 161.18045,
+ "lastRun": 1796976420715,
+ "lastBarT": 1796976000000,
+ "price": 161.17305,
  "equity": 94063.78283276097,
  "unreal": 0,
  "config": {
@@ -9651,7 +9666,7 @@
   }
  },
  "learned": {
-  "bars": 3586,
+  "bars": 3587,
   "events": 1919,
   "win": [
    {
@@ -9774,7 +9789,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,

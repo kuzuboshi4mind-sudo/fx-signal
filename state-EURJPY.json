@@ -652,6 +652,22 @@
  },
  "log": [
   {
+   "t": 1796972400000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 174.27642,
+   "sl": 174.0539868916359,
+   "tp": 174.72128621672823,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796961600000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -703,7 +719,7 @@
    "entry": 174.06053,
    "sl": 174.29557853049715,
    "tp": 173.5904329390057,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9604,7 +9620,7 @@
    ]
   }
  ],
- "lastEvalT": 1796968800000,
+ "lastEvalT": 1796972400000,
  "adaptive": {
   "start": 100000,
   "balance": 118448.90335165136,
@@ -10479,18 +10495,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 118469.84335165136
+  "equity": 118458.11335165138
  },
  "reportDay": "2026-12-11",
  "skipReview": {
-  "n": 487,
-  "wouldLose": 321,
+  "n": 488,
+  "wouldLose": 322,
   "wouldWin": 166
  },
  "version": 1,
- "lastRun": 1796975521505,
- "lastBarT": 1796972400000,
- "price": 174.27251,
+ "lastRun": 1796976421240,
+ "lastBarT": 1796976000000,
+ "price": 174.27642,
  "equity": 127187.50058949704,
  "unreal": 0,
  "config": {
@@ -10581,7 +10597,7 @@
   }
  },
  "learned": {
-  "bars": 3586,
+  "bars": 3587,
   "events": 1834,
   "win": [
    {
@@ -10738,7 +10754,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
