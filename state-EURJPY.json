@@ -675,7 +675,7 @@
    "entry": 174.14433,
    "sl": 173.9255082615607,
    "tp": 174.58197347687857,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -687,7 +687,7 @@
    "entry": 174.11794,
    "sl": 173.88611525249092,
    "tp": 174.58158949501814,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10502,14 +10502,14 @@
  },
  "reportDay": "2026-12-11",
  "skipReview": {
-  "n": 488,
+  "n": 489,
   "wouldLose": 322,
-  "wouldWin": 166
+  "wouldWin": 167
  },
  "version": 1,
- "lastRun": 1796981820786,
+ "lastRun": 1796982720478,
  "lastBarT": 1796979600000,
- "price": 174.38734,
+ "price": 174.60975,
  "equity": 127187.50058949704,
  "unreal": 0,
  "config": {
@@ -10601,7 +10601,7 @@
  },
  "learned": {
   "bars": 3588,
-  "events": 1834,
+  "events": 1835,
   "win": [
    {
     "name": "陽の包み足",
@@ -10663,9 +10663,9 @@
     "name": "MACD買いクロス",
     "dir": "long",
     "key": "against|trend",
-    "n": 49,
-    "winRate": 0.3673469387755102,
-    "avgR": 0.19693856737644835
+    "n": 50,
+    "winRate": 0.38,
+    "avgR": 0.23272560023636266
    },
    {
     "name": "陰の包み足",
@@ -10679,13 +10679,20 @@
     "name": "MACD買いクロス",
     "dir": "long",
     "key": "*",
-    "n": 125,
-    "winRate": 0.352,
-    "avgR": 0.12605287114707217
+    "n": 126,
+    "winRate": 0.35714285714285715,
+    "avgR": 0.14081665955362052
    }
   ]
  },
  "review": {
+  "macd_up": {
+   "n": 6,
+   "wins": 2,
+   "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
+  },
   "engulf_dn": {
    "n": 19,
    "wins": 10,
@@ -10713,13 +10720,6 @@
    "recentLosses": 0,
    "streak": 0,
    "suspended": false
-  },
-  "macd_up": {
-   "n": 5,
-   "wins": 1,
-   "recentLosses": 4,
-   "streak": 1,
-   "suspended": true
   },
   "engulf_up": {
    "n": 5,
