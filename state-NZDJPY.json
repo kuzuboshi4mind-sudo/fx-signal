@@ -9556,7 +9556,7 @@
    ]
   }
  ],
- "lastEvalT": 1797008400000,
+ "lastEvalT": 1797012000000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10239,9 +10239,9 @@
   "wouldWin": 150
  },
  "version": 1,
- "lastRun": 1797015123075,
- "lastBarT": 1797012000000,
- "price": 86.81862,
+ "lastRun": 1797016023285,
+ "lastBarT": 1797015600000,
+ "price": 86.83871,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -10332,7 +10332,7 @@
   }
  },
  "learned": {
-  "bars": 3597,
+  "bars": 3598,
   "events": 1925,
   "win": [
    {
@@ -10350,6 +10350,14 @@
     "n": 22,
     "winRate": 0.45454545454545453,
     "avgR": 0.31665070472402207
+   },
+   {
+    "name": "MACD売りクロス",
+    "dir": "short",
+    "key": "against|range",
+    "n": 25,
+    "winRate": 0.4,
+    "avgR": 0.28254482651403046
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -10468,7 +10476,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99210.6
+  "equity": 99170.41999999998
  },
  "newsfree": {
   "start": 100000,
