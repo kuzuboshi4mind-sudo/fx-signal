@@ -652,6 +652,22 @@
  },
  "log": [
   {
+   "t": 1796979600000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 174.7869,
+   "sl": 174.5487523198289,
+   "tp": 175.2631953603422,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796972400000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -659,7 +675,7 @@
    "entry": 174.27642,
    "sl": 174.0539868916359,
    "tp": 174.72128621672823,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9620,7 +9636,7 @@
    ]
   }
  ],
- "lastEvalT": 1796976000000,
+ "lastEvalT": 1796979600000,
  "adaptive": {
   "start": 100000,
   "balance": 117743.51881950742,
@@ -10502,14 +10518,14 @@
  },
  "reportDay": "2026-12-11",
  "skipReview": {
-  "n": 489,
+  "n": 490,
   "wouldLose": 322,
-  "wouldWin": 167
+  "wouldWin": 168
  },
  "version": 1,
- "lastRun": 1796982720478,
- "lastBarT": 1796979600000,
- "price": 174.60975,
+ "lastRun": 1796983621370,
+ "lastBarT": 1796983200000,
+ "price": 174.7869,
  "equity": 127187.50058949704,
  "unreal": 0,
  "config": {
@@ -10600,8 +10616,8 @@
   }
  },
  "learned": {
-  "bars": 3588,
-  "events": 1835,
+  "bars": 3589,
+  "events": 1836,
   "win": [
    {
     "name": "陽の包み足",
@@ -10757,7 +10773,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

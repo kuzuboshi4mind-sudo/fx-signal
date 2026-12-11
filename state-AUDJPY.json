@@ -788,7 +788,7 @@
    "entry": 105.09159,
    "sl": 105.28980233721146,
    "tp": 104.69516532557708,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -10044,7 +10044,7 @@
    ]
   }
  ],
- "lastEvalT": 1796976000000,
+ "lastEvalT": 1796979600000,
  "adaptive": {
   "start": 100000,
   "balance": 92991.80121988858,
@@ -10659,9 +10659,9 @@
   "wouldWin": 171
  },
  "version": 1,
- "lastRun": 1796982721326,
- "lastBarT": 1796979600000,
- "price": 105.22754,
+ "lastRun": 1796983622027,
+ "lastBarT": 1796983200000,
+ "price": 105.33193,
  "equity": 122370.31487271632,
  "unreal": 0,
  "config": {
@@ -10752,7 +10752,7 @@
   }
  },
  "learned": {
-  "bars": 3588,
+  "bars": 3589,
   "events": 1949,
   "win": [
    {
@@ -10823,10 +10823,10 @@
  },
  "review": {
   "donchian_dn": {
-   "n": 24,
+   "n": 25,
    "wins": 15,
-   "recentLosses": 0,
-   "streak": 0,
+   "recentLosses": 1,
+   "streak": 1,
    "suspended": false
   },
   "rsi_fall": {
