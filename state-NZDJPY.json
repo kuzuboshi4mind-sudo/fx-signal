@@ -10218,11 +10218,11 @@
   "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796990821850,
+ "lastRun": 1796991721546,
  "lastBarT": 1796990400000,
- "price": 86.92652,
- "equity": 102139.62713816986,
- "unreal": -1572.6700000000592,
+ "price": 86.92471,
+ "equity": 102119.71713816994,
+ "unreal": -1592.5799999999697,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -10414,17 +10414,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10458,7 +10448,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98994.8
+  "equity": 98998.41999999998
  },
  "newsfree": {
   "start": 100000,
@@ -10719,6 +10709,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 95224.273722251
+  "equity": 95206.17372225109
  }
 }
