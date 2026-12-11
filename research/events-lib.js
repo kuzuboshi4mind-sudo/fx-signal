@@ -11,6 +11,8 @@ function loadEvents(fromMs, toMs, symbol) {
   const ev = JSON.parse(fs.readFileSync(path.join(__dirname, 'events.json'), 'utf8')).events.filter(keep).map(e => e.t);
   // EVENTS_CPI=1 のとき米CPIも加える（2026-11-13 の検証用、events-cpi.json）
   if (process.env.EVENTS_CPI === '1') for (const e of JSON.parse(fs.readFileSync(path.join(__dirname, 'events-cpi.json'), 'utf8')).events) if (keep(e)) ev.push(e.t);
+  // EVENTS_ECB=1 のときECB理事会（金融政策）も加える（2026-12-11 の検証用、events-ecb.json）
+  if (process.env.EVENTS_ECB === '1') for (const e of JSON.parse(fs.readFileSync(path.join(__dirname, 'events-ecb.json'), 'utf8')).events) if (keep(e)) ev.push(e.t);
   for (let t = fromMs; t < toMs; t += 28 * 86400e3) for (const x of E.scheduledEvents(t, 1)) if (keep(x)) ev.push(x.t); // 米雇用統計（毎月第1金曜）
   return [...new Set(ev)].filter(t => t >= fromMs - 86400e3 && t <= toMs + 86400e3).sort((a, b) => a - b);
 }

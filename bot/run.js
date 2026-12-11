@@ -173,6 +173,8 @@ async function main() {
       const keep = (e) => !NF.ccyOnly || !e.ccy || ccys.includes(e.ccy);
       let evs = [];
       try { evs = JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'events.json'), 'utf8')).events.filter(keep).map(e => e.t); } catch {}
+      // ECB理事会：2026-12-11 の検証で3周とも改善（ユーロ円）。ユーザー了承までは config で ecb を入れない
+      if (NF.ecb) try { evs = evs.concat(JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'events-ecb.json'), 'utf8')).events.filter(keep).map(e => e.t)); } catch {}
       if (NF.cpi) try { evs = evs.concat(JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'events-cpi.json'), 'utf8')).events.filter(keep).map(e => e.t)); } catch {}
       evs = evs.concat(E.scheduledEvents(now, 1).filter(keep).map(e => e.t), (CONFIG.events || []).filter(keep).map(e => Date.parse(e.time)));
       const near = evs.some(t => now >= t - NF.beforeH * 3600e3 && now <= t + NF.afterH * 3600e3);
