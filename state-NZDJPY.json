@@ -10202,11 +10202,11 @@
   "wouldWin": 149
  },
  "version": 1,
- "lastRun": 1796983622351,
+ "lastRun": 1796984522075,
  "lastBarT": 1796983200000,
- "price": 87.05949,
- "equity": 103602.29713816986,
- "unreal": -110.00000000005627,
+ "price": 86.98854,
+ "equity": 102821.8471381699,
+ "unreal": -890.4500000000155,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -10398,14 +10398,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10439,7 +10432,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98728.86
+  "equity": 98870.76
  },
  "newsfree": {
   "start": 100000,
@@ -10700,6 +10693,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 96553.973722251
+  "equity": 95844.47372225104
  }
 }
