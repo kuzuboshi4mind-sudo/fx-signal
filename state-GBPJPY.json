@@ -855,6 +855,34 @@
  },
  "log": [
   {
+   "t": 1797008400000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 208.25995,
+   "sl": 208.5362175997373,
+   "tp": 207.7074148005254,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
+   "t": 1797008400000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 208.25995,
+   "sl": 208.5362175997373,
+   "tp": 207.7074148005254,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797004800000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -9516,7 +9544,7 @@
    ]
   }
  ],
- "lastEvalT": 1797004800000,
+ "lastEvalT": 1797008400000,
  "adaptive": {
   "start": 100000,
   "balance": 88491.60035878656,
@@ -10876,7 +10904,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 89239.7903587866
+  "equity": 89469.99035878663
  },
  "reportDay": "2026-12-12",
  "skipReview": {
@@ -10885,11 +10913,11 @@
   "wouldWin": 154
  },
  "version": 1,
- "lastRun": 1797011522570,
- "lastBarT": 1797008400000,
- "price": 208.30599,
- "equity": 89145.4880351844,
- "unreal": 656.1000000000377,
+ "lastRun": 1797012422338,
+ "lastBarT": 1797012000000,
+ "price": 208.25995,
+ "equity": 89421.72803518444,
+ "unreal": 932.3400000000674,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10978,7 +11006,7 @@
   }
  },
  "learned": {
-  "bars": 3596,
+  "bars": 3597,
   "events": 1820,
   "win": [
    {
@@ -11128,7 +11156,23 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11162,7 +11206,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99429.07000000002
+  "equity": 99383.03000000001
  },
  "newsfree": {
   "start": 100000,
@@ -11791,6 +11835,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 84437.8496352869
+  "equity": 84668.04963528692
  }
 }

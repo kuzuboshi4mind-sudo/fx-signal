@@ -652,6 +652,23 @@
  },
  "log": [
   {
+   "t": 1797008400000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 161.36336,
+   "sl": 161.19592243872953,
+   "tp": 161.69823512254095,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796979600000,
    "pattern": "bb_revert_up",
    "name": "ボリバン下限から回帰",
@@ -9601,12 +9618,12 @@
    ]
   }
  ],
- "lastEvalT": 1797004800000,
+ "lastEvalT": 1797008400000,
  "reportDay": "2026-12-12",
  "version": 1,
- "lastRun": 1797011520990,
- "lastBarT": 1797008400000,
- "price": 161.36756,
+ "lastRun": 1797012420406,
+ "lastBarT": 1797012000000,
+ "price": 161.36336,
  "equity": 94063.78283276097,
  "unreal": 0,
  "config": {
@@ -9697,7 +9714,7 @@
   }
  },
  "learned": {
-  "bars": 3596,
+  "bars": 3597,
   "events": 1921,
   "win": [
    {
@@ -9820,7 +9837,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
