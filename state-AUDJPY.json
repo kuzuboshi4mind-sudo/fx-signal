@@ -732,6 +732,23 @@
  },
  "log": [
   {
+   "t": 1796965200000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 104.85337,
+   "sl": 105.05241846969334,
+   "tp": 104.45527306061331,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796940000000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -9995,7 +10012,7 @@
    ]
   }
  ],
- "lastEvalT": 1796961600000,
+ "lastEvalT": 1796965200000,
  "adaptive": {
   "start": 100000,
   "balance": 92991.80121988858,
@@ -10610,9 +10627,9 @@
   "wouldWin": 171
  },
  "version": 1,
- "lastRun": 1796968322506,
- "lastBarT": 1796965200000,
- "price": 104.85974,
+ "lastRun": 1796969222575,
+ "lastBarT": 1796968800000,
+ "price": 104.85337,
  "equity": 122370.31487271632,
  "unreal": 0,
  "config": {
@@ -10703,7 +10720,7 @@
   }
  },
  "learned": {
-  "bars": 3584,
+  "bars": 3585,
   "events": 1947,
   "win": [
    {
@@ -10858,7 +10875,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
