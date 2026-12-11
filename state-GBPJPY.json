@@ -10838,7 +10838,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88763.12035878656
+  "equity": 88853.03035878656
  },
  "reportDay": "2026-12-12",
  "skipReview": {
@@ -10847,11 +10847,11 @@
   "wouldWin": 154
  },
  "version": 1,
- "lastRun": 1797005221648,
+ "lastRun": 1797006122018,
  "lastBarT": 1797004800000,
- "price": 208.4279,
- "equity": 88414.0280351845,
- "unreal": -75.35999999987553,
+ "price": 208.33799,
+ "equity": 88953.4880351845,
+ "unreal": 464.10000000014406,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -11090,17 +11090,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11134,7 +11124,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99550.98000000001
+  "equity": 99461.07
  },
  "newsfree": {
   "start": 100000,
@@ -11763,6 +11753,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 83828.29963528697
+  "equity": 84277.84963528698
  }
 }
