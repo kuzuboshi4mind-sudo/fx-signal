@@ -10718,7 +10718,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88565.58035878657
+  "equity": 88565.31035878656
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10727,11 +10727,11 @@
   "wouldWin": 153
  },
  "version": 1,
- "lastRun": 1796965621312,
+ "lastRun": 1796966521403,
  "lastBarT": 1796965200000,
- "price": 208.62544,
- "equity": 90275.93781268188,
- "unreal": 30.18000000002985,
+ "price": 208.62571,
+ "equity": 90277.55781268187,
+ "unreal": 31.80000000003247,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10970,14 +10970,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI売られすぎ反発",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11011,7 +11004,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99748.52000000002
+  "equity": 99748.79000000001
  },
  "newsfree": {
   "start": 100000,
@@ -11624,6 +11617,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 85379.89111653478
+  "equity": 85381.24111653479
  }
 }
