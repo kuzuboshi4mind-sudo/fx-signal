@@ -855,6 +855,22 @@
  },
  "log": [
   {
+   "t": 1797001200000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 208.4279,
+   "sl": 208.14375201450585,
+   "tp": 208.99619597098828,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1796997600000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -9488,7 +9504,7 @@
    ]
   }
  ],
- "lastEvalT": 1796997600000,
+ "lastEvalT": 1797001200000,
  "adaptive": {
   "start": 100000,
   "balance": 88491.60035878656,
@@ -10822,7 +10838,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88690.18035878654
+  "equity": 88763.12035878656
  },
  "reportDay": "2026-12-12",
  "skipReview": {
@@ -10831,11 +10847,11 @@
   "wouldWin": 154
  },
  "version": 1,
- "lastRun": 1797004321431,
- "lastBarT": 1797001200000,
- "price": 208.50084,
- "equity": 87976.3880351844,
- "unreal": -512.9999999999768,
+ "lastRun": 1797005221648,
+ "lastBarT": 1797004800000,
+ "price": 208.4279,
+ "equity": 88414.0280351845,
+ "unreal": -75.35999999987553,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10924,7 +10940,7 @@
   }
  },
  "learned": {
-  "bars": 3594,
+  "bars": 3595,
   "events": 1818,
   "win": [
    {
@@ -11074,7 +11090,17 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11108,7 +11134,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99623.92000000003
+  "equity": 99550.98000000001
  },
  "newsfree": {
   "start": 100000,
@@ -11737,6 +11763,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 83463.59963528688
+  "equity": 83828.29963528697
  }
 }
