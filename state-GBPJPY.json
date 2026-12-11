@@ -6,7 +6,18 @@
   "balance": 90245.75781268184,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "units": 6000,
+   "entry": 208.62041,
+   "sl": 208.32768170375041,
+   "tp": 209.1758665924992,
+   "barT": 1796954400000,
+   "openT": 1796954822152,
+   "deadline": 1797214022152
+  },
   "trades": [
    {
     "dir": "short",
@@ -827,6 +838,18 @@
   ]
  },
  "log": [
+  {
+   "t": 1796950800000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 208.61041,
+   "sl": 208.32768170375041,
+   "tp": 209.1758665924992,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1796940000000,
    "pattern": "donchian_dn",
@@ -9349,7 +9372,7 @@
    ]
   }
  ],
- "lastEvalT": 1796947200000,
+ "lastEvalT": 1796950800000,
  "adaptive": {
   "start": 100000,
   "balance": 88491.60035878656,
@@ -10683,7 +10706,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88490.80035878655
+  "equity": 88580.61035878655
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10692,11 +10715,11 @@
   "wouldWin": 153
  },
  "version": 1,
- "lastRun": 1796953922186,
- "lastBarT": 1796950800000,
- "price": 208.70022,
- "equity": 90245.75781268184,
- "unreal": 0,
+ "lastRun": 1796954822152,
+ "lastBarT": 1796954400000,
+ "price": 208.61041,
+ "equity": 90185.7578126819,
+ "unreal": -59.99999999994543,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -10785,7 +10808,7 @@
   }
  },
  "learned": {
-  "bars": 3580,
+  "bars": 3581,
   "events": 1811,
   "win": [
    {
@@ -10935,7 +10958,14 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10969,14 +10999,25 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99823.30000000002
+  "equity": 99733.49000000002
  },
  "newsfree": {
   "start": 100000,
   "balance": 85354.74111653476,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "units": 5000,
+   "entry": 208.62041,
+   "sl": 208.32768170375041,
+   "tp": 209.1758665924992,
+   "barT": 1796954400000,
+   "openT": 1796954822152,
+   "deadline": 1797214022152
+  },
   "trades": [
    {
     "dir": "short",
@@ -11571,6 +11612,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 85354.74111653476
+  "equity": 85304.7411165348
  }
 }
