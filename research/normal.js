@@ -58,6 +58,8 @@ const VARIANTS = {
   // 2026-11-28：損切り幅を広げる（仮説2.5）。本番の形（発表停止・窓開け込み・実測コスト）で再審査
   ev_sl15: { tp: 3, sl: 1.5, maxBars: 36, minER: 0, ev: 'skip', gap: true },
   ev_sl2: { tp: 4, sl: 2, maxBars: 48, minER: 0, ev: 'skip', gap: true },
+  // 2026-12-12：「優位性なし」（学習で勝ちとも負けとも言えない）だけが理由の見送りが、実運用の答え合わせでわずかにプラス → 入れたらどうなるか
+  ev_nt: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', gap: true, allowNeutral: true },
 };
 const WEEKEND = 24 * 3600e3;
 // 窓開けを数える版：足の始値がすでに損切り・利確を越えていたら始値で約定。wk='flat' なら週末前の最後の足の終値で手じまう
@@ -102,7 +104,7 @@ function run(c, symbol) {
         for (const p of E.PATTERNS) {
           if (!p.test(c, d, i)) continue;
           const st = E.lookup(model, p.id, E.context(c, d, i, p.dir).key);
-          if (!st || st.verdict !== 'win' || st.all.winRate < 0.35) continue;
+          if (!st || !(st.verdict === 'win' || (v.allowNeutral && st.verdict === 'neutral')) || st.all.winRate < 0.35) continue;
           if (v.with24 && Math.sign(d.close[i] - d.close[i - 24]) !== (p.dir === 'long' ? 1 : -1)) continue;
           if (!best || st.all.shrunkR > best.st.all.shrunkR) best = { p, st };
         }
