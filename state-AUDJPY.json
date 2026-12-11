@@ -10659,9 +10659,9 @@
   "wouldWin": 171
  },
  "version": 1,
- "lastRun": 1796976422363,
+ "lastRun": 1796977322296,
  "lastBarT": 1796976000000,
- "price": 105.02149,
+ "price": 104.90606,
  "equity": 122370.31487271632,
  "unreal": 0,
  "config": {
@@ -10907,26 +10907,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI売られすぎ反発",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,

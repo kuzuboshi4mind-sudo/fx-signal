@@ -10762,7 +10762,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88582.47035878655
+  "equity": 88637.84035878656
  },
  "reportDay": "2026-12-11",
  "skipReview": {
@@ -10771,11 +10771,11 @@
   "wouldWin": 153
  },
  "version": 1,
- "lastRun": 1796976421783,
+ "lastRun": 1796977321692,
  "lastBarT": 1796976000000,
- "price": 208.60855,
- "equity": 90174.59781268194,
- "unreal": -71.15999999990663,
+ "price": 208.55318,
+ "equity": 89842.37781268187,
+ "unreal": -403.3799999999701,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -11014,32 +11014,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI売られすぎ反発",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11073,7 +11048,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99731.63000000002
+  "equity": 99676.26000000001
  },
  "newsfree": {
   "start": 100000,
@@ -11686,6 +11661,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 85295.44111653484
+  "equity": 85018.59111653478
  }
 }
