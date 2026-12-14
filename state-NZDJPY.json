@@ -10447,9 +10447,9 @@
   "wouldWin": 150
  },
  "version": 1,
- "lastRun": 1797260823382,
+ "lastRun": 1797261722935,
  "lastBarT": 1797260400000,
- "price": 86.73653,
+ "price": 86.63062,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -10651,34 +10651,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "下降トレンドの戻り",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10712,7 +10685,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99374.77999999998
+  "equity": 99586.6
  },
  "newsfree": {
   "start": 100000,
