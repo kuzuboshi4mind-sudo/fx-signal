@@ -739,7 +739,7 @@
    "entry": 104.96846,
    "sl": 104.78773649460166,
    "tp": 105.32990701079666,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -821,7 +821,7 @@
    "entry": 105.19263,
    "sl": 105.38928015186906,
    "tp": 104.79932969626188,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -852,7 +852,7 @@
    "entry": 105.16503,
    "sl": 105.36789756792385,
    "tp": 104.7592948641523,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10833,14 +10833,14 @@
  },
  "reportDay": "2026-12-14",
  "skipReview": {
-  "n": 488,
-  "wouldLose": 315,
-  "wouldWin": 173
+  "n": 491,
+  "wouldLose": 316,
+  "wouldWin": 175
  },
  "version": 1,
- "lastRun": 1797259022291,
+ "lastRun": 1797259922242,
  "lastBarT": 1797256800000,
- "price": 104.90502,
+ "price": 104.68281,
  "equity": 122370.31487271632,
  "unreal": 0,
  "config": {
@@ -10933,7 +10933,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1922,
+  "events": 1926,
   "win": [
    {
     "name": "デッドクロス(EMA20/50)",
@@ -11011,9 +11011,9 @@
     "name": "下降トレンドの戻り",
     "dir": "short",
     "key": "with|range",
-    "n": 97,
-    "winRate": 0.3711340206185567,
-    "avgR": 0.09523044780650684
+    "n": 99,
+    "winRate": 0.3838383838383838,
+    "avgR": 0.1333962705878679
    }
   ]
  },
