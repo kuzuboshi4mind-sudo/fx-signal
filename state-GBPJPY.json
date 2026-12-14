@@ -876,6 +876,37 @@
  },
  "log": [
   {
+   "t": 1797264000000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 207.97165,
+   "sl": 208.2257475004491,
+   "tp": 207.4634549991018,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797264000000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 207.97165,
+   "sl": 208.2257475004491,
+   "tp": 207.4634549991018,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797260400000,
    "pattern": "bb_revert_up",
    "name": "ボリバン下限から回帰",
@@ -883,7 +914,7 @@
    "entry": 208.27254,
    "sl": 208.02572192259328,
    "tp": 208.76617615481345,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -962,7 +993,7 @@
    "entry": 208.44136,
    "sl": 208.68828522746603,
    "tp": 207.947509545068,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -979,7 +1010,7 @@
    "entry": 208.44136,
    "sl": 208.68828522746603,
    "tp": 207.947509545068,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -995,7 +1026,7 @@
    "entry": 208.44136,
    "sl": 208.68828522746603,
    "tp": 207.947509545068,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9833,7 +9864,7 @@
    ]
   }
  ],
- "lastEvalT": 1797260400000,
+ "lastEvalT": 1797264000000,
  "adaptive": {
   "start": 100000,
   "balance": 86752.86872774371,
@@ -11265,18 +11296,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88223.26872774375
+  "equity": 88591.70872774372
  },
  "reportDay": "2026-12-15",
  "skipReview": {
-  "n": 460,
-  "wouldLose": 306,
-  "wouldWin": 154
+  "n": 464,
+  "wouldLose": 307,
+  "wouldWin": 157
  },
  "version": 1,
- "lastRun": 1797267121940,
- "lastBarT": 1797264000000,
- "price": 208.06376,
+ "lastRun": 1797268021326,
+ "lastBarT": 1797267600000,
+ "price": 207.97165,
  "equity": 84261.58412891443,
  "unreal": 0,
  "config": {
@@ -11369,7 +11400,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1813,
+  "events": 1814,
   "win": [
    {
     "name": "陰の包み足",
@@ -11377,7 +11408,7 @@
     "key": "with|trend",
     "n": 40,
     "winRate": 0.475,
-    "avgR": 0.41436591332254824
+    "avgR": 0.41436591332255046
    },
    {
     "name": "RSI買われすぎ反落",
@@ -11385,7 +11416,7 @@
     "key": "against|trend",
     "n": 29,
     "winRate": 0.4827586206896552,
-    "avgR": 0.4240534657253837
+    "avgR": 0.42405346573154
    },
    {
     "name": "20本高値ブレイク",
@@ -11393,7 +11424,7 @@
     "key": "against|range",
     "n": 30,
     "winRate": 0.4666666666666667,
-    "avgR": 0.3774698176006698
+    "avgR": 0.3774698176006757
    },
    {
     "name": "陽の包み足",
@@ -11401,7 +11432,7 @@
     "key": "against|range",
     "n": 45,
     "winRate": 0.4222222222222222,
-    "avgR": 0.3142337041282511
+    "avgR": 0.3142337041282531
    },
    {
     "name": "20本安値ブレイク",
@@ -11409,7 +11440,7 @@
     "key": "against|range",
     "n": 24,
     "winRate": 0.4583333333333333,
-    "avgR": 0.34871366989293273
+    "avgR": 0.3487136698929329
    },
    {
     "name": "RSI買われすぎ反落",
@@ -11417,7 +11448,7 @@
     "key": "*",
     "n": 42,
     "winRate": 0.42857142857142855,
-    "avgR": 0.2833423020451122
+    "avgR": 0.2833423020493629
    },
    {
     "name": "陰の包み足",
@@ -11425,7 +11456,7 @@
     "key": "*",
     "n": 134,
     "winRate": 0.41044776119402987,
-    "avgR": 0.2233112567868532
+    "avgR": 0.22331125678832198
    },
    {
     "name": "20本高値ブレイク",
@@ -11433,7 +11464,7 @@
     "key": "with|trend",
     "n": 75,
     "winRate": 0.37333333333333335,
-    "avgR": 0.139013573673234
+    "avgR": 0.13901357367883235
    }
   ]
  },
@@ -11509,7 +11540,25 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11543,7 +11592,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99186.84000000001
+  "equity": 99094.73000000003
  },
  "newsfree": {
   "start": 100000,
