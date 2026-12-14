@@ -10927,11 +10927,11 @@
   "wouldWin": 175
  },
  "version": 1,
- "lastRun": 1797289620424,
+ "lastRun": 1797290520479,
  "lastBarT": 1797289200000,
- "price": 173.80125,
- "equity": 129265.84156276059,
- "unreal": -84.00000000000318,
+ "price": 173.8545,
+ "equity": 128520.3415627607,
+ "unreal": -829.4999999998822,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -11178,14 +11178,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11710,6 +11703,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 115134.7024217337
+  "equity": 114442.45242173382
  }
 }
