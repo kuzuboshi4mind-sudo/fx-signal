@@ -878,7 +878,7 @@
    "entry": 208.77331,
    "sl": 208.5369420627289,
    "tp": 209.24604587454218,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -890,7 +890,7 @@
    "entry": 208.77331,
    "sl": 208.5369420627289,
    "tp": 209.24604587454218,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11109,16 +11109,16 @@
  },
  "reportDay": "2026-12-14",
  "skipReview": {
-  "n": 459,
-  "wouldLose": 305,
+  "n": 460,
+  "wouldLose": 306,
   "wouldWin": 154
  },
  "version": 1,
- "lastRun": 1797248221286,
+ "lastRun": 1797249120883,
  "lastBarT": 1797246000000,
- "price": 208.69097,
- "equity": 86074.30412891445,
- "unreal": -646.3800000000504,
+ "price": 208.55054,
+ "equity": 85091.29412891458,
+ "unreal": -1629.3899999999155,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -11209,7 +11209,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1808,
+  "events": 1810,
   "win": [
    {
     "name": "陰の包み足",
@@ -11220,20 +11220,20 @@
     "avgR": 0.41436591332254713
    },
    {
-    "name": "20本高値ブレイク",
-    "dir": "long",
-    "key": "against|range",
-    "n": 29,
-    "winRate": 0.4827586206896552,
-    "avgR": 0.42569820652628854
-   },
-   {
     "name": "RSI買われすぎ反落",
     "dir": "short",
     "key": "against|trend",
     "n": 29,
     "winRate": 0.4827586206896552,
     "avgR": 0.42405346572227354
+   },
+   {
+    "name": "20本高値ブレイク",
+    "dir": "long",
+    "key": "against|range",
+    "n": 30,
+    "winRate": 0.4666666666666667,
+    "avgR": 0.37746981760066695
    },
    {
     "name": "陽の包み足",
@@ -11279,13 +11279,20 @@
     "name": "20本高値ブレイク",
     "dir": "long",
     "key": "*",
-    "n": 244,
-    "winRate": 0.3524590163934426,
-    "avgR": 0.07741150552368378
+    "n": 245,
+    "winRate": 0.3510204081632653,
+    "avgR": 0.07292756688382238
    }
   ]
  },
  "review": {
+  "donchian_up": {
+   "n": 7,
+   "wins": 3,
+   "recentLosses": 3,
+   "streak": 3,
+   "suspended": true
+  },
   "donchian_dn": {
    "n": 1,
    "wins": 0,
@@ -11319,13 +11326,6 @@
    "wins": 4,
    "recentLosses": 3,
    "streak": 0,
-   "suspended": false
-  },
-  "donchian_up": {
-   "n": 6,
-   "wins": 3,
-   "recentLosses": 2,
-   "streak": 2,
    "suspended": false
   },
   "engulf_up": {
@@ -11391,7 +11391,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99814.05
+  "equity": 99673.62000000002
  },
  "newsfree": {
   "start": 100000,
@@ -12036,6 +12036,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 81863.13971339527
+  "equity": 81020.55971339539
  }
 }
