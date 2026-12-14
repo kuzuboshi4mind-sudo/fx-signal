@@ -9846,9 +9846,9 @@
  "lastEvalT": 1797242400000,
  "reportDay": "2026-12-14",
  "version": 1,
- "lastRun": 1797246420855,
+ "lastRun": 1797247320384,
  "lastBarT": 1797246000000,
- "price": 161.9827,
+ "price": 161.96867,
  "equity": 94063.78283276097,
  "unreal": 0,
  "config": {
@@ -10079,17 +10079,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,

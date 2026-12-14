@@ -11114,11 +11114,11 @@
   "wouldWin": 154
  },
  "version": 1,
- "lastRun": 1797246421481,
+ "lastRun": 1797247320994,
  "lastBarT": 1797246000000,
- "price": 208.77331,
- "equity": 86650.68412891455,
- "unreal": -69.99999999993634,
+ "price": 208.72255,
+ "equity": 86295.36412891457,
+ "unreal": -425.319999999914,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -11357,23 +11357,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11407,7 +11391,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99896.39000000003
+  "equity": 99845.63000000003
  },
  "newsfree": {
   "start": 100000,
@@ -12052,6 +12036,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 82357.17971339537
+  "equity": 82052.61971339538
  }
 }
