@@ -20,6 +20,23 @@
       "spread": 0.8,
       "gap": -0.8
      }
+    },
+    {
+     "symbol": "EUR/JPY",
+     "dir": "short",
+     "name": "陰の包み足",
+     "openT": 1797289620424,
+     "entry": 173.79525,
+     "sl": 173.96903242461158,
+     "tp": 173.46568515077686,
+     "riskFrac": 1,
+     "leverage": 5,
+     "oanda": {
+      "bid": 173.829,
+      "ask": 173.845,
+      "spread": 1.6,
+      "gap": 3.4
+     }
     }
    ],
    "closed": [
