@@ -707,7 +707,7 @@
    "entry": 161.91786,
    "sl": 161.79057007055178,
    "tp": 162.1724398588964,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9878,9 +9878,9 @@
  "lastEvalT": 1797253200000,
  "reportDay": "2026-12-14",
  "version": 1,
- "lastRun": 1797257220694,
+ "lastRun": 1797258120850,
  "lastBarT": 1797256800000,
- "price": 161.83536,
+ "price": 161.77469,
  "equity": 94063.78283276097,
  "unreal": 0,
  "config": {
@@ -10111,17 +10111,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI買われすぎ反落",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
@@ -11138,8 +11128,8 @@
   "equity": 105323.84473407564
  },
  "skipReview": {
-  "n": 486,
-  "wouldLose": 332,
+  "n": 487,
+  "wouldLose": 333,
   "wouldWin": 154
  },
  "latest": {
