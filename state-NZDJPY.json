@@ -10400,9 +10400,9 @@
   "wouldWin": 150
  },
  "version": 1,
- "lastRun": 1797250022055,
+ "lastRun": 1797250921348,
  "lastBarT": 1797249600000,
- "price": 86.86913,
+ "price": 86.88142,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -10604,27 +10604,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "直近の実績不振で一時停止",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10658,7 +10638,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99109.57999999999
+  "equity": 99084.99999999999
  },
  "newsfree": {
   "start": 100000,
