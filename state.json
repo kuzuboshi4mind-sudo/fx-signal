@@ -9894,9 +9894,9 @@
  "lastEvalT": 1797264000000,
  "reportDay": "2026-12-15",
  "version": 1,
- "lastRun": 1797268020289,
+ "lastRun": 1797268920189,
  "lastBarT": 1797267600000,
- "price": 161.83342,
+ "price": 161.73333,
  "equity": 94063.78283276097,
  "unreal": 0,
  "config": {
@@ -10127,17 +10127,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI買われすぎ反落",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,

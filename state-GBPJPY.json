@@ -9867,7 +9867,7 @@
  "lastEvalT": 1797264000000,
  "adaptive": {
   "start": 100000,
-  "balance": 86752.86872774371,
+  "balance": 87740.56963760774,
   "startT": 1791953875407,
   "positions": [
    {
@@ -9882,7 +9882,9 @@
     "barT": 1797249600000,
     "openT": 1797250021285,
     "deadline": 1797336421285
-   },
+   }
+  ],
+  "trades": [
    {
     "key": "engulf_dn|short|2|1",
     "dir": "short",
@@ -9894,10 +9896,12 @@
     "tp": 207.937509545068,
     "barT": 1797249600000,
     "openT": 1797250021285,
-    "deadline": 1797336421285
-   }
-  ],
-  "trades": [
+    "deadline": 1797336421285,
+    "exit": 207.937509545068,
+    "closeT": 1797267600000,
+    "reason": "tp",
+    "pnl": 987.7009098640315
+   },
    {
     "key": "engulf_dn|short|2|1",
     "dir": "short",
@@ -11296,7 +11300,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88591.70872774372
+  "equity": 88957.06963760774
  },
  "reportDay": "2026-12-15",
  "skipReview": {
@@ -11305,9 +11309,9 @@
   "wouldWin": 157
  },
  "version": 1,
- "lastRun": 1797268021326,
+ "lastRun": 1797268921405,
  "lastBarT": 1797267600000,
- "price": 207.97165,
+ "price": 207.82311,
  "equity": 84261.58412891443,
  "unreal": 0,
  "config": {
@@ -11400,7 +11404,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1814,
+  "events": 1817,
   "win": [
    {
     "name": "陰の包み足",
@@ -11454,9 +11458,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 134,
-    "winRate": 0.41044776119402987,
-    "avgR": 0.22331125678832198
+    "n": 135,
+    "winRate": 0.4148148148148148,
+    "avgR": 0.23632192122079734
    },
    {
     "name": "20本高値ブレイク",
@@ -11540,25 +11544,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11592,7 +11578,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99094.73000000003
+  "equity": 98946.19000000003
  },
  "newsfree": {
   "start": 100000,

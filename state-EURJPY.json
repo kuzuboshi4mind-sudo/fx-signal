@@ -754,7 +754,7 @@
    "entry": 174.13996,
    "sl": 174.33391009083996,
    "tp": 173.75205981832008,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10868,14 +10868,14 @@
  },
  "reportDay": "2026-12-15",
  "skipReview": {
-  "n": 497,
+  "n": 498,
   "wouldLose": 326,
-  "wouldWin": 171
+  "wouldWin": 172
  },
  "version": 1,
- "lastRun": 1797268020770,
+ "lastRun": 1797268920931,
  "lastBarT": 1797267600000,
- "price": 173.78342,
+ "price": 173.75044,
  "equity": 129349.84156276059,
  "unreal": 0,
  "config": {
@@ -10968,7 +10968,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1811,
+  "events": 1814,
   "win": [
    {
     "name": "陽の包み足",
@@ -11038,9 +11038,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 144,
-    "winRate": 0.3819444444444444,
-    "avgR": 0.14480686746210153
+    "n": 145,
+    "winRate": 0.38620689655172413,
+    "avgR": 0.15749520373023862
    },
    {
     "name": "20本安値ブレイク",
@@ -11124,24 +11124,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
