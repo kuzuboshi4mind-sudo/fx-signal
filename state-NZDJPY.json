@@ -10463,9 +10463,9 @@
   "wouldWin": 150
  },
  "version": 1,
- "lastRun": 1797264422964,
+ "lastRun": 1797265322848,
  "lastBarT": 1797264000000,
- "price": 86.71421,
+ "price": 86.67218,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -10667,17 +10667,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10711,7 +10701,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99419.42
+  "equity": 99503.48
  },
  "newsfree": {
   "start": 100000,
