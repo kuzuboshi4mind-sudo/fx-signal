@@ -867,7 +867,7 @@
    "entry": 208.58928,
    "sl": 208.818287992659,
    "tp": 208.13126401468196,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -883,7 +883,7 @@
    "entry": 208.58928,
    "sl": 208.818287992659,
    "tp": 208.13126401468196,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -9664,22 +9664,10 @@
  "lastEvalT": 1797238800000,
  "adaptive": {
   "start": 100000,
-  "balance": 87668.90069837973,
+  "balance": 86752.86872774371,
   "startT": 1791953875407,
-  "positions": [
-   {
-    "key": "engulf_dn|short|3|1",
-    "dir": "short",
-    "pattern": "engulf_dn",
-    "name": "陰の包み足",
-    "units": 2000,
-    "entry": 208.57928,
-    "sl": 208.80828799265902,
-    "tp": 207.89225602202296,
-    "barT": 1797235200000,
-    "openT": 1797235621617,
-    "deadline": 1797322021617
-   },
+  "positions": [],
+  "trades": [
    {
     "key": "engulf_dn|short|2|1",
     "dir": "short",
@@ -9691,10 +9679,29 @@
     "tp": 208.12126401468197,
     "barT": 1797235200000,
     "openT": 1797235621617,
-    "deadline": 1797322021617
-   }
-  ],
-  "trades": [
+    "deadline": 1797322021617,
+    "exit": 208.80828799265902,
+    "closeT": 1797242400000,
+    "reason": "sl",
+    "pnl": -458.01598531801346
+   },
+   {
+    "key": "engulf_dn|short|3|1",
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 2000,
+    "entry": 208.57928,
+    "sl": 208.80828799265902,
+    "tp": 207.89225602202296,
+    "barT": 1797235200000,
+    "openT": 1797235621617,
+    "deadline": 1797322021617,
+    "exit": 208.80828799265902,
+    "closeT": 1797242400000,
+    "reason": "sl",
+    "pnl": -458.01598531801346
+   },
    {
     "key": "engulf_dn|short|2|1",
     "dir": "short",
@@ -11059,18 +11066,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 87622.70069837973
+  "equity": 86752.86872774371
  },
  "reportDay": "2026-12-14",
  "skipReview": {
-  "n": 457,
-  "wouldLose": 303,
+  "n": 459,
+  "wouldLose": 305,
   "wouldWin": 154
  },
  "version": 1,
- "lastRun": 1797244620745,
+ "lastRun": 1797245521006,
  "lastBarT": 1797242400000,
- "price": 208.59083,
+ "price": 208.81996,
  "equity": 86720.6841289145,
  "unreal": 0,
  "config": {
@@ -11345,7 +11352,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99713.91000000003
+  "equity": 99943.04000000002
  },
  "newsfree": {
   "start": 100000,
