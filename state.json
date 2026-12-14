@@ -9929,11 +9929,11 @@
  "lastEvalT": 1797278400000,
  "reportDay": "2026-12-15",
  "version": 1,
- "lastRun": 1797282420912,
+ "lastRun": 1797283320108,
  "lastBarT": 1797282000000,
- "price": 161.77438,
- "equity": 94241.49283276085,
- "unreal": 177.7099999998768,
+ "price": 161.77481,
+ "equity": 94235.90283276093,
+ "unreal": 172.11999999994987,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -10162,16 +10162,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
@@ -11813,6 +11804,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 95280.1456629125
+  "equity": 95274.12566291257
  }
 }
