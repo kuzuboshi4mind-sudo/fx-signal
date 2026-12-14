@@ -10822,9 +10822,9 @@
   "wouldWin": 173
  },
  "version": 1,
- "lastRun": 1797253621376,
+ "lastRun": 1797254521785,
  "lastBarT": 1797253200000,
- "price": 105.00979,
+ "price": 104.97073,
  "equity": 122370.31487271632,
  "unreal": 0,
  "config": {
@@ -11087,27 +11087,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "直近の実績不振で一時停止",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
