@@ -100,7 +100,19 @@
         if (k !== key) { if (key !== null) { ph = h; pl = l; } key = k; h = -Infinity; l = Infinity; }
         prevWkHigh[i] = ph; prevWkLow[i] = pl; h = Math.max(h, c[i].h); l = Math.min(l, c[i].l);
       } }
-    return { stDir, prevWkHigh, prevWkLow, cmin7, cmax7, haDir, stoch56, ema312, er24, prevClose, prevHigh, prevLow, prevNR7, hh20: hh(20), ll20: ll(20), hh10: hh(10), ll10: ll(10), sma50: E.sma(close, 50), sma210: E.sma(close, 210), hh24: hh(24), ll24: ll(24), hh80: hh(80), ll80: ll(80), tenkan, kijun, cloudTop, cloudBot, hh55: hh(55), ll55: ll(55), sma200: E.sma(close, 200), sma480: E.sma(close, 480), rsi2: E.rsi(close, 2), stoch, bbW, bbWMin120, rv24, rvMean, dayKey, dayOpen, prevRange };
+    // 2026-12-15：カウフマンの適応型移動平均（KAMA 10・速2・遅30）
+    const kama = new Array(n).fill(NaN);
+    { const fast = 2 / 3, slow = 2 / 31;
+      for (let i = 10; i < n; i++) {
+        let path = 0; for (let j = i - 9; j <= i; j++) path += Math.abs(close[j] - close[j - 1]);
+        const er = path ? Math.abs(close[i] - close[i - 10]) / path : 0, sc = Math.pow(er * (fast - slow) + slow, 2);
+        kama[i] = isNaN(kama[i - 1]) ? close[i] : kama[i - 1] + sc * (close[i] - kama[i - 1]);
+      } }
+    // 週の最後の足か（次の足まで1.5日以上あく＝週末をはさむ）と、その週の始値
+    const wkLast = c.map((b, i) => i + 1 < n && c[i + 1].t - b.t > 1.5 * 86400e3);
+    const wkOpen = new Array(n).fill(NaN);
+    { let o = NaN; for (let i = 0; i < n; i++) { if (i === 0 || c[i].t - c[i - 1].t > 1.5 * 86400e3) o = c[i].o; wkOpen[i] = o; } }
+    return { kama, wkLast, wkOpen, stDir, prevWkHigh, prevWkLow, cmin7, cmax7, haDir, stoch56, ema312, er24, prevClose, prevHigh, prevLow, prevNR7, hh20: hh(20), ll20: ll(20), hh10: hh(10), ll10: ll(10), sma50: E.sma(close, 50), sma210: E.sma(close, 210), hh24: hh(24), ll24: ll(24), hh80: hh(80), ll80: ll(80), tenkan, kijun, cloudTop, cloudBot, hh55: hh(55), ll55: ll(55), sma200: E.sma(close, 200), sma480: E.sma(close, 480), rsi2: E.rsi(close, 2), stoch, bbW, bbWMin120, rv24, rvMean, dayKey, dayOpen, prevRange };
   }
 
   // 五十日（ごとおび）：5・10・15・20・25日と月末。土日なら直前の金曜
@@ -503,6 +515,38 @@
         if (c[i].c > d.ema200[i] && c[i - 1].c < d.bbLo[i - 1] && c[i].c >= d.bbLo[i]) return 'long';
         if (c[i].c < d.ema200[i] && c[i - 1].c > d.bbUp[i - 1] && c[i].c <= d.bbUp[i]) return 'short';
         return null;
+      } },
+    // 2026-12-15 追加（火曜リサーチ第13弾：4時間足・日足向け）
+    { id: 'kama_flip', name: 'カウフマン適応型移動平均（KAMA）の向き変わり', source: 'P.カウフマン『Trading Systems and Methods』：値動きの効率に応じて速さが変わる移動平均。もみ合いではほぼ止まり、流れが出ると素早く追う。KAMA(10,2,30)の向きが上に変わり終値がKAMAより上なら買い（逆は売り）、向きが反対に変わったら手じまう。最初の損切り ATR×2',
+      exit: { type: 'rule', sl: 2, maxBars: 120, when: (c, d, x, j, dir) => (dir === 'long' ? x.kama[j] < x.kama[j - 1] : x.kama[j] > x.kama[j - 1]) },
+      signal: (c, d, x, i) => {
+        if (isNaN(x.kama[i - 2])) return null;
+        const up = x.kama[i] > x.kama[i - 1], upPrev = x.kama[i - 1] > x.kama[i - 2];
+        const dn = x.kama[i] < x.kama[i - 1], dnPrev = x.kama[i - 1] < x.kama[i - 2];
+        if (up && !upPrev && c[i].c > x.kama[i]) return 'long';
+        if (dn && !dnPrev && c[i].c < x.kama[i]) return 'short';
+        return null;
+      } },
+    { id: 'tsmom_blend', name: '1・3・12か月の時系列モメンタムの多数決（月替わり）', source: 'Hurst・Ooi・Pedersen「A Century of Evidence on Trend-Following Investing」(2017)：1・3・12か月の値動きの向きを等しく合わせる。ここでは日足で約21・63・252本前との比較の多数決の向きに1か月持ち、月末ごとに見直す',
+      exit: { type: 'rule', sl: 3, maxBars: 30, when: (c, d, x, j, dir) => isMonthEnd(c, j) },
+      signal: (c, d, x, i) => {
+        if (!isMonthEnd(c, i) || i < 253) return null;
+        const v = [21, 63, 252].reduce((a, k) => a + Math.sign(c[i].c - c[i - k].c), 0);
+        return v > 0 ? 'long' : v < 0 ? 'short' : null;
+      } },
+    { id: 'week_reversal', name: '大きく動いた週の翌週の戻り', source: 'Dao ほか（Nottingham Trent 大学の研究、https://irep.ntu.ac.uk/id/eprint/35555/）：為替は1週間の大きな動きのあと、翌週に戻りやすい（16ペア中15ペアで有意）。週の値幅（始値→終値）がATR×3以上なら、週の最後の足で逆向きに入り、約1週間（日足5本）持つ。損切り ATR×2',
+      exit: { type: 'time', bars: 5, sl: 2 },
+      signal: (c, d, x, i) => {
+        if (!x.wkLast[i] || isNaN(d.atr[i]) || isNaN(x.wkOpen[i])) return null;
+        const mv = c[i].c - x.wkOpen[i];
+        return mv > 3 * d.atr[i] ? 'short' : mv < -3 * d.atr[i] ? 'long' : null;
+      } },
+    { id: 'bigday_follow', name: '大きく動いた日の続き（4〜20日）', source: '同じ Dao ほかの研究：日々の大きな下げのあとは、戻りではなく4〜20日の続き（モメンタム）が見られる。1本の値幅（始値→終値）がATR×2以上の向きに次の足で入り、20本持つ。損切り ATR×2.5',
+      exit: { type: 'time', bars: 20, sl: 2.5 },
+      signal: (c, d, x, i) => {
+        if (isNaN(d.atr[i - 1])) return null;
+        const mv = c[i].c - c[i].o;
+        return mv > 2 * d.atr[i - 1] ? 'long' : mv < -2 * d.atr[i - 1] ? 'short' : null;
       } },
   ];
 
