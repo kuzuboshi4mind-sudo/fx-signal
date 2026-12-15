@@ -691,7 +691,7 @@
    "entry": 161.87073,
    "sl": 161.75607261843126,
    "tp": 162.10004476313748,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -707,7 +707,7 @@
    "entry": 161.87073,
    "sl": 161.75607261843126,
    "tp": 162.10004476313748,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -724,7 +724,7 @@
    "entry": 161.82496,
    "sl": 161.7078855479774,
    "tp": 162.0591089040452,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -741,7 +741,7 @@
    "entry": 161.77522,
    "sl": 161.65472212859106,
    "tp": 162.01621574281788,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -775,7 +775,7 @@
    "entry": 161.77924,
    "sl": 161.6538299093554,
    "tp": 162.03006018128914,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -860,7 +860,7 @@
    "entry": 161.91094,
    "sl": 162.0336387146773,
    "tp": 161.66554257064544,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -908,7 +908,7 @@
    "entry": 161.80002,
    "sl": 161.6723631529019,
    "tp": 162.05533369419615,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10063,9 +10063,9 @@
  "lastEvalT": 1797332400000,
  "reportDay": "2026-12-15",
  "version": 1,
- "lastRun": 1797336420474,
+ "lastRun": 1797337320576,
  "lastBarT": 1797336000000,
- "price": 161.97079,
+ "price": 162.07228,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10158,7 +10158,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1907,
+  "events": 1911,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -10280,17 +10280,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
@@ -11307,9 +11297,9 @@
   "equity": 105323.84473407564
  },
  "skipReview": {
-  "n": 490,
-  "wouldLose": 336,
-  "wouldWin": 154
+  "n": 497,
+  "wouldLose": 337,
+  "wouldWin": 160
  },
  "latest": {
   "start": 100000,
