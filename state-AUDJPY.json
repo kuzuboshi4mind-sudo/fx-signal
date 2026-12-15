@@ -766,7 +766,7 @@
    "entry": 104.22735,
    "sl": 104.40612379630666,
    "tp": 103.86980240738669,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -11002,11 +11002,11 @@
   "wouldWin": 181
  },
  "version": 1,
- "lastRun": 1797311222210,
+ "lastRun": 1797312121738,
  "lastBarT": 1797310800000,
- "price": 104.34471,
- "equity": 121549.23487271619,
- "unreal": -821.080000000137,
+ "price": 104.36889,
+ "equity": 121234.89487271635,
+ "unreal": -1135.4199999999678,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -11097,7 +11097,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1918,
+  "events": 1919,
   "win": [
    {
     "name": "デッドクロス(EMA20/50)",
@@ -11124,20 +11124,20 @@
     "avgR": 0.31204291415696267
    },
    {
-    "name": "20本安値ブレイク",
-    "dir": "short",
-    "key": "with|trend",
-    "n": 91,
-    "winRate": 0.4065934065934066,
-    "avgR": 0.20916699935034327
-   },
-   {
     "name": "ゴールデンクロス(EMA20/50)",
     "dir": "long",
     "key": "*",
     "n": 28,
     "winRate": 0.39285714285714285,
     "avgR": 0.24361557984767931
+   },
+   {
+    "name": "20本安値ブレイク",
+    "dir": "short",
+    "key": "with|trend",
+    "n": 92,
+    "winRate": 0.40217391304347827,
+    "avgR": 0.1958414778052863
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11148,20 +11148,20 @@
     "avgR": 0.20262605671883654
    },
    {
-    "name": "20本安値ブレイク",
-    "dir": "short",
-    "key": "*",
-    "n": 184,
-    "winRate": 0.391304347826087,
-    "avgR": 0.16039371701464522
-   },
-   {
     "name": "陰の包み足",
     "dir": "short",
     "key": "against|range",
     "n": 32,
     "winRate": 0.40625,
     "avgR": 0.1932703255877411
+   },
+   {
+    "name": "20本安値ブレイク",
+    "dir": "short",
+    "key": "*",
+    "n": 185,
+    "winRate": 0.3891891891891892,
+    "avgR": 0.15403061052918826
    },
    {
     "name": "陽の包み足",
@@ -11183,10 +11183,10 @@
  },
  "review": {
   "donchian_dn": {
-   "n": 25,
+   "n": 26,
    "wins": 15,
-   "recentLosses": 1,
-   "streak": 1,
+   "recentLosses": 2,
+   "streak": 2,
    "suspended": false
   },
   "rsi_fall": {
@@ -11267,17 +11267,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI売られすぎ反発",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11674,6 +11664,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 129265.38918479062
+  "equity": 128926.8691847908
  }
 }
