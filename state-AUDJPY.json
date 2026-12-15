@@ -11112,9 +11112,9 @@
   "wouldWin": 181
  },
  "version": 1,
- "lastRun": 1797376021641,
+ "lastRun": 1797376921547,
  "lastBarT": 1797375600000,
- "price": 104.10404,
+ "price": 104.1173,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11369,16 +11369,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,

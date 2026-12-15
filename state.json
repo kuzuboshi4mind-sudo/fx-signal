@@ -10161,9 +10161,9 @@
  "lastEvalT": 1797372000000,
  "reportDay": "2026-12-16",
  "version": 1,
- "lastRun": 1797376020549,
+ "lastRun": 1797376920534,
  "lastBarT": 1797375600000,
- "price": 161.78196,
+ "price": 161.80415,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10378,18 +10378,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
