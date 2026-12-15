@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797354000000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 86.80688,
+   "sl": 86.93119206782124,
+   "tp": 86.55825586435753,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797343200000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -9989,7 +10005,7 @@
    ]
   }
  ],
- "lastEvalT": 1797350400000,
+ "lastEvalT": 1797354000000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10672,9 +10688,9 @@
   "wouldWin": 156
  },
  "version": 1,
- "lastRun": 1797357123103,
- "lastBarT": 1797354000000,
- "price": 86.79644,
+ "lastRun": 1797358022563,
+ "lastBarT": 1797357600000,
+ "price": 86.80688,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -10767,7 +10783,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1908,
+  "events": 1905,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -10775,31 +10791,23 @@
     "key": "against|trend",
     "n": 28,
     "winRate": 0.5,
-    "avgR": 0.4569849549076654
-   },
-   {
-    "name": "MACD売りクロス",
-    "dir": "short",
-    "key": "against|range",
-    "n": 25,
-    "winRate": 0.4,
-    "avgR": 0.2825448265662001
+    "avgR": 0.4569849549026788
    },
    {
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "against|range",
-    "n": 23,
-    "winRate": 0.43478260869565216,
-    "avgR": 0.25777719375757085
+    "n": 22,
+    "winRate": 0.4090909090909091,
+    "avgR": 0.18057791975770926
    },
    {
     "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "key": "*",
-    "n": 107,
-    "winRate": 0.38317757009345793,
-    "avgR": 0.12926204130398913
+    "n": 106,
+    "winRate": 0.37735849056603776,
+    "avgR": 0.11202714342567556
    }
   ]
  },
@@ -10868,7 +10876,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10902,7 +10920,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99254.95999999998
+  "equity": 99234.07999999997
  },
  "newsfree": {
   "start": 100000,
