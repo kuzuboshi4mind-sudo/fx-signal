@@ -11015,11 +11015,11 @@
   "wouldWin": 177
  },
  "version": 1,
- "lastRun": 1797322020778,
+ "lastRun": 1797322921261,
  "lastBarT": 1797321600000,
- "price": 173.83332,
- "equity": 128816.86156276093,
- "unreal": -532.979999999668,
+ "price": 173.7864,
+ "equity": 129473.74156276092,
+ "unreal": 123.90000000033297,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -11266,23 +11266,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11807,6 +11791,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 114717.792421734
+  "equity": 115327.75242173401
  }
 }
