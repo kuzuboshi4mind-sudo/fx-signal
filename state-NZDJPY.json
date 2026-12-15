@@ -499,7 +499,7 @@
    "entry": 86.57063,
    "sl": 86.69570170877456,
    "tp": 86.32048658245085,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10585,14 +10585,14 @@
  },
  "reportDay": "2026-12-15",
  "skipReview": {
-  "n": 523,
-  "wouldLose": 368,
+  "n": 524,
+  "wouldLose": 369,
   "wouldWin": 155
  },
  "version": 1,
- "lastRun": 1797337322098,
+ "lastRun": 1797338222018,
  "lastBarT": 1797336000000,
- "price": 86.691,
+ "price": 86.69181,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -10685,7 +10685,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1901,
+  "events": 1904,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -10715,9 +10715,9 @@
     "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "key": "*",
-    "n": 105,
-    "winRate": 0.3904761904761905,
-    "avgR": 0.1486316065327065
+    "n": 106,
+    "winRate": 0.3867924528301887,
+    "avgR": 0.13747823536968426
    }
   ]
  },
@@ -10820,7 +10820,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99465.83999999998
+  "equity": 99464.21999999999
  },
  "newsfree": {
   "start": 100000,
