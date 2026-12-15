@@ -702,7 +702,7 @@
    "entry": 173.83332,
    "sl": 173.6700486169283,
    "tp": 174.1598627661433,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -718,7 +718,7 @@
    "entry": 173.83332,
    "sl": 173.6700486169283,
    "tp": 174.1598627661433,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -11010,16 +11010,16 @@
  },
  "reportDay": "2026-12-15",
  "skipReview": {
-  "n": 506,
-  "wouldLose": 329,
+  "n": 507,
+  "wouldLose": 330,
   "wouldWin": 177
  },
  "version": 1,
- "lastRun": 1797326520782,
+ "lastRun": 1797327421081,
  "lastBarT": 1797325200000,
- "price": 173.73322,
- "equity": 130218.26156276089,
- "unreal": 868.4200000002988,
+ "price": 173.7226,
+ "equity": 130366.94156276072,
+ "unreal": 1017.1000000001413,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -11196,10 +11196,10 @@
  },
  "review": {
   "macd_up": {
-   "n": 7,
+   "n": 8,
    "wins": 2,
    "recentLosses": 3,
-   "streak": 1,
+   "streak": 2,
    "suspended": false
   },
   "bb_revert_dn": {
@@ -11791,6 +11791,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 116019.09242173398
+  "equity": 116157.15242173383
  }
 }
