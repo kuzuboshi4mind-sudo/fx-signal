@@ -741,7 +741,7 @@
    "entry": 161.97079,
    "sl": 161.86031174752492,
    "tp": 162.19174650495015,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10129,9 +10129,9 @@
  "lastEvalT": 1797350400000,
  "reportDay": "2026-12-16",
  "version": 1,
- "lastRun": 1797354420387,
+ "lastRun": 1797355320969,
  "lastBarT": 1797354000000,
- "price": 161.91462,
+ "price": 161.80255,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10224,7 +10224,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1908,
+  "events": 1909,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -10346,18 +10346,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
@@ -11374,8 +11363,8 @@
   "equity": 105323.84473407564
  },
  "skipReview": {
-  "n": 499,
-  "wouldLose": 339,
+  "n": 500,
+  "wouldLose": 340,
   "wouldWin": 160
  },
  "latest": {
