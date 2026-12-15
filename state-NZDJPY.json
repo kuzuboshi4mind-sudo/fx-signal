@@ -476,6 +476,39 @@
  },
  "log": [
   {
+   "t": 1797343200000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 86.73253,
+   "sl": 86.60568937000387,
+   "tp": 86.98621125999223,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797343200000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 86.73253,
+   "sl": 86.60568937000387,
+   "tp": 86.98621125999223,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797339600000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -9956,7 +9989,7 @@
    ]
   }
  ],
- "lastEvalT": 1797339600000,
+ "lastEvalT": 1797343200000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10632,16 +10665,16 @@
   "pickTried": "2026-12-01",
   "equity": 96989.62186522454
  },
- "reportDay": "2026-12-15",
+ "reportDay": "2026-12-16",
  "skipReview": {
   "n": 530,
   "wouldLose": 375,
   "wouldWin": 155
  },
  "version": 1,
- "lastRun": 1797346322380,
- "lastBarT": 1797343200000,
- "price": 86.77429,
+ "lastRun": 1797347222897,
+ "lastBarT": 1797346800000,
+ "price": 86.73253,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -10742,7 +10775,7 @@
     "key": "against|trend",
     "n": 28,
     "winRate": 0.5,
-    "avgR": 0.4569849549093899
+    "avgR": 0.4569849549086532
    },
    {
     "name": "MACD売りクロス",
@@ -10750,7 +10783,7 @@
     "key": "against|range",
     "n": 25,
     "winRate": 0.4,
-    "avgR": 0.2825448265910071
+    "avgR": 0.28254482658040986
    },
    {
     "name": "20本安値ブレイク",
@@ -10758,7 +10791,7 @@
     "key": "against|range",
     "n": 23,
     "winRate": 0.43478260869565216,
-    "avgR": 0.2577771938653313
+    "avgR": 0.25777719381929726
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -10766,7 +10799,7 @@
     "key": "*",
     "n": 107,
     "winRate": 0.38317757009345793,
-    "avgR": 0.12962572523202362
+    "avgR": 0.12926204130735422
    }
   ]
  },
@@ -10835,7 +10868,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -10869,7 +10922,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99299.26000000001
+  "equity": 99382.78
  },
  "newsfree": {
   "start": 100000,
