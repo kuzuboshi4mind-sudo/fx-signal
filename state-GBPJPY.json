@@ -927,7 +927,7 @@
    "entry": 207.89208,
    "sl": 208.10916241188136,
    "tp": 207.45791517623724,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1143,7 +1143,7 @@
    "entry": 207.97165,
    "sl": 208.2257475004491,
    "tp": 207.4634549991018,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1159,7 +1159,7 @@
    "entry": 207.97165,
    "sl": 208.2257475004491,
    "tp": 207.4634549991018,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11658,18 +11658,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88104.3328079976
+  "equity": 87921.2928079976
  },
  "reportDay": "2026-12-16",
  "skipReview": {
-  "n": 477,
+  "n": 480,
   "wouldLose": 315,
-  "wouldWin": 162
+  "wouldWin": 165
  },
  "version": 1,
- "lastRun": 1797386820966,
+ "lastRun": 1797387721554,
  "lastBarT": 1797386400000,
- "price": 207.51113,
+ "price": 207.55689,
  "equity": 84261.58412891443,
  "unreal": 0,
  "config": {
@@ -11762,7 +11762,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1808,
+  "events": 1809,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -11918,26 +11918,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11949,9 +11930,10 @@
  },
  "swing": {
   "start": 100000,
-  "balance": 100000,
+  "balance": 98568.28425020282,
   "startT": 1793332320795,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "pat_bb_revert_up",
     "dir": "long",
@@ -11963,15 +11945,18 @@
     "tp": 211.7403514995943,
     "barT": 1795564800000,
     "openT": 1795565221183,
-    "deadline": 1798502821183
+    "deadline": 1798502821183,
+    "exit": 207.4452042502028,
+    "closeT": 1797386400000,
+    "reason": "sl",
+    "pnl": -1431.7157497971778
    }
   ],
-  "trades": [],
   "lastDay": "2026-12-16",
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98634.21000000002
+  "equity": 98568.28425020282
  },
  "newsfree": {
   "start": 100000,
