@@ -748,6 +748,22 @@
  },
  "log": [
   {
+   "t": 1797444000000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 103.64017,
+   "sl": 103.47466895424782,
+   "tp": 103.97117209150434,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797440400000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -804,7 +820,7 @@
    "entry": 103.47011,
    "sl": 103.63279002255074,
    "tp": 103.14474995489853,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -10774,7 +10790,7 @@
    ]
   }
  ],
- "lastEvalT": 1797440400000,
+ "lastEvalT": 1797444000000,
  "adaptive": {
   "start": 100000,
   "balance": 92991.80121988858,
@@ -11389,9 +11405,9 @@
   "wouldWin": 188
  },
  "version": 1,
- "lastRun": 1797447121369,
- "lastBarT": 1797444000000,
- "price": 103.6122,
+ "lastRun": 1797448021267,
+ "lastBarT": 1797447600000,
+ "price": 103.64017,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11484,7 +11500,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1924,
+  "events": 1925,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11500,7 +11516,7 @@
     "key": "with|trend",
     "n": 96,
     "winRate": 0.4166666666666667,
-    "avgR": 0.23899611385380268
+    "avgR": 0.23899611385497307
    },
    {
     "name": "20本高値ブレイク",
@@ -11508,7 +11524,7 @@
     "key": "against|trend",
     "n": 20,
     "winRate": 0.4,
-    "avgR": 0.3120429141569625
+    "avgR": 0.31204291415696306
    },
    {
     "name": "20本安値ブレイク",
@@ -11516,7 +11532,7 @@
     "key": "*",
     "n": 187,
     "winRate": 0.39037433155080214,
-    "avgR": 0.16555714897691856
+    "avgR": 0.1655571489775229
    },
    {
     "name": "陽の包み足",
@@ -11524,7 +11540,7 @@
     "key": "against|trend",
     "n": 50,
     "winRate": 0.36,
-    "avgR": 0.14059705973479622
+    "avgR": 0.14059705974068396
    },
    {
     "name": "陽の包み足",
@@ -11532,16 +11548,16 @@
     "key": "with|range",
     "n": 69,
     "winRate": 0.3333333333333333,
-    "avgR": 0.08984697494453714
+    "avgR": 0.08984697494453608
    }
   ]
  },
  "review": {
   "donchian_dn": {
-   "n": 30,
+   "n": 31,
    "wins": 16,
    "recentLosses": 4,
-   "streak": 2,
+   "streak": 3,
    "suspended": true
   },
   "engulf_up": {
@@ -11622,7 +11638,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

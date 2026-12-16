@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797444000000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 86.32661,
+   "sl": 86.2137334134358,
+   "tp": 86.55236317312838,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797440400000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -10210,7 +10226,7 @@
    ]
   }
  ],
- "lastEvalT": 1797440400000,
+ "lastEvalT": 1797444000000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10893,9 +10909,9 @@
   "wouldWin": 162
  },
  "version": 1,
- "lastRun": 1797447121752,
- "lastBarT": 1797444000000,
- "price": 86.30262,
+ "lastRun": 1797448021696,
+ "lastBarT": 1797447600000,
+ "price": 86.32661,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11004,7 +11020,7 @@
     "key": "*",
     "n": 107,
     "winRate": 0.38317757009345793,
-    "avgR": 0.12924460961651763
+    "avgR": 0.12924460961690784
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11081,7 +11097,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11115,7 +11141,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100242.59999999998
+  "equity": 100194.61999999998
  },
  "newsfree": {
   "start": 100000,
