@@ -10274,9 +10274,9 @@
  "lastEvalT": 1797429600000,
  "reportDay": "2026-12-17",
  "version": 1,
- "lastRun": 1797433620474,
+ "lastRun": 1797434520497,
  "lastBarT": 1797433200000,
- "price": 161.92106,
+ "price": 162.04589,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10369,7 +10369,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1909,
+  "events": 1910,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -10499,16 +10499,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
