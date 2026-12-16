@@ -778,7 +778,7 @@
    "entry": 173.99582,
    "sl": 174.16461439790734,
    "tp": 173.65823120418534,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11368,16 +11368,16 @@
  },
  "reportDay": "2026-12-16",
  "skipReview": {
-  "n": 522,
+  "n": 523,
   "wouldLose": 341,
-  "wouldWin": 181
+  "wouldWin": 182
  },
  "version": 1,
- "lastRun": 1797412021059,
+ "lastRun": 1797412920909,
  "lastBarT": 1797411600000,
- "price": 173.69544,
- "equity": 130501.24761819864,
- "unreal": 3584.360000000089,
+ "price": 173.6544,
+ "equity": 131034.7676181984,
+ "unreal": 4117.879999999843,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -11624,35 +11624,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "下降トレンドの戻り",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12193,6 +12165,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 115986.45090178332
+  "equity": 116437.89090178312
  }
 }
