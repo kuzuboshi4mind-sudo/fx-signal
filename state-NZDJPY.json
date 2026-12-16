@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797451200000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 86.40368,
+   "sl": 86.29326840240128,
+   "tp": 86.62450319519743,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797444000000,
    "pattern": "rsi_rebound",
    "name": "RSI売られすぎ反発",
@@ -10226,7 +10242,7 @@
    ]
   }
  ],
- "lastEvalT": 1797447600000,
+ "lastEvalT": 1797451200000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10909,9 +10925,9 @@
   "wouldWin": 162
  },
  "version": 1,
- "lastRun": 1797454321686,
- "lastBarT": 1797451200000,
- "price": 86.40369,
+ "lastRun": 1797455223552,
+ "lastBarT": 1797454800000,
+ "price": 86.40368,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11020,7 +11036,7 @@
     "key": "*",
     "n": 108,
     "winRate": 0.37962962962962965,
-    "avgR": 0.11838665248480289
+    "avgR": 0.11838665248419579
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11097,7 +11113,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11131,7 +11157,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100040.45999999999
+  "equity": 100040.48
  },
  "newsfree": {
   "start": 100000,
