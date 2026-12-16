@@ -748,6 +748,21 @@
  },
  "log": [
   {
+   "t": 1797397200000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 103.93128,
+   "sl": 104.09469103332596,
+   "tp": 103.6044579333481,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797393600000,
    "pattern": "pullback_dn",
    "name": "下降トレンドの戻り",
@@ -772,7 +787,7 @@
    "entry": 104.05761,
    "sl": 103.89815119487974,
    "tp": 104.3765276102405,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10591,7 +10606,7 @@
    ]
   }
  ],
- "lastEvalT": 1797393600000,
+ "lastEvalT": 1797397200000,
  "adaptive": {
   "start": 100000,
   "balance": 92991.80121988858,
@@ -11201,14 +11216,14 @@
  },
  "reportDay": "2026-12-16",
  "skipReview": {
-  "n": 508,
-  "wouldLose": 323,
+  "n": 509,
+  "wouldLose": 324,
   "wouldWin": 185
  },
  "version": 1,
- "lastRun": 1797400321894,
- "lastBarT": 1797397200000,
- "price": 103.92751,
+ "lastRun": 1797401222073,
+ "lastBarT": 1797400800000,
+ "price": 103.93128,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11301,7 +11316,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1916,
+  "events": 1915,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11317,7 +11332,7 @@
     "key": "against|trend",
     "n": 20,
     "winRate": 0.4,
-    "avgR": 0.312042914156961
+    "avgR": 0.3120429141569609
    },
    {
     "name": "20本安値ブレイク",
@@ -11325,15 +11340,15 @@
     "key": "with|trend",
     "n": 93,
     "winRate": 0.3978494623655914,
-    "avgR": 0.18279944084025862
+    "avgR": 0.18279944084006303
    },
    {
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "*",
-    "n": 185,
-    "winRate": 0.3783783783783784,
-    "avgR": 0.13187604452333462
+    "n": 184,
+    "winRate": 0.3804347826086957,
+    "avgR": 0.1359560213415353
    },
    {
     "name": "陽の包み足",
@@ -11341,7 +11356,7 @@
     "key": "against|trend",
     "n": 50,
     "winRate": 0.36,
-    "avgR": 0.14059705971676265
+    "avgR": 0.14059705971580963
    },
    {
     "name": "陽の包み足",
@@ -11349,7 +11364,7 @@
     "key": "with|range",
     "n": 70,
     "winRate": 0.32857142857142857,
-    "avgR": 0.07390412839024818
+    "avgR": 0.07390412839024835
    }
   ]
  },
@@ -11439,7 +11454,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
