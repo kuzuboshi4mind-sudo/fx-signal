@@ -483,7 +483,7 @@
    "entry": 86.53681,
    "sl": 86.42308976869697,
    "tp": 86.76425046260609,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10132,7 +10132,7 @@
    ]
   }
  ],
- "lastEvalT": 1797415200000,
+ "lastEvalT": 1797418800000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10810,14 +10810,14 @@
  },
  "reportDay": "2026-12-16",
  "skipReview": {
-  "n": 539,
-  "wouldLose": 379,
+  "n": 540,
+  "wouldLose": 380,
   "wouldWin": 160
  },
  "version": 1,
- "lastRun": 1797421922050,
- "lastBarT": 1797418800000,
- "price": 86.45133,
+ "lastRun": 1797422822265,
+ "lastBarT": 1797422400000,
+ "price": 86.38671,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -10910,7 +10910,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1902,
+  "events": 1903,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -10918,7 +10918,7 @@
     "key": "against|trend",
     "n": 28,
     "winRate": 0.5,
-    "avgR": 0.4569849548951382
+    "avgR": 0.4569849549011931
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -10926,7 +10926,7 @@
     "key": "*",
     "n": 106,
     "winRate": 0.37735849056603776,
-    "avgR": 0.11202714342532834
+    "avgR": 0.11202714342560716
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11037,7 +11037,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99945.18
+  "equity": 100074.42
  },
  "newsfree": {
   "start": 100000,
