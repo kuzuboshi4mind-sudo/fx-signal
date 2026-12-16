@@ -804,7 +804,7 @@
    "entry": 103.98718,
    "sl": 104.14150590376063,
    "tp": 103.67852819247874,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -11173,9 +11173,9 @@
   "wouldWin": 185
  },
  "version": 1,
- "lastRun": 1797394021582,
+ "lastRun": 1797394922178,
  "lastBarT": 1797393600000,
- "price": 104.12323,
+ "price": 104.15274,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11329,18 +11329,18 @@
   ]
  },
  "review": {
+  "donchian_dn": {
+   "n": 28,
+   "wins": 15,
+   "recentLosses": 4,
+   "streak": 4,
+   "suspended": true
+  },
   "engulf_up": {
    "n": 17,
    "wins": 1,
    "recentLosses": 5,
    "streak": 12,
-   "suspended": true
-  },
-  "donchian_dn": {
-   "n": 27,
-   "wins": 15,
-   "recentLosses": 3,
-   "streak": 3,
    "suspended": true
   },
   "rsi_fall": {
