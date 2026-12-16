@@ -675,7 +675,7 @@
    "entry": 161.78196,
    "sl": 161.8957840524384,
    "tp": 161.5543118951232,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -692,7 +692,7 @@
    "entry": 161.75308,
    "sl": 161.87722263608157,
    "tp": 161.5047947278369,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10161,9 +10161,9 @@
  "lastEvalT": 1797382800000,
  "reportDay": "2026-12-16",
  "version": 1,
- "lastRun": 1797388620639,
+ "lastRun": 1797389520163,
  "lastBarT": 1797386400000,
- "price": 161.8191,
+ "price": 161.91291,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10256,7 +10256,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1907,
+  "events": 1908,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -11395,8 +11395,8 @@
   "equity": 105323.84473407564
  },
  "skipReview": {
-  "n": 502,
-  "wouldLose": 340,
+  "n": 504,
+  "wouldLose": 342,
   "wouldWin": 162
  },
  "latest": {
