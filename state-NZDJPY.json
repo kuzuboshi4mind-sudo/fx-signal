@@ -10957,9 +10957,9 @@
   "wouldWin": 162
  },
  "version": 1,
- "lastRun": 1797464222127,
+ "lastRun": 1797465121456,
  "lastBarT": 1797462000000,
- "price": 86.21617,
+ "price": 86.17074,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11052,7 +11052,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1910,
+  "events": 1911,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11179,7 +11179,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100415.49999999999
+  "equity": 100506.36
  },
  "newsfree": {
   "start": 100000,
