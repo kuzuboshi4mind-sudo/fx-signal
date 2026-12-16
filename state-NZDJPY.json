@@ -476,6 +476,38 @@
  },
  "log": [
   {
+   "t": 1797454800000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 86.26577,
+   "sl": 86.38477505491309,
+   "tp": 86.02775989017381,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1797454800000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 86.26577,
+   "sl": 86.38477505491309,
+   "tp": 86.02775989017381,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797451200000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -10242,7 +10274,7 @@
    ]
   }
  ],
- "lastEvalT": 1797451200000,
+ "lastEvalT": 1797454800000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10925,9 +10957,9 @@
   "wouldWin": 162
  },
  "version": 1,
- "lastRun": 1797457922458,
- "lastBarT": 1797454800000,
- "price": 86.26286,
+ "lastRun": 1797458822118,
+ "lastBarT": 1797458400000,
+ "price": 86.26577,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11036,7 +11068,7 @@
     "key": "*",
     "n": 108,
     "winRate": 0.37962962962962965,
-    "avgR": 0.11838665248419579
+    "avgR": 0.1183866524841345
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11113,7 +11145,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11147,7 +11198,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100322.11999999998
+  "equity": 100316.29999999999
  },
  "newsfree": {
   "start": 100000,
