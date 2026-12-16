@@ -10210,9 +10210,9 @@
  "lastEvalT": 1797400800000,
  "reportDay": "2026-12-16",
  "version": 1,
- "lastRun": 1797404820710,
+ "lastRun": 1797405720769,
  "lastBarT": 1797404400000,
- "price": 162.04766,
+ "price": 162.04628,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10435,17 +10435,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
