@@ -864,7 +864,7 @@
    "entry": 104.10404,
    "sl": 104.25983943481914,
    "tp": 103.79244113036171,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -879,7 +879,7 @@
    "entry": 104.13167,
    "sl": 104.29598910783758,
    "tp": 103.80303178432483,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -11216,14 +11216,14 @@
  },
  "reportDay": "2026-12-16",
  "skipReview": {
-  "n": 511,
+  "n": 512,
   "wouldLose": 326,
-  "wouldWin": 185
+  "wouldWin": 186
  },
  "version": 1,
- "lastRun": 1797410221960,
+ "lastRun": 1797411121753,
  "lastBarT": 1797408000000,
- "price": 103.82049,
+ "price": 103.81177,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11316,7 +11316,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1916,
+  "events": 1918,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11338,17 +11338,17 @@
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "with|trend",
-    "n": 93,
-    "winRate": 0.3978494623655914,
-    "avgR": 0.18279944084091512
+    "n": 94,
+    "winRate": 0.40425531914893614,
+    "avgR": 0.20193713659237245
    },
    {
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "*",
-    "n": 184,
-    "winRate": 0.3804347826086957,
-    "avgR": 0.13595602134196846
+    "n": 185,
+    "winRate": 0.3837837837837838,
+    "avgR": 0.14593324739675728
    },
    {
     "name": "陽の包み足",
@@ -11370,10 +11370,10 @@
  },
  "review": {
   "donchian_dn": {
-   "n": 28,
-   "wins": 15,
+   "n": 29,
+   "wins": 16,
    "recentLosses": 4,
-   "streak": 4,
+   "streak": 1,
    "suspended": true
   },
   "engulf_up": {
