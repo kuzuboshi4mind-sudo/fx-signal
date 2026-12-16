@@ -483,7 +483,7 @@
    "entry": 86.40368,
    "sl": 86.29326840240128,
    "tp": 86.62450319519743,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -499,7 +499,7 @@
    "entry": 86.32661,
    "sl": 86.2137334134358,
    "tp": 86.55236317312838,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10920,14 +10920,14 @@
  },
  "reportDay": "2026-12-17",
  "skipReview": {
-  "n": 545,
-  "wouldLose": 383,
+  "n": 547,
+  "wouldLose": 385,
   "wouldWin": 162
  },
  "version": 1,
- "lastRun": 1797457022453,
+ "lastRun": 1797457922458,
  "lastBarT": 1797454800000,
- "price": 86.3965,
+ "price": 86.26286,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11020,7 +11020,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1908,
+  "events": 1909,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11147,7 +11147,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100054.83999999998
+  "equity": 100322.11999999998
  },
  "newsfree": {
   "start": 100000,
