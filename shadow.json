@@ -3,25 +3,7 @@
  "startT": 1794521959845,
  "accounts": {
   "normal": {
-   "open": [
-    {
-     "symbol": "EUR/JPY",
-     "dir": "short",
-     "name": "デッドクロス(EMA20/50)",
-     "openT": 1797390421231,
-     "entry": 173.97116,
-     "sl": 174.16278098218376,
-     "tp": 173.6059180356325,
-     "riskFrac": 1,
-     "leverage": 4.5,
-     "oanda": {
-      "bid": 173.959,
-      "ask": 173.974,
-      "spread": 1.5,
-      "gap": -1.2
-     }
-    }
-   ],
+   "open": [],
    "closed": [
     {
      "symbol": "EUR/JPY",
@@ -967,6 +949,27 @@
      "closeT": 1797339600000,
      "reason": "sl",
      "r": -1
+    },
+    {
+     "symbol": "EUR/JPY",
+     "dir": "short",
+     "name": "デッドクロス(EMA20/50)",
+     "openT": 1797390421231,
+     "entry": 173.97116,
+     "sl": 174.16278098218376,
+     "tp": 173.6059180356325,
+     "riskFrac": 1,
+     "leverage": 4.5,
+     "oanda": {
+      "bid": 173.959,
+      "ask": 173.974,
+      "spread": 1.5,
+      "gap": -1.2
+     },
+     "exit": 173.6059180356325,
+     "closeT": 1797415200000,
+     "reason": "tp",
+     "r": 1.9060645666518548
     }
    ]
   },
