@@ -748,6 +748,40 @@
  },
  "log": [
   {
+   "t": 1797490800000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 103.72157,
+   "sl": 103.86960200718843,
+   "tp": 103.42550598562315,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797490800000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 103.72157,
+   "sl": 103.86960200718843,
+   "tp": 103.42550598562315,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797451200000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -10818,7 +10852,7 @@
    ]
   }
  ],
- "lastEvalT": 1797487200000,
+ "lastEvalT": 1797490800000,
  "adaptive": {
   "start": 100000,
   "balance": 92991.80121988858,
@@ -11433,9 +11467,9 @@
   "wouldWin": 190
  },
  "version": 1,
- "lastRun": 1797493921544,
- "lastBarT": 1797490800000,
- "price": 103.79308,
+ "lastRun": 1797494821836,
+ "lastBarT": 1797494400000,
+ "price": 103.72157,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11527,7 +11561,7 @@
   }
  },
  "learned": {
-  "bars": 3562,
+  "bars": 3563,
   "events": 1929,
   "win": [
    {
@@ -11666,7 +11700,28 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

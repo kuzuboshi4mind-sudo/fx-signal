@@ -476,6 +476,52 @@
  },
  "log": [
   {
+   "t": 1797490800000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 86.07033,
+   "sl": 86.18734328579478,
+   "tp": 85.83630342841045,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1797490800000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 86.07033,
+   "sl": 86.18734328579478,
+   "tp": 85.83630342841045,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797490800000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 86.07033,
+   "sl": 86.18734328579478,
+   "tp": 85.83630342841045,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797480000000,
    "pattern": "pullback_dn",
    "name": "下降トレンドの戻り",
@@ -10337,7 +10383,7 @@
    ]
   }
  ],
- "lastEvalT": 1797487200000,
+ "lastEvalT": 1797490800000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11020,9 +11066,9 @@
   "wouldWin": 163
  },
  "version": 1,
- "lastRun": 1797493921908,
- "lastBarT": 1797490800000,
- "price": 86.08459,
+ "lastRun": 1797494822252,
+ "lastBarT": 1797494400000,
+ "price": 86.07033,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11114,7 +11160,7 @@
   }
  },
  "learned": {
-  "bars": 3562,
+  "bars": 3563,
   "events": 1912,
   "win": [
    {
@@ -11208,7 +11254,33 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11242,7 +11314,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100678.65999999997
+  "equity": 100707.18
  },
  "newsfree": {
   "start": 100000,
