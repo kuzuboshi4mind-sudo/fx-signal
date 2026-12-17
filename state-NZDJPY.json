@@ -476,6 +476,52 @@
  },
  "log": [
   {
+   "t": 1797508800000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 86.06154,
+   "sl": 86.19229059759809,
+   "tp": 85.80003880480379,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1797508800000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 86.06154,
+   "sl": 86.19229059759809,
+   "tp": 85.80003880480379,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797508800000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 86.06154,
+   "sl": 86.19229059759809,
+   "tp": 85.80003880480379,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797501600000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -483,7 +529,7 @@
    "entry": 86.20096,
    "sl": 86.08255912941284,
    "tp": 86.43776174117428,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -499,7 +545,7 @@
    "entry": 86.15162,
    "sl": 86.03352194890485,
    "tp": 86.3878161021903,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -561,7 +607,7 @@
    "entry": 86.19632,
    "sl": 86.31837280665492,
    "tp": 85.95221438669014,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -624,7 +670,7 @@
    "entry": 86.26577,
    "sl": 86.38477505491309,
    "tp": 86.02775989017381,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -640,7 +686,7 @@
    "entry": 86.26577,
    "sl": 86.38477505491309,
    "tp": 86.02775989017381,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10415,7 +10461,7 @@
    ]
   }
  ],
- "lastEvalT": 1797505200000,
+ "lastEvalT": 1797508800000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11093,14 +11139,14 @@
  },
  "reportDay": "2026-12-17",
  "skipReview": {
-  "n": 555,
-  "wouldLose": 392,
-  "wouldWin": 163
+  "n": 560,
+  "wouldLose": 394,
+  "wouldWin": 166
  },
  "version": 1,
- "lastRun": 1797511922586,
- "lastBarT": 1797508800000,
- "price": 86.12636,
+ "lastRun": 1797512823007,
+ "lastBarT": 1797512400000,
+ "price": 86.06154,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11192,8 +11238,8 @@
   }
  },
  "learned": {
-  "bars": 3567,
-  "events": 1916,
+  "bars": 3568,
+  "events": 1923,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11204,12 +11250,12 @@
     "avgR": 0.401493457751856
    },
    {
-    "name": "ボリバン下抜けブレイク",
+    "name": "陰の包み足",
     "dir": "short",
-    "key": "*",
-    "n": 109,
-    "winRate": 0.3761467889908257,
-    "avgR": 0.10773420438424654
+    "key": "with|trend",
+    "n": 51,
+    "winRate": 0.39215686274509803,
+    "avgR": 0.15047395414840717
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11286,7 +11332,33 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11320,7 +11392,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100595.11999999998
+  "equity": 100724.76000000001
  },
  "newsfree": {
   "start": 100000,

@@ -6,7 +6,18 @@
   "balance": 82390.24412891456,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "units": 5000,
+   "entry": 205.9865,
+   "sl": 206.2988203215713,
+   "tp": 205.39185935685737,
+   "barT": 1797512400000,
+   "openT": 1797512821960,
+   "deadline": 1797599221960
+  },
   "trades": [
    {
     "dir": "short",
@@ -891,6 +902,65 @@
   ]
  },
  "log": [
+  {
+   "t": 1797508800000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 205.9965,
+   "sl": 206.2988203215713,
+   "tp": 205.39185935685737,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
+   "t": 1797508800000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 205.9965,
+   "sl": 206.2988203215713,
+   "tp": 205.39185935685737,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797508800000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 205.9965,
+   "sl": 206.2988203215713,
+   "tp": 205.39185935685737,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797508800000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 205.9965,
+   "sl": 206.2988203215713,
+   "tp": 205.39185935685737,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
   {
    "t": 1797494400000,
    "pattern": "donchian_up",
@@ -10451,7 +10521,7 @@
    ]
   }
  ],
- "lastEvalT": 1797505200000,
+ "lastEvalT": 1797508800000,
  "adaptive": {
   "start": 100000,
   "balance": 89932.93940689082,
@@ -12035,11 +12105,11 @@
   "wouldWin": 172
  },
  "version": 1,
- "lastRun": 1797511921778,
- "lastBarT": 1797508800000,
- "price": 206.17007,
- "equity": 82390.24412891456,
- "unreal": 0,
+ "lastRun": 1797512821960,
+ "lastBarT": 1797512400000,
+ "price": 205.9965,
+ "equity": 82340.24412891461,
+ "unreal": -49.999999999954525,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -12129,8 +12199,8 @@
   }
  },
  "learned": {
-  "bars": 3567,
-  "events": 1826,
+  "bars": 3568,
+  "events": 1830,
   "win": [
    {
     "name": "陰の包み足",
@@ -12200,9 +12270,9 @@
     "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "key": "*",
-    "n": 99,
-    "winRate": 0.40404040404040403,
-    "avgR": 0.2082896409969048
+    "n": 100,
+    "winRate": 0.4,
+    "avgR": 0.19604135709415946
    },
    {
     "name": "20本高値ブレイク",
@@ -12286,7 +12356,40 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12331,7 +12434,18 @@
   "balance": 78749.92971339537,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "units": 5000,
+   "entry": 205.9865,
+   "sl": 206.2988203215713,
+   "tp": 205.39185935685737,
+   "barT": 1797512400000,
+   "openT": 1797512821960,
+   "deadline": 1797599221960
+  },
   "trades": [
    {
     "dir": "short",
@@ -12990,6 +13104,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 78749.92971339537
+  "equity": 78699.92971339541
  }
 }
