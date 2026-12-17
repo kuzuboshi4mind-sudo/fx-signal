@@ -734,7 +734,7 @@
    "entry": 173.07464,
    "sl": 173.22483873131137,
    "tp": 172.77424253737723,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -791,7 +791,7 @@
    "entry": 173.01968,
    "sl": 173.2127843167711,
    "tp": 172.6334713664578,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -806,7 +806,7 @@
    "entry": 173.02908,
    "sl": 173.2301923411381,
    "tp": 172.62685531772377,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11614,16 +11614,16 @@
  },
  "reportDay": "2026-12-17",
  "skipReview": {
-  "n": 530,
-  "wouldLose": 344,
+  "n": 532,
+  "wouldLose": 346,
   "wouldWin": 186
  },
  "version": 1,
- "lastRun": 1797494821064,
+ "lastRun": 1797495720463,
  "lastBarT": 1797494400000,
- "price": 173.20621,
- "equity": 131986.5131549761,
- "unreal": 321.48000000006505,
+ "price": 173.2367,
+ "equity": 131620.63315497592,
+ "unreal": -44.400000000109685,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -11714,7 +11714,7 @@
  },
  "learned": {
   "bars": 3563,
-  "events": 1819,
+  "events": 1820,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11799,6 +11799,13 @@
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 22,
+   "wins": 10,
+   "recentLosses": 3,
+   "streak": 3,
+   "suspended": true
+  },
   "engulf_up": {
    "n": 6,
    "wins": 2,
@@ -11816,13 +11823,6 @@
   "macd_up": {
    "n": 8,
    "wins": 2,
-   "recentLosses": 3,
-   "streak": 2,
-   "suspended": false
-  },
-  "engulf_dn": {
-   "n": 21,
-   "wins": 10,
    "recentLosses": 3,
    "streak": 2,
    "suspended": false
@@ -12427,6 +12427,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 117239.09250982579
+  "equity": 116934.19250982565
  }
 }
