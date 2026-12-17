@@ -727,6 +727,18 @@
  },
  "log": [
   {
+   "t": 1797480000000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 173.07464,
+   "sl": 173.22483873131137,
+   "tp": 172.77424253737723,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1797472800000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -10601,7 +10613,7 @@
    ]
   }
  ],
- "lastEvalT": 1797476400000,
+ "lastEvalT": 1797480000000,
  "adaptive": {
   "start": 100000,
   "balance": 118482.4960103425,
@@ -11607,11 +11619,11 @@
   "wouldWin": 186
  },
  "version": 1,
- "lastRun": 1797483120675,
- "lastBarT": 1797480000000,
- "price": 173.11341,
- "equity": 133100.11315497622,
- "unreal": 1435.0800000001982,
+ "lastRun": 1797484020865,
+ "lastBarT": 1797483600000,
+ "price": 173.07464,
+ "equity": 133565.3531549762,
+ "unreal": 1900.3200000001925,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -11701,7 +11713,7 @@
   }
  },
  "learned": {
-  "bars": 3559,
+  "bars": 3560,
   "events": 1819,
   "win": [
    {
@@ -11742,7 +11754,7 @@
     "key": "against|range",
     "n": 17,
     "winRate": 0.47058823529411764,
-    "avgR": 0.39084924553414685
+    "avgR": 0.3908492455341469
    },
    {
     "name": "デッドクロス(EMA20/50)",
@@ -11858,7 +11870,14 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12415,6 +12434,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 118167.0925098259
+  "equity": 118554.7925098259
  }
 }
