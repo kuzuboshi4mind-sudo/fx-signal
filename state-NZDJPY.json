@@ -499,7 +499,7 @@
    "entry": 86.19036,
    "sl": 86.30793491979752,
    "tp": 85.95521016040497,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10983,14 +10983,14 @@
  },
  "reportDay": "2026-12-17",
  "skipReview": {
-  "n": 549,
-  "wouldLose": 386,
+  "n": 550,
+  "wouldLose": 387,
   "wouldWin": 163
  },
  "version": 1,
- "lastRun": 1797478623287,
+ "lastRun": 1797479522423,
  "lastBarT": 1797476400000,
- "price": 86.30651,
+ "price": 86.30904,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11210,7 +11210,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100234.81999999998
+  "equity": 100229.76
  },
  "newsfree": {
   "start": 100000,
