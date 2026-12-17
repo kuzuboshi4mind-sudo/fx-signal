@@ -10451,9 +10451,9 @@
  "lastEvalT": 1797501600000,
  "reportDay": "2026-12-17",
  "version": 1,
- "lastRun": 1797505620264,
+ "lastRun": 1797506520173,
  "lastBarT": 1797505200000,
- "price": 161.91491,
+ "price": 161.91461,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10668,16 +10668,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
