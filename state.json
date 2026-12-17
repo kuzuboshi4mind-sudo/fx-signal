@@ -691,7 +691,7 @@
    "entry": 161.28365,
    "sl": 161.44718275529732,
    "tp": 160.95658448940532,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -707,7 +707,7 @@
    "entry": 161.28365,
    "sl": 161.44718275529732,
    "tp": 160.95658448940532,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10515,9 +10515,9 @@
  "lastEvalT": 1797512400000,
  "reportDay": "2026-12-17",
  "version": 1,
- "lastRun": 1797516420145,
+ "lastRun": 1797517320143,
  "lastBarT": 1797516000000,
- "price": 161.31683,
+ "price": 161.3482,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10732,17 +10732,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "デッドクロス(EMA20/50)",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
@@ -11783,11 +11773,11 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 105283.84473407568
+  "equity": 105534.80473407553
  },
  "skipReview": {
-  "n": 523,
-  "wouldLose": 358,
+  "n": 525,
+  "wouldLose": 360,
   "wouldWin": 165
  },
  "latest": {
