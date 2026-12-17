@@ -755,7 +755,7 @@
    "entry": 103.63869,
    "sl": 103.48138067993817,
    "tp": 103.95330864012365,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -767,7 +767,7 @@
    "entry": 103.63869,
    "sl": 103.48138067993817,
    "tp": 103.95330864012365,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11428,14 +11428,14 @@
  },
  "reportDay": "2026-12-17",
  "skipReview": {
-  "n": 522,
+  "n": 523,
   "wouldLose": 334,
-  "wouldWin": 188
+  "wouldWin": 189
  },
  "version": 1,
- "lastRun": 1797473221506,
+ "lastRun": 1797474122088,
  "lastBarT": 1797472800000,
- "price": 103.86054,
+ "price": 103.93746,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11528,7 +11528,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1928,
+  "events": 1929,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11581,18 +11581,18 @@
   ]
  },
  "review": {
+  "engulf_up": {
+   "n": 18,
+   "wins": 2,
+   "recentLosses": 4,
+   "streak": 0,
+   "suspended": true
+  },
   "donchian_dn": {
    "n": 32,
    "wins": 16,
    "recentLosses": 4,
    "streak": 4,
-   "suspended": true
-  },
-  "engulf_up": {
-   "n": 17,
-   "wins": 1,
-   "recentLosses": 5,
-   "streak": 12,
    "suspended": true
   },
   "rsi_fall": {
