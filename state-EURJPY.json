@@ -732,6 +732,22 @@
  },
  "log": [
   {
+   "t": 1797498000000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 173.26688,
+   "sl": 173.42464548739883,
+   "tp": 172.9513490252023,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797494400000,
    "pattern": "bb_break_up",
    "name": "ボリバン上抜けブレイク",
@@ -10634,7 +10650,7 @@
    ]
   }
  ],
- "lastEvalT": 1797494400000,
+ "lastEvalT": 1797498000000,
  "adaptive": {
   "start": 100000,
   "balance": 118482.4960103425,
@@ -11640,9 +11656,9 @@
   "wouldWin": 189
  },
  "version": 1,
- "lastRun": 1797501121253,
- "lastBarT": 1797498000000,
- "price": 173.31203,
+ "lastRun": 1797502020455,
+ "lastBarT": 1797501600000,
+ "price": 173.26688,
  "equity": 129091.46102525547,
  "unreal": 0,
  "config": {
@@ -11734,8 +11750,8 @@
   }
  },
  "learned": {
-  "bars": 3564,
-  "events": 1828,
+  "bars": 3565,
+  "events": 1829,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11891,7 +11907,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
