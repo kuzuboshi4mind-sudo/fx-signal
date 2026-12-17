@@ -10539,7 +10539,7 @@
    ]
   }
  ],
- "lastEvalT": 1797523200000,
+ "lastEvalT": 1797526800000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11222,9 +11222,9 @@
   "wouldWin": 166
  },
  "version": 1,
- "lastRun": 1797529922716,
- "lastBarT": 1797526800000,
- "price": 86.21303,
+ "lastRun": 1797530823076,
+ "lastBarT": 1797530400000,
+ "price": 86.21251,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11316,7 +11316,7 @@
   }
  },
  "learned": {
-  "bars": 3572,
+  "bars": 3573,
   "events": 1925,
   "win": [
    {
@@ -11444,7 +11444,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100421.77999999998
+  "equity": 100422.82
  },
  "newsfree": {
   "start": 100000,

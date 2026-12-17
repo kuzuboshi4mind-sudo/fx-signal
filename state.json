@@ -668,6 +668,23 @@
  },
  "log": [
   {
+   "t": 1797526800000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 161.55514,
+   "sl": 161.73445991553484,
+   "tp": 161.1965001689303,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797516000000,
    "pattern": "bb_revert_up",
    "name": "ボリバン下限から回帰",
@@ -10543,12 +10560,12 @@
    ]
   }
  ],
- "lastEvalT": 1797523200000,
+ "lastEvalT": 1797526800000,
  "reportDay": "2026-12-18",
  "version": 1,
- "lastRun": 1797529920294,
- "lastBarT": 1797526800000,
- "price": 161.54956,
+ "lastRun": 1797530820247,
+ "lastBarT": 1797530400000,
+ "price": 161.55514,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10640,7 +10657,7 @@
   }
  },
  "learned": {
-  "bars": 3572,
+  "bars": 3573,
   "events": 1918,
   "win": [
    {
@@ -10763,7 +10780,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106705.08234485584,
@@ -11808,7 +11836,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 107616.00234485586
+  "equity": 107638.3223448558
  },
  "skipReview": {
   "n": 526,

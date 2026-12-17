@@ -743,6 +743,22 @@
  },
  "log": [
   {
+   "t": 1797526800000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 173.06938,
+   "sl": 173.29909383077234,
+   "tp": 172.60995233845532,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797523200000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -10800,12 +10816,26 @@
    ]
   }
  ],
- "lastEvalT": 1797523200000,
+ "lastEvalT": 1797526800000,
  "adaptive": {
   "start": 100000,
   "balance": 117843.1660103425,
   "startT": 1791953874927,
-  "positions": [],
+  "positions": [
+   {
+    "key": "pullback_dn|long|3|1",
+    "dir": "long",
+    "pattern": "pullback_dn",
+    "name": "下降トレンドの戻り（逆向き）",
+    "units": 3000,
+    "entry": 173.07538,
+    "sl": 172.84566616922766,
+    "tp": 173.76452149231702,
+    "barT": 1797530400000,
+    "openT": 1797530820871,
+    "deadline": 1797617220871
+   }
+  ],
   "trades": [
    {
     "key": "pullback_dn|long|3|1",
@@ -11814,7 +11844,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 117843.1660103425
+  "equity": 117825.1660103425
  },
  "reportDay": "2026-12-18",
  "skipReview": {
@@ -11823,11 +11853,11 @@
   "wouldWin": 189
  },
  "version": 1,
- "lastRun": 1797529920981,
- "lastBarT": 1797526800000,
- "price": 173.09531,
- "equity": 127602.66102525555,
- "unreal": -1488.7999999999124,
+ "lastRun": 1797530820871,
+ "lastBarT": 1797530400000,
+ "price": 173.06938,
+ "equity": 127343.36102525539,
+ "unreal": -1748.100000000079,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -11917,7 +11947,7 @@
   }
  },
  "learned": {
-  "bars": 3572,
+  "bars": 3573,
   "events": 1838,
   "win": [
    {
@@ -11977,14 +12007,6 @@
     "avgR": 0.2751831138412238
    },
    {
-    "name": "MACD買いクロス",
-    "dir": "long",
-    "key": "*",
-    "n": 124,
-    "winRate": 0.3548387096774194,
-    "avgR": 0.1355628894183704
-   },
-   {
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
@@ -11999,6 +12021,14 @@
     "n": 32,
     "winRate": 0.375,
     "avgR": 0.10908675521777464
+   },
+   {
+    "name": "MACD売りクロス",
+    "dir": "short",
+    "key": "against|trend",
+    "n": 22,
+    "winRate": 0.3181818181818182,
+    "avgR": -0.046179534574482164
    }
   ]
  },
@@ -12074,7 +12104,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12647,6 +12687,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 113486.62906839201
+  "equity": 113253.25906839187
  }
 }
