@@ -732,6 +732,22 @@
  },
  "log": [
   {
+   "t": 1797494400000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 173.37702,
+   "sl": 173.22170870587814,
+   "tp": 173.68764258824365,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797480000000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -10618,7 +10634,7 @@
    ]
   }
  ],
- "lastEvalT": 1797490800000,
+ "lastEvalT": 1797494400000,
  "adaptive": {
   "start": 100000,
   "balance": 118482.4960103425,
@@ -11624,9 +11640,9 @@
   "wouldWin": 189
  },
  "version": 1,
- "lastRun": 1797497521389,
- "lastBarT": 1797494400000,
- "price": 173.39263,
+ "lastRun": 1797498420513,
+ "lastBarT": 1797498000000,
+ "price": 173.37702,
  "equity": 129091.46102525547,
  "unreal": 0,
  "config": {
@@ -11718,7 +11734,7 @@
   }
  },
  "learned": {
-  "bars": 3563,
+  "bars": 3564,
   "events": 1825,
   "win": [
    {
@@ -11875,7 +11891,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
