@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797476400000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 86.30688,
+   "sl": 86.18647697744855,
+   "tp": 86.54768604510292,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797469200000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -10305,7 +10321,7 @@
    ]
   }
  ],
- "lastEvalT": 1797472800000,
+ "lastEvalT": 1797476400000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -10988,9 +11004,9 @@
   "wouldWin": 163
  },
  "version": 1,
- "lastRun": 1797479522423,
- "lastBarT": 1797476400000,
- "price": 86.30904,
+ "lastRun": 1797480422447,
+ "lastBarT": 1797480000000,
+ "price": 86.30688,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11099,7 +11115,7 @@
     "key": "*",
     "n": 108,
     "winRate": 0.37962962962962965,
-    "avgR": 0.11838665248603979
+    "avgR": 0.11838665248557721
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11107,7 +11123,7 @@
     "key": "with|trend",
     "n": 23,
     "winRate": 0.34782608695652173,
-    "avgR": 0.0010564199086389072
+    "avgR": 0.0010564199086389268
    }
   ]
  },
@@ -11176,7 +11192,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11210,7 +11236,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100229.76
+  "equity": 100234.07999999997
  },
  "newsfree": {
   "start": 100000,
