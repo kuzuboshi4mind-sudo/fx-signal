@@ -774,7 +774,7 @@
    "entry": 173.07559,
    "sl": 172.91902284992335,
    "tp": 173.38872430015334,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -837,7 +837,7 @@
    "entry": 173.14631,
    "sl": 173.35197252122566,
    "tp": 172.73498495754868,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11614,16 +11614,16 @@
  },
  "reportDay": "2026-12-17",
  "skipReview": {
-  "n": 532,
-  "wouldLose": 346,
-  "wouldWin": 186
+  "n": 534,
+  "wouldLose": 347,
+  "wouldWin": 187
  },
  "version": 1,
- "lastRun": 1797495720463,
+ "lastRun": 1797496621412,
  "lastBarT": 1797494400000,
- "price": 173.2367,
- "equity": 131620.63315497592,
- "unreal": -44.400000000109685,
+ "price": 173.38137,
+ "equity": 129884.59315497603,
+ "unreal": -1780.4399999999987,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -11714,7 +11714,7 @@
  },
  "learned": {
   "bars": 3563,
-  "events": 1820,
+  "events": 1824,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11741,14 +11741,6 @@
     "avgR": 0.38514052783824754
    },
    {
-    "name": "陰の包み足",
-    "dir": "short",
-    "key": "with|trend",
-    "n": 50,
-    "winRate": 0.44,
-    "avgR": 0.3066522084799207
-   },
-   {
     "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "key": "against|range",
@@ -11765,6 +11757,14 @@
     "avgR": 0.3068706033410077
    },
    {
+    "name": "陰の包み足",
+    "dir": "short",
+    "key": "with|trend",
+    "n": 51,
+    "winRate": 0.43137254901960786,
+    "avgR": 0.2806399389498974
+   },
+   {
     "name": "MACD買いクロス",
     "dir": "long",
     "key": "against|trend",
@@ -11776,9 +11776,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 146,
-    "winRate": 0.3767123287671233,
-    "avgR": 0.1290278150215225
+    "n": 147,
+    "winRate": 0.3741496598639456,
+    "avgR": 0.12121147928973484
    },
    {
     "name": "MACD買いクロス",
@@ -12427,6 +12427,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 116934.19250982565
+  "equity": 115487.49250982574
  }
 }
