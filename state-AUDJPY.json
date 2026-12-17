@@ -860,7 +860,7 @@
    "entry": 103.53042,
    "sl": 103.69291463967004,
    "tp": 103.20543072065996,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -872,7 +872,7 @@
    "entry": 103.53042,
    "sl": 103.69291463967004,
    "tp": 103.20543072065996,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -889,7 +889,7 @@
    "entry": 103.53042,
    "sl": 103.69291463967004,
    "tp": 103.20543072065996,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11428,14 +11428,14 @@
  },
  "reportDay": "2026-12-17",
  "skipReview": {
-  "n": 520,
-  "wouldLose": 332,
+  "n": 522,
+  "wouldLose": 334,
   "wouldWin": 188
  },
  "version": 1,
- "lastRun": 1797466021608,
+ "lastRun": 1797466921467,
  "lastBarT": 1797465600000,
- "price": 103.62671,
+ "price": 103.66011,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11582,10 +11582,10 @@
  },
  "review": {
   "donchian_dn": {
-   "n": 31,
+   "n": 32,
    "wins": 16,
    "recentLosses": 4,
-   "streak": 3,
+   "streak": 4,
    "suspended": true
   },
   "engulf_up": {
