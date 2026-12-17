@@ -739,7 +739,7 @@
    "entry": 173.33077,
    "sl": 173.17250526851834,
    "tp": 173.64729946296333,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11668,14 +11668,14 @@
  },
  "reportDay": "2026-12-17",
  "skipReview": {
-  "n": 540,
-  "wouldLose": 351,
+  "n": 541,
+  "wouldLose": 352,
   "wouldWin": 189
  },
  "version": 1,
- "lastRun": 1797509221049,
+ "lastRun": 1797510120682,
  "lastBarT": 1797508800000,
- "price": 173.33077,
+ "price": 173.16714,
  "equity": 129091.46102525547,
  "unreal": 0,
  "config": {
@@ -11768,7 +11768,7 @@
  },
  "learned": {
   "bars": 3567,
-  "events": 1829,
+  "events": 1830,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11924,18 +11924,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
