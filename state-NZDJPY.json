@@ -476,6 +476,23 @@
  },
  "log": [
   {
+   "t": 1797534000000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 86.35903,
+   "sl": 86.22220604406496,
+   "tp": 86.63267791187009,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797523200000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -10539,7 +10556,7 @@
    ]
   }
  ],
- "lastEvalT": 1797530400000,
+ "lastEvalT": 1797534000000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11222,9 +11239,9 @@
   "wouldWin": 168
  },
  "version": 1,
- "lastRun": 1797537121943,
- "lastBarT": 1797534000000,
- "price": 86.33067,
+ "lastRun": 1797538023808,
+ "lastBarT": 1797537600000,
+ "price": 86.35903,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11316,7 +11333,7 @@
   }
  },
  "learned": {
-  "bars": 3574,
+  "bars": 3575,
   "events": 1927,
   "win": [
    {
@@ -11410,7 +11427,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11444,7 +11472,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100186.5
+  "equity": 100129.77999999998
  },
  "newsfree": {
   "start": 100000,

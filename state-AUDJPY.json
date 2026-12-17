@@ -748,6 +748,39 @@
  },
  "log": [
   {
+   "t": 1797534000000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 104.15378,
+   "sl": 103.98278229425893,
+   "tp": 104.49577541148213,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797534000000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 104.15378,
+   "sl": 103.98278229425893,
+   "tp": 104.49577541148213,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797523200000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -10899,7 +10932,7 @@
    ]
   }
  ],
- "lastEvalT": 1797530400000,
+ "lastEvalT": 1797534000000,
  "adaptive": {
   "start": 100000,
   "balance": 92991.80121988858,
@@ -11514,9 +11547,9 @@
   "wouldWin": 190
  },
  "version": 1,
- "lastRun": 1797537121562,
- "lastBarT": 1797534000000,
- "price": 104.11124,
+ "lastRun": 1797538023263,
+ "lastBarT": 1797537600000,
+ "price": 104.15378,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11608,7 +11641,7 @@
   }
  },
  "learned": {
-  "bars": 3574,
+  "bars": 3575,
   "events": 1933,
   "win": [
    {
@@ -11747,7 +11780,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
