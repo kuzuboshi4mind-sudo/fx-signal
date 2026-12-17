@@ -732,6 +732,37 @@
  },
  "log": [
   {
+   "t": 1797512400000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 172.46778,
+   "sl": 172.67231112051226,
+   "tp": 172.05871775897552,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1797512400000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 172.46778,
+   "sl": 172.67231112051226,
+   "tp": 172.05871775897552,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797508800000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -10714,12 +10745,13 @@
    ]
   }
  ],
- "lastEvalT": 1797508800000,
+ "lastEvalT": 1797512400000,
  "adaptive": {
   "start": 100000,
-  "balance": 118482.4960103425,
+  "balance": 117843.1660103425,
   "startT": 1791953874927,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -10731,10 +10763,12 @@
     "tp": 173.43074746627033,
     "barT": 1797512400000,
     "openT": 1797512821393,
-    "deadline": 1797599221393
-   }
-  ],
-  "trades": [
+    "deadline": 1797599221393,
+    "exit": 172.62266,
+    "closeT": 1797516000000,
+    "reason": "sl",
+    "pnl": -639.3300000000011
+   },
    {
     "key": "ema_cross_dn|short|3|1",
     "dir": "short",
@@ -11725,7 +11759,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 118176.97601034246
+  "equity": 117843.1660103425
  },
  "reportDay": "2026-12-17",
  "skipReview": {
@@ -11734,9 +11768,9 @@
   "wouldWin": 189
  },
  "version": 1,
- "lastRun": 1797515521096,
- "lastBarT": 1797512400000,
- "price": 172.73393,
+ "lastRun": 1797516421196,
+ "lastBarT": 1797516000000,
+ "price": 172.46778,
  "equity": 129091.46102525547,
  "unreal": 0,
  "config": {
@@ -11828,7 +11862,7 @@
   }
  },
  "learned": {
-  "bars": 3568,
+  "bars": 3569,
   "events": 1833,
   "win": [
    {
@@ -11985,7 +12019,25 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

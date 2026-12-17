@@ -668,6 +668,22 @@
  },
  "log": [
   {
+   "t": 1797512400000,
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "entry": 161.31683,
+   "sl": 161.48948470134752,
+   "tp": 160.97152059730496,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797508800000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -10496,12 +10512,12 @@
    ]
   }
  ],
- "lastEvalT": 1797508800000,
+ "lastEvalT": 1797512400000,
  "reportDay": "2026-12-17",
  "version": 1,
- "lastRun": 1797515520586,
- "lastBarT": 1797512400000,
- "price": 161.29172,
+ "lastRun": 1797516420145,
+ "lastBarT": 1797516000000,
+ "price": 161.31683,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10593,7 +10609,7 @@
   }
  },
  "learned": {
-  "bars": 3568,
+  "bars": 3569,
   "events": 1917,
   "win": [
    {
@@ -10716,12 +10732,49 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
   "startT": 1791916832223,
-  "positions": [],
+  "positions": [
+   {
+    "key": "ema_cross_dn|long|3|1",
+    "dir": "long",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)（逆向き）",
+    "units": 4000,
+    "entry": 161.32183,
+    "sl": 161.1491752986525,
+    "tp": 161.83979410404257,
+    "barT": 1797516000000,
+    "openT": 1797516420145,
+    "deadline": 1797602820145
+   },
+   {
+    "key": "ema_cross_dn|long|2|1",
+    "dir": "long",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)（逆向き）",
+    "units": 4000,
+    "entry": 161.32183,
+    "sl": 161.1491752986525,
+    "tp": 161.66713940269506,
+    "barT": 1797516000000,
+    "openT": 1797516420145,
+    "deadline": 1797602820145
+   }
+  ],
   "trades": [
    {
     "key": "ema_cross_dn|long|2|1",
@@ -11730,7 +11783,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 105323.84473407564
+  "equity": 105283.84473407568
  },
  "skipReview": {
   "n": 523,

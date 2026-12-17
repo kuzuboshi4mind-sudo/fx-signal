@@ -476,6 +476,21 @@
  },
  "log": [
   {
+   "t": 1797512400000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 85.85673,
+   "sl": 85.99293912634108,
+   "tp": 85.58431174731781,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797508800000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -10461,7 +10476,7 @@
    ]
   }
  ],
- "lastEvalT": 1797508800000,
+ "lastEvalT": 1797512400000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11144,9 +11159,9 @@
   "wouldWin": 166
  },
  "version": 1,
- "lastRun": 1797515522621,
- "lastBarT": 1797512400000,
- "price": 85.91724,
+ "lastRun": 1797516423166,
+ "lastBarT": 1797516000000,
+ "price": 85.85673,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11238,7 +11253,7 @@
   }
  },
  "learned": {
-  "bars": 3568,
+  "bars": 3569,
   "events": 1923,
   "win": [
    {
@@ -11332,7 +11347,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11366,7 +11390,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 101013.35999999997
+  "equity": 101134.37999999999
  },
  "newsfree": {
   "start": 100000,
