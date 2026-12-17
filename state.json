@@ -787,7 +787,7 @@
    "entry": 162.09322,
    "sl": 161.9517721171661,
    "tp": 162.37611576566783,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -803,7 +803,7 @@
    "entry": 162.09322,
    "sl": 161.9517721171661,
    "tp": 162.37611576566783,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -820,7 +820,7 @@
    "entry": 162.09322,
    "sl": 161.9517721171661,
    "tp": 162.37611576566783,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10436,9 +10436,9 @@
  "lastEvalT": 1797494400000,
  "reportDay": "2026-12-17",
  "version": 1,
- "lastRun": 1797500220572,
+ "lastRun": 1797501120776,
  "lastBarT": 1797498000000,
- "price": 161.97877,
+ "price": 161.93917,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -11670,8 +11670,8 @@
   "equity": 105323.84473407564
  },
  "skipReview": {
-  "n": 517,
-  "wouldLose": 354,
+  "n": 520,
+  "wouldLose": 357,
   "wouldWin": 163
  },
  "latest": {
