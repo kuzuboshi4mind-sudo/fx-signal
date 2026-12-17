@@ -748,6 +748,21 @@
  },
  "log": [
   {
+   "t": 1797523200000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 104.07317,
+   "sl": 103.88906332974352,
+   "tp": 104.44138334051297,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797516000000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -10884,7 +10899,7 @@
    ]
   }
  ],
- "lastEvalT": 1797519600000,
+ "lastEvalT": 1797523200000,
  "adaptive": {
   "start": 100000,
   "balance": 92991.80121988858,
@@ -11499,9 +11514,9 @@
   "wouldWin": 190
  },
  "version": 1,
- "lastRun": 1797526322216,
- "lastBarT": 1797523200000,
- "price": 104.01955,
+ "lastRun": 1797527223107,
+ "lastBarT": 1797526800000,
+ "price": 104.07317,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11593,7 +11608,7 @@
   }
  },
  "learned": {
-  "bars": 3571,
+  "bars": 3572,
   "events": 1933,
   "win": [
    {
@@ -11732,7 +11747,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

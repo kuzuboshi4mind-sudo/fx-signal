@@ -3,7 +3,25 @@
  "startT": 1794521959845,
  "accounts": {
   "normal": {
-   "open": [],
+   "open": [
+    {
+     "symbol": "EUR/JPY",
+     "dir": "long",
+     "name": "MACD買いクロス",
+     "openT": 1797527221427,
+     "entry": 173.24419,
+     "sl": 173.00737433609132,
+     "tp": 173.69982132781735,
+     "riskFrac": 1,
+     "leverage": 3.7,
+     "oanda": {
+      "bid": 173.205,
+      "ask": 173.22,
+      "spread": 1.5,
+      "gap": -2.4
+     }
+    }
+   ],
    "closed": [
     {
      "symbol": "EUR/JPY",
