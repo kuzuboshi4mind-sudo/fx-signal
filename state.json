@@ -10546,9 +10546,9 @@
  "lastEvalT": 1797516000000,
  "reportDay": "2026-12-18",
  "version": 1,
- "lastRun": 1797520020536,
+ "lastRun": 1797520920802,
  "lastBarT": 1797519600000,
- "price": 161.50575,
+ "price": 161.55917,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10763,25 +10763,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI売られすぎ反発",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 105323.84473407564,
@@ -11822,7 +11804,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 106795.20473407564
+  "equity": 107222.56473407555
  },
  "skipReview": {
   "n": 526,
