@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 131665.03315497603,
+  "balance": 129091.46102525547,
   "riskPct": 2,
   "startT": 1791953874927,
-  "pos": {
-   "dir": "short",
-   "pattern": "engulf_dn",
-   "name": "陰の包み足",
-   "units": 12000,
-   "entry": 173.233,
-   "sl": 173.44746434414338,
-   "tp": 172.82207131171327,
-   "barT": 1797433200000,
-   "openT": 1797433620949,
-   "deadline": 1797520020949
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 12000,
+    "entry": 173.233,
+    "sl": 173.44746434414338,
+    "tp": 172.82207131171327,
+    "barT": 1797433200000,
+    "openT": 1797433620949,
+    "deadline": 1797520020949,
+    "exit": 173.44746434414338,
+    "closeT": 1797494400000,
+    "reason": "sl",
+    "pnl": -2573.57212972056
+   },
    {
     "dir": "short",
     "pattern": "ema_cross_dn",
@@ -746,7 +751,7 @@
    "entry": 173.12136,
    "sl": 172.96487407492882,
    "tp": 173.43433185014237,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -758,7 +763,7 @@
    "entry": 173.12136,
    "sl": 172.96487407492882,
    "tp": 173.43433185014237,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -821,7 +826,7 @@
    "entry": 173.02908,
    "sl": 172.8279676588619,
    "tp": 173.43130468227622,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -852,7 +857,7 @@
    "entry": 173.20635,
    "sl": 173.41343117670453,
    "tp": 172.79218764659086,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -867,7 +872,7 @@
    "entry": 173.239,
    "sl": 173.44746434414338,
    "tp": 172.82207131171327,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -879,7 +884,7 @@
    "entry": 173.239,
    "sl": 173.44746434414338,
    "tp": 172.82207131171327,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11614,16 +11619,16 @@
  },
  "reportDay": "2026-12-17",
  "skipReview": {
-  "n": 534,
-  "wouldLose": 347,
-  "wouldWin": 187
+  "n": 538,
+  "wouldLose": 349,
+  "wouldWin": 189
  },
  "version": 1,
- "lastRun": 1797496621412,
+ "lastRun": 1797497521389,
  "lastBarT": 1797494400000,
- "price": 173.38137,
- "equity": 129884.59315497603,
- "unreal": -1780.4399999999987,
+ "price": 173.39263,
+ "equity": 129091.46102525547,
+ "unreal": 0,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -11714,7 +11719,7 @@
  },
  "learned": {
   "bars": 3563,
-  "events": 1824,
+  "events": 1825,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11800,11 +11805,18 @@
  },
  "review": {
   "engulf_dn": {
-   "n": 22,
+   "n": 23,
    "wins": 10,
-   "recentLosses": 3,
-   "streak": 3,
+   "recentLosses": 4,
+   "streak": 4,
    "suspended": true
+  },
+  "macd_up": {
+   "n": 9,
+   "wins": 3,
+   "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
   },
   "engulf_up": {
    "n": 6,
@@ -11818,13 +11830,6 @@
    "wins": 3,
    "recentLosses": 1,
    "streak": 0,
-   "suspended": false
-  },
-  "macd_up": {
-   "n": 8,
-   "wins": 2,
-   "recentLosses": 3,
-   "streak": 2,
    "suspended": false
   },
   "bb_revert_dn": {
@@ -11882,22 +11887,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 116971.19250982573,
+  "balance": 114826.54906839193,
   "riskPct": 2,
   "startT": 1793840366495,
-  "pos": {
-   "dir": "short",
-   "pattern": "engulf_dn",
-   "name": "陰の包み足",
-   "units": 10000,
-   "entry": 173.233,
-   "sl": 173.44746434414338,
-   "tp": 172.82207131171327,
-   "barT": 1797433200000,
-   "openT": 1797433620949,
-   "deadline": 1797520020949
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 10000,
+    "entry": 173.233,
+    "sl": 173.44746434414338,
+    "tp": 172.82207131171327,
+    "barT": 1797433200000,
+    "openT": 1797433620949,
+    "deadline": 1797520020949,
+    "exit": 173.44746434414338,
+    "closeT": 1797494400000,
+    "reason": "sl",
+    "pnl": -2144.6434414338
+   },
    {
     "dir": "short",
     "pattern": "ema_cross_dn",
@@ -12427,6 +12437,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 115487.49250982574
+  "equity": 114826.54906839193
  }
 }
