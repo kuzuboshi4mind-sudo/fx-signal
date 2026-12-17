@@ -910,7 +910,7 @@
    "entry": 205.53476,
    "sl": 205.86235594053855,
    "tp": 204.87956811892295,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -922,7 +922,7 @@
    "entry": 205.53476,
    "sl": 205.86235594053855,
    "tp": 204.87956811892295,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -12147,7 +12147,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 89848.25940689082
+  "equity": 89281.35940689084
  },
  "reportDay": "2026-12-18",
  "skipReview": {
@@ -12156,11 +12156,11 @@
   "wouldWin": 172
  },
  "version": 1,
- "lastRun": 1797521821386,
+ "lastRun": 1797522722056,
  "lastBarT": 1797519600000,
- "price": 205.5671,
- "equity": 84487.24412891455,
- "unreal": 2096.99999999998,
+ "price": 205.85055,
+ "equity": 83069.99412891461,
+ "unreal": 679.7500000000412,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -12337,17 +12337,17 @@
  },
  "review": {
   "donchian_dn": {
-   "n": 2,
+   "n": 3,
    "wins": 0,
-   "recentLosses": 2,
-   "streak": 2,
-   "suspended": false
+   "recentLosses": 3,
+   "streak": 3,
+   "suspended": true
   },
   "engulf_dn": {
-   "n": 25,
+   "n": 26,
    "wins": 10,
    "recentLosses": 3,
-   "streak": 0,
+   "streak": 1,
    "suspended": false
   },
   "donchian_up": {
@@ -13122,6 +13122,6 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 80846.92971339535
+  "equity": 79429.67971339541
  }
 }
