@@ -11206,9 +11206,9 @@
   "wouldWin": 166
  },
  "version": 1,
- "lastRun": 1797523623915,
+ "lastRun": 1797524523287,
  "lastBarT": 1797523200000,
- "price": 86.03733,
+ "price": 86.07333,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11394,26 +11394,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI売られすぎ反発",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11447,7 +11428,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100773.18
+  "equity": 100701.18
  },
  "newsfree": {
   "start": 100000,
