@@ -476,6 +476,21 @@
  },
  "log": [
   {
+   "t": 1797516000000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 85.85469,
+   "sl": 85.9895091887453,
+   "tp": 85.58505162250941,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797512400000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -10476,7 +10491,7 @@
    ]
   }
  ],
- "lastEvalT": 1797512400000,
+ "lastEvalT": 1797516000000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11152,16 +11167,16 @@
   "pickTried": "2026-12-01",
   "equity": 96989.62186522454
  },
- "reportDay": "2026-12-17",
+ "reportDay": "2026-12-18",
  "skipReview": {
   "n": 560,
   "wouldLose": 394,
   "wouldWin": 166
  },
  "version": 1,
- "lastRun": 1797519122541,
- "lastBarT": 1797516000000,
- "price": 85.87708,
+ "lastRun": 1797520024243,
+ "lastBarT": 1797519600000,
+ "price": 85.85469,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11253,7 +11268,7 @@
   }
  },
  "learned": {
-  "bars": 3569,
+  "bars": 3570,
   "events": 1923,
   "win": [
    {
@@ -11347,7 +11362,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11381,7 +11405,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 101093.67999999998
+  "equity": 101138.45999999998
  },
  "newsfree": {
   "start": 100000,
