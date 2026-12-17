@@ -476,6 +476,23 @@
  },
  "log": [
   {
+   "t": 1797537600000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 86.41068,
+   "sl": 86.27794989806031,
+   "tp": 86.67614020387937,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797534000000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -10556,7 +10573,7 @@
    ]
   }
  ],
- "lastEvalT": 1797534000000,
+ "lastEvalT": 1797537600000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11239,9 +11256,9 @@
   "wouldWin": 168
  },
  "version": 1,
- "lastRun": 1797540722366,
- "lastBarT": 1797537600000,
- "price": 86.39519,
+ "lastRun": 1797541622299,
+ "lastBarT": 1797541200000,
+ "price": 86.41068,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11333,7 +11350,7 @@
   }
  },
  "learned": {
-  "bars": 3575,
+  "bars": 3576,
   "events": 1927,
   "win": [
    {
@@ -11427,7 +11444,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11461,7 +11489,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100057.45999999999
+  "equity": 100026.48
  },
  "newsfree": {
   "start": 100000,
