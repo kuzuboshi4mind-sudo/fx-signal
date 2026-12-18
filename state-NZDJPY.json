@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797602400000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 86.38006,
+   "sl": 86.5250643536054,
+   "tp": 86.0900512927892,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797598800000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -532,7 +548,7 @@
    "entry": 86.49624,
    "sl": 86.35598925066307,
    "tp": 86.77674149867386,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -548,7 +564,7 @@
    "entry": 86.49624,
    "sl": 86.35598925066307,
    "tp": 86.77674149867386,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10720,7 +10736,7 @@
    ]
   }
  ],
- "lastEvalT": 1797598800000,
+ "lastEvalT": 1797602400000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11396,16 +11412,16 @@
   "pickTried": "2026-12-01",
   "equity": 96989.62186522454
  },
- "reportDay": "2026-12-18",
+ "reportDay": "2026-12-19",
  "skipReview": {
-  "n": 576,
-  "wouldLose": 407,
+  "n": 578,
+  "wouldLose": 409,
   "wouldWin": 169
  },
  "version": 1,
- "lastRun": 1797605523412,
- "lastBarT": 1797602400000,
- "price": 86.41364,
+ "lastRun": 1797606424252,
+ "lastBarT": 1797606000000,
+ "price": 86.38006,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11497,8 +11513,8 @@
   }
  },
  "learned": {
-  "bars": 3593,
-  "events": 1936,
+  "bars": 3594,
+  "events": 1938,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11599,7 +11615,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11633,7 +11659,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100020.55999999998
+  "equity": 100087.71999999999
  },
  "newsfree": {
   "start": 100000,

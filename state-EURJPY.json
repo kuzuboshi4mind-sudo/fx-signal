@@ -6,7 +6,18 @@
   "balance": 126723.3043861686,
   "riskPct": 2,
   "startT": 1791953874927,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "units": 10000,
+   "entry": 172.59438,
+   "sl": 172.8323432637959,
+   "tp": 172.13645347240816,
+   "barT": 1797606000000,
+   "openT": 1797606421632,
+   "deadline": 1797865621632
+  },
   "trades": [
    {
     "dir": "long",
@@ -747,6 +758,33 @@
   ]
  },
  "log": [
+  {
+   "t": 1797602400000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 172.60038,
+   "sl": 172.8323432637959,
+   "tp": 172.13645347240816,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1797602400000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 172.60038,
+   "sl": 172.8323432637959,
+   "tp": 172.13645347240816,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1797598800000,
    "pattern": "macd_dn",
@@ -11002,7 +11040,7 @@
    ]
   }
  ],
- "lastEvalT": 1797598800000,
+ "lastEvalT": 1797602400000,
  "adaptive": {
   "start": 100000,
   "balance": 116465.55618983727,
@@ -12052,18 +12090,18 @@
   "pickTried": "2026-12-01",
   "equity": 116465.55618983727
  },
- "reportDay": "2026-12-18",
+ "reportDay": "2026-12-19",
  "skipReview": {
   "n": 557,
   "wouldLose": 364,
   "wouldWin": 193
  },
  "version": 1,
- "lastRun": 1797605521641,
- "lastBarT": 1797602400000,
- "price": 172.7135,
- "equity": 126723.3043861686,
- "unreal": 0,
+ "lastRun": 1797606421632,
+ "lastBarT": 1797606000000,
+ "price": 172.60038,
+ "equity": 126663.3043861686,
+ "unreal": -60.000000000002274,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -12153,7 +12191,7 @@
   }
  },
  "learned": {
-  "bars": 3593,
+  "bars": 3594,
   "events": 1850,
   "win": [
    {
@@ -12310,7 +12348,22 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12325,7 +12378,18 @@
   "balance": 112695.20809321376,
   "riskPct": 2,
   "startT": 1793840366495,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "units": 9000,
+   "entry": 172.59438,
+   "sl": 172.8323432637959,
+   "tp": 172.13645347240816,
+   "barT": 1797606000000,
+   "openT": 1797606421632,
+   "deadline": 1797865621632
+  },
   "trades": [
    {
     "dir": "long",
@@ -12888,6 +12952,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 112695.20809321376
+  "equity": 112641.20809321376
  }
 }
