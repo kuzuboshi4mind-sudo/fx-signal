@@ -12113,11 +12113,11 @@
   "wouldWin": 193
  },
  "version": 1,
- "lastRun": 1797610020886,
+ "lastRun": 1797610921027,
  "lastBarT": 1797609600000,
- "price": 172.7,
- "equity": 125667.10438616872,
- "unreal": -1056.1999999998761,
+ "price": 172.64951,
+ "equity": 126172.00438616869,
+ "unreal": -551.2999999999124,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -12364,17 +12364,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12963,6 +12953,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 111744.62809321388
+  "equity": 112199.03809321384
  }
 }
