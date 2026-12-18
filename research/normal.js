@@ -60,6 +60,8 @@ const VARIANTS = {
   ev_sl2: { tp: 4, sl: 2, maxBars: 48, minER: 0, ev: 'skip', gap: true },
   // 2026-12-12：「優位性なし」（学習で勝ちとも負けとも言えない）だけが理由の見送りが、実運用の答え合わせでわずかにプラス → 入れたらどうなるか
   ev_nt: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', gap: true, allowNeutral: true },
+  // 2026-12-18：今の本番の形（発表前後は新規なし＋窓開けを数える）に、保有中に発表が来るなら1時間前に手じまうを加える
+  ev_gflat: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'flat', gap: true },
 };
 const WEEKEND = 24 * 3600e3;
 // 窓開けを数える版：足の始値がすでに損切り・利確を越えていたら始値で約定。wk='flat' なら週末前の最後の足の終値で手じまう
