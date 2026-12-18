@@ -748,6 +748,21 @@
  },
  "log": [
   {
+   "t": 1797584400000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 104.45153,
+   "sl": 104.2847487435391,
+   "tp": 104.78509251292184,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797580800000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -11061,7 +11076,7 @@
    ]
   }
  ],
- "lastEvalT": 1797580800000,
+ "lastEvalT": 1797584400000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -11693,9 +11708,9 @@
   "wouldWin": 192
  },
  "version": 1,
- "lastRun": 1797587521642,
- "lastBarT": 1797584400000,
- "price": 104.40903,
+ "lastRun": 1797588422716,
+ "lastBarT": 1797588000000,
+ "price": 104.45153,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11787,8 +11802,8 @@
   }
  },
  "learned": {
-  "bars": 3588,
-  "events": 1937,
+  "bars": 3589,
+  "events": 1940,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11934,7 +11949,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
