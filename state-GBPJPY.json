@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 79508.37769882446,
+  "balance": 77925.7776988245,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": {
-   "dir": "long",
-   "pattern": "engulf_up",
-   "name": "陽の包み足",
-   "units": 4000,
-   "entry": 206.92761,
-   "sl": 206.57936851551915,
-   "tp": 207.59409296896166,
-   "barT": 1797602400000,
-   "openT": 1797602821633,
-   "deadline": 1797862021633
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "engulf_up",
+    "name": "陽の包み足",
+    "units": 4000,
+    "entry": 206.92761,
+    "sl": 206.57936851551915,
+    "tp": 207.59409296896166,
+    "barT": 1797602400000,
+    "openT": 1797602821633,
+    "deadline": 1797862021633,
+    "exit": 206.53196,
+    "closeT": 1797604621709,
+    "reason": "sl",
+    "pnl": -1582.5999999999567
+   },
    {
     "dir": "short",
     "pattern": "engulf_dn",
@@ -942,7 +947,7 @@
    "entry": 206.91761,
    "sl": 206.57936851551915,
    "tp": 207.59409296896166,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -954,7 +959,7 @@
    "entry": 206.91761,
    "sl": 206.57936851551915,
    "tp": 207.59409296896166,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -966,7 +971,7 @@
    "entry": 206.91761,
    "sl": 206.57936851551915,
    "tp": 207.59409296896166,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12449,16 +12454,16 @@
  },
  "reportDay": "2026-12-18",
  "skipReview": {
-  "n": 514,
-  "wouldLose": 340,
+  "n": 515,
+  "wouldLose": 341,
   "wouldWin": 174
  },
  "version": 1,
- "lastRun": 1797603721820,
+ "lastRun": 1797604621709,
  "lastBarT": 1797602400000,
- "price": 206.84439,
- "equity": 79175.49769882453,
- "unreal": -332.8799999999319,
+ "price": 206.53196,
+ "equity": 77925.7776988245,
+ "unreal": 0,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -12549,7 +12554,7 @@
  },
  "learned": {
   "bars": 3593,
-  "events": 1843,
+  "events": 1846,
   "win": [
    {
     "name": "陰の包み足",
@@ -12558,14 +12563,6 @@
     "n": 46,
     "winRate": 0.4782608695652174,
     "avgR": 0.4229597164269667
-   },
-   {
-    "name": "20本高値ブレイク",
-    "dir": "long",
-    "key": "against|range",
-    "n": 30,
-    "winRate": 0.4666666666666667,
-    "avgR": 0.3774698176015144
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -12584,12 +12581,12 @@
     "avgR": 0.36888690368231086
    },
    {
-    "name": "陽の包み足",
+    "name": "20本高値ブレイク",
     "dir": "long",
     "key": "against|range",
-    "n": 45,
-    "winRate": 0.4222222222222222,
-    "avgR": 0.31423370412853585
+    "n": 31,
+    "winRate": 0.45161290322580644,
+    "avgR": 0.3325584577385579
    },
    {
     "name": "20本安値ブレイク",
@@ -12630,10 +12627,32 @@
     "n": 72,
     "winRate": 0.3888888888888889,
     "avgR": 0.18778026996891284
+   },
+   {
+    "name": "デッドクロス(EMA20/50)",
+    "dir": "short",
+    "key": "*",
+    "n": 37,
+    "winRate": 0.40540540540540543,
+    "avgR": 0.19314404186135223
    }
   ]
  },
  "review": {
+  "donchian_up": {
+   "n": 8,
+   "wins": 3,
+   "recentLosses": 4,
+   "streak": 4,
+   "suspended": true
+  },
+  "engulf_up": {
+   "n": 16,
+   "wins": 6,
+   "recentLosses": 3,
+   "streak": 1,
+   "suspended": false
+  },
   "engulf_dn": {
    "n": 27,
    "wins": 10,
@@ -12646,13 +12665,6 @@
    "wins": 0,
    "recentLosses": 4,
    "streak": 4,
-   "suspended": true
-  },
-  "donchian_up": {
-   "n": 7,
-   "wins": 3,
-   "recentLosses": 3,
-   "streak": 3,
    "suspended": true
   },
   "rsi_rebound": {
@@ -12679,13 +12691,6 @@
   "rsi_fall": {
    "n": 8,
    "wins": 4,
-   "recentLosses": 3,
-   "streak": 0,
-   "suspended": false
-  },
-  "engulf_up": {
-   "n": 15,
-   "wins": 6,
    "recentLosses": 3,
    "streak": 0,
    "suspended": false
@@ -13436,7 +13441,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 78012.52810553892,
+  "equity": 76762.8081055389,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
