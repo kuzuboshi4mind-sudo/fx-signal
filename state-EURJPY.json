@@ -789,7 +789,7 @@
    "entry": 173.1715,
    "sl": 173.37176433811996,
    "tp": 172.77097132376014,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11949,18 +11949,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 116905.3845180255
+  "equity": 116851.20451802554
  },
  "reportDay": "2026-12-18",
  "skipReview": {
-  "n": 551,
+  "n": 552,
   "wouldLose": 360,
-  "wouldWin": 191
+  "wouldWin": 192
  },
  "version": 1,
- "lastRun": 1797568621315,
+ "lastRun": 1797569521521,
  "lastBarT": 1797566400000,
- "price": 172.8032,
+ "price": 172.78514,
  "equity": 126723.3043861686,
  "unreal": 0,
  "config": {
@@ -12053,7 +12053,7 @@
  },
  "learned": {
   "bars": 3583,
-  "events": 1844,
+  "events": 1845,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -12115,9 +12115,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 148,
-    "winRate": 0.3783783783783784,
-    "avgR": 0.13380876017140028
+    "n": 149,
+    "winRate": 0.3825503355704698,
+    "avgR": 0.14623299533260295
    },
    {
     "name": "ボリバン下抜けブレイク",
