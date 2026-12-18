@@ -12382,7 +12382,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88639.13940689084
+  "equity": 88553.01940689085
  },
  "reportDay": "2026-12-18",
  "skipReview": {
@@ -12391,11 +12391,11 @@
   "wouldWin": 172
  },
  "version": 1,
- "lastRun": 1797595621300,
+ "lastRun": 1797596521506,
  "lastBarT": 1797595200000,
- "price": 206.62834,
- "equity": 79973.28252105809,
- "unreal": -855.3600000000188,
+ "price": 206.6714,
+ "equity": 79801.0425210581,
+ "unreal": -1027.6000000000067,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -12642,14 +12642,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13380,7 +13373,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 77148.32810553894,
+  "equity": 77320.56810553893,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
