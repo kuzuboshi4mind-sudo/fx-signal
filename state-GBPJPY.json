@@ -919,6 +919,22 @@
  },
  "log": [
   {
+   "t": 1797566400000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 206.02737,
+   "sl": 206.37545959227805,
+   "tp": 205.33119081544388,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797562800000,
    "pattern": "pullback_dn",
    "name": "下降トレンドの戻り",
@@ -10686,7 +10702,7 @@
    ]
   }
  ],
- "lastEvalT": 1797562800000,
+ "lastEvalT": 1797566400000,
  "adaptive": {
   "start": 100000,
   "balance": 89066.81940689085,
@@ -12322,7 +12338,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 89901.75940689087
+  "equity": 89841.07940689087
  },
  "reportDay": "2026-12-18",
  "skipReview": {
@@ -12331,11 +12347,11 @@
   "wouldWin": 172
  },
  "version": 1,
- "lastRun": 1797569522064,
- "lastBarT": 1797566400000,
- "price": 205.99703,
- "equity": 82498.52252105814,
- "unreal": 1669.8800000000347,
+ "lastRun": 1797570421998,
+ "lastBarT": 1797570000000,
+ "price": 206.02737,
+ "equity": 82377.16252105816,
+ "unreal": 1548.5200000000532,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -12425,7 +12441,7 @@
   }
  },
  "learned": {
-  "bars": 3583,
+  "bars": 3584,
   "events": 1838,
   "win": [
    {
@@ -12582,7 +12598,17 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
