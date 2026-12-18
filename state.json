@@ -10595,9 +10595,9 @@
  "lastEvalT": 1797570000000,
  "reportDay": "2026-12-18",
  "version": 1,
- "lastRun": 1797574020745,
+ "lastRun": 1797574920483,
  "lastBarT": 1797573600000,
- "price": 160.84575,
+ "price": 160.81136,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10804,26 +10804,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106014.4635394658,
