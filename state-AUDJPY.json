@@ -755,7 +755,7 @@
    "entry": 104.26489,
    "sl": 104.10602525711217,
    "tp": 104.58261948577564,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -771,7 +771,7 @@
    "entry": 104.26489,
    "sl": 104.10602525711217,
    "tp": 104.58261948577564,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11632,18 +11632,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 92973.80121988858
+  "equity": 92792.9612198886
  },
  "reportDay": "2026-12-18",
  "skipReview": {
-  "n": 528,
-  "wouldLose": 338,
+  "n": 530,
+  "wouldLose": 340,
   "wouldWin": 190
  },
  "version": 1,
- "lastRun": 1797563222135,
+ "lastRun": 1797564122310,
  "lastBarT": 1797562800000,
- "price": 104.26489,
+ "price": 104.20461,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11736,7 +11736,7 @@
  },
  "learned": {
   "bars": 3582,
-  "events": 1933,
+  "events": 1935,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11874,25 +11874,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ゴールデンクロス(EMA20/50)",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
