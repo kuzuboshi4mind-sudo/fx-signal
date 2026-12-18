@@ -679,6 +679,23 @@
  },
  "log": [
   {
+   "t": 1797580800000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 161.40112,
+   "sl": 161.1844152381889,
+   "tp": 161.8345295236222,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797573600000,
    "pattern": "bb_revert_up",
    "name": "ボリバン下限から回帰",
@@ -10631,14 +10648,14 @@
    ]
   }
  ],
- "lastEvalT": 1797577200000,
+ "lastEvalT": 1797580800000,
  "reportDay": "2026-12-18",
  "version": 1,
- "lastRun": 1797583920572,
- "lastBarT": 1797580800000,
- "price": 161.35288,
- "equity": 94308.78960670612,
- "unreal": 1998.640000000023,
+ "lastRun": 1797584820934,
+ "lastBarT": 1797584400000,
+ "price": 161.40112,
+ "equity": 94694.70960670606,
+ "unreal": 2384.559999999965,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -10728,7 +10745,7 @@
   }
  },
  "learned": {
-  "bars": 3587,
+  "bars": 3588,
   "events": 1923,
   "win": [
    {
@@ -10843,7 +10860,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106014.4635394658,
@@ -12535,6 +12563,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 95198.87757331508
+  "equity": 95584.79757331502
  }
 }
