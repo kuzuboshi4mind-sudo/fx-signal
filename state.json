@@ -692,7 +692,7 @@
    "entry": 161.50575,
    "sl": 161.32414277732016,
    "tp": 161.8689644453597,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -708,7 +708,7 @@
    "entry": 161.50575,
    "sl": 161.32414277732016,
    "tp": 161.8689644453597,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10560,12 +10560,12 @@
    ]
   }
  ],
- "lastEvalT": 1797548400000,
+ "lastEvalT": 1797552000000,
  "reportDay": "2026-12-18",
  "version": 1,
- "lastRun": 1797555120633,
- "lastBarT": 1797552000000,
- "price": 161.50426,
+ "lastRun": 1797556020115,
+ "lastBarT": 1797555600000,
+ "price": 161.32178,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10657,7 +10657,7 @@
   }
  },
  "learned": {
-  "bars": 3579,
+  "bars": 3580,
   "events": 1918,
   "win": [
    {
@@ -11825,11 +11825,11 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 107434.80234485577
+  "equity": 106704.88234485577
  },
  "skipReview": {
-  "n": 526,
-  "wouldLose": 361,
+  "n": 528,
+  "wouldLose": 363,
   "wouldWin": 165
  },
  "latest": {
