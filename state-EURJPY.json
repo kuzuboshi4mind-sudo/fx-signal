@@ -11965,7 +11965,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 117000.1845180255
+  "equity": 116865.69451802553
  },
  "reportDay": "2026-12-18",
  "skipReview": {
@@ -11974,9 +11974,9 @@
   "wouldWin": 192
  },
  "version": 1,
- "lastRun": 1797570421495,
+ "lastRun": 1797571320686,
  "lastBarT": 1797570000000,
- "price": 172.8348,
+ "price": 172.78997,
  "equity": 126723.3043861686,
  "unreal": 0,
  "config": {
@@ -12225,17 +12225,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
