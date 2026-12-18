@@ -10890,9 +10890,10 @@
  "lastEvalT": 1797555600000,
  "adaptive": {
   "start": 100000,
-  "balance": 117843.1660103425,
+  "balance": 117154.02451802547,
   "startT": 1791953874927,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -10904,10 +10905,12 @@
     "tp": 173.76452149231702,
     "barT": 1797530400000,
     "openT": 1797530820871,
-    "deadline": 1797617220871
-   }
-  ],
-  "trades": [
+    "deadline": 1797617220871,
+    "exit": 172.84566616922766,
+    "closeT": 1797559200000,
+    "reason": "sl",
+    "pnl": -689.1414923170203
+   },
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -11915,7 +11918,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 117703.60601034254
+  "equity": 117154.02451802547
  },
  "reportDay": "2026-12-18",
  "skipReview": {
@@ -11924,9 +11927,9 @@
   "wouldWin": 191
  },
  "version": 1,
- "lastRun": 1797561420944,
+ "lastRun": 1797562320912,
  "lastBarT": 1797559200000,
- "price": 173.02886,
+ "price": 172.88275,
  "equity": 126723.3043861686,
  "unreal": 0,
  "config": {
@@ -12019,7 +12022,7 @@
  },
  "learned": {
   "bars": 3581,
-  "events": 1843,
+  "events": 1844,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -12073,9 +12076,9 @@
     "name": "MACD買いクロス",
     "dir": "long",
     "key": "against|trend",
-    "n": 53,
-    "winRate": 0.39622641509433965,
-    "avgR": 0.2751831138412238
+    "n": 54,
+    "winRate": 0.3888888888888889,
+    "avgR": 0.2513279194220774
    },
    {
     "name": "陰の包み足",
