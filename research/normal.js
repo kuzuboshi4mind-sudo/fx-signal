@@ -62,6 +62,11 @@ const VARIANTS = {
   ev_nt: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', gap: true, allowNeutral: true },
   // 2026-12-18：今の本番の形（発表前後は新規なし＋窓開けを数える）に、保有中に発表が来るなら1時間前に手じまうを加える
   ev_gflat: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'flat', gap: true },
+  // 2026-12-19：損切りのあと h 時間は新規を入れない（opp=true なら、負けた向きと逆向きだけ止める＝もみ合いの往復びんたを避ける）
+  ev_cool12: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', gap: true, cool: { h: 12 } },
+  ev_cool24: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', gap: true, cool: { h: 24 } },
+  ev_copp24: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', gap: true, cool: { h: 24, opp: true } },
+  ev_csame24: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', gap: true, cool: { h: 24, same: true } },
 };
 const WEEKEND = 24 * 3600e3;
 // 窓開けを数える版：足の始値がすでに損切り・利確を越えていたら始値で約定。wk='flat' なら週末前の最後の足の終値で手じまう
@@ -96,7 +101,7 @@ function run(c, symbol) {
   const res = {};
   for (const [vk, v] of Object.entries(VARIANTS).filter(([k]) => !process.env.ONLY || process.env.ONLY.split(',').includes(k))) {
     const o = { symbol, tpAtr: v.tp, slAtr: v.sl, maxBars: v.maxBars, spreadPips: SPREADS[symbol] ?? 1, minSamples: 15 };
-    const tr = []; let busy = -1;
+    const tr = []; let busy = -1, lastLoss = null;
     for (let mStart = start; mStart < lastT; mStart += MONTH) {
       const i0 = c.findIndex(b => b.t >= mStart); if (i0 < 0) break;
       const model = E.learn(c.slice(Math.max(0, i0 - 5000), i0), o);
@@ -111,6 +116,7 @@ function run(c, symbol) {
           if (!best || st.all.shrunkR > best.st.all.shrunkR) best = { p, st };
         }
         if (!best) continue;
+        if (v.cool && lastLoss && c[i].t - lastLoss.t < v.cool.h * 3600e3 && (!v.cool.opp || best.p.dir !== lastLoss.dir) && (!v.cool.same || best.p.dir === lastLoss.dir)) continue;
         if (v.rn && nearRound(c[i].c, best.p.dir, v.rn)) continue;
         if (v.ev && EV.nearEvent(events, c[i + 1] ? c[i + 1].t : c[i].t)) continue;
         if (v.wk && c[i + 1] && friLate(c[i + 1].t)) continue;
@@ -120,6 +126,7 @@ function run(c, symbol) {
         const r = v.gap ? simulateGap(c, d, i, best.p.dir, oo, v.wk === 'flat') : E.simulate(c, d, i, best.p.dir, oo);
         if (!r) continue;
         tr.push({ t: c[i].t, r: r.r, dir: best.p.dir, wkGap: r.r < -1.05 }); busy = i + r.bars;
+        if (r.r < 0) lastLoss = { t: c[Math.min(c.length - 1, i + r.bars)].t, dir: best.p.dir };
       }
     }
     const rounds = [3, 2, 1].map(k => tr.filter(x => x.t >= lastT - k * YEAR && x.t < lastT - (k - 1) * YEAR).reduce((a, x) => a + x.r, 0));
