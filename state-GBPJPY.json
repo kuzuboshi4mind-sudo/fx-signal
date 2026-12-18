@@ -919,6 +919,22 @@
  },
  "log": [
   {
+   "t": 1797573600000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 206.39339,
+   "sl": 206.0346948413521,
+   "tp": 207.11078031729585,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797566400000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -926,7 +942,7 @@
    "entry": 206.02737,
    "sl": 206.37545959227805,
    "tp": 205.33119081544388,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -942,7 +958,7 @@
    "entry": 206.12608,
    "sl": 206.4831680224533,
    "tp": 205.4119039550934,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10702,7 +10718,7 @@
    ]
   }
  ],
- "lastEvalT": 1797570000000,
+ "lastEvalT": 1797573600000,
  "adaptive": {
   "start": 100000,
   "balance": 89066.81940689085,
@@ -12338,20 +12354,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 89317.07940689087
+  "equity": 89109.03940689084
  },
  "reportDay": "2026-12-18",
  "skipReview": {
-  "n": 507,
-  "wouldLose": 335,
+  "n": 509,
+  "wouldLose": 337,
   "wouldWin": 172
  },
  "version": 1,
- "lastRun": 1797576721476,
- "lastBarT": 1797573600000,
- "price": 206.28937,
- "equity": 81329.16252105816,
- "unreal": 500.52000000005137,
+ "lastRun": 1797577621654,
+ "lastBarT": 1797577200000,
+ "price": 206.39339,
+ "equity": 80913.08252105808,
+ "unreal": 84.43999999997231,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -12441,8 +12457,8 @@
   }
  },
  "learned": {
-  "bars": 3585,
-  "events": 1838,
+  "bars": 3586,
+  "events": 1839,
   "win": [
    {
     "name": "陰の包み足",
@@ -12598,7 +12614,17 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
