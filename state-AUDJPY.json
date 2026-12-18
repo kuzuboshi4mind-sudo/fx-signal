@@ -759,6 +759,35 @@
  },
  "log": [
   {
+   "t": 1797609600000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 104.68532,
+   "sl": 104.52556088355797,
+   "tp": 105.00483823288407,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
+   "t": 1797609600000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 104.68532,
+   "sl": 104.52556088355797,
+   "tp": 105.00483823288407,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797598800000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -11123,7 +11152,7 @@
    ]
   }
  ],
- "lastEvalT": 1797606000000,
+ "lastEvalT": 1797609600000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -11755,11 +11784,11 @@
   "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1797612721726,
- "lastBarT": 1797609600000,
- "price": 104.66379,
- "equity": 122114.33172442333,
- "unreal": 2107.000000000113,
+ "lastRun": 1797613621607,
+ "lastBarT": 1797613200000,
+ "price": 104.68532,
+ "equity": 122415.7517244233,
+ "unreal": 2408.420000000092,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -11849,8 +11878,8 @@
   }
  },
  "learned": {
-  "bars": 3595,
-  "events": 1943,
+  "bars": 3596,
+  "events": 1944,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11996,7 +12025,24 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12409,6 +12455,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 129862.3781020137
+  "equity": 130185.32810201368
  }
 }
