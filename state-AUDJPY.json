@@ -11784,11 +11784,11 @@
   "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1797613621607,
+ "lastRun": 1797614521207,
  "lastBarT": 1797613200000,
- "price": 104.68532,
- "equity": 122415.7517244233,
- "unreal": 2408.420000000092,
+ "price": 104.6623,
+ "equity": 122093.47172442327,
+ "unreal": 2086.140000000057,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -12025,24 +12025,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12455,6 +12438,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 130185.32810201368
+  "equity": 129840.02810201365
  }
 }
