@@ -476,6 +476,55 @@
  },
  "log": [
   {
+   "t": 1797598800000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 86.55124,
+   "sl": 86.41320761919418,
+   "tp": 86.82730476161164,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797598800000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 86.55124,
+   "sl": 86.41320761919418,
+   "tp": 86.82730476161164,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797598800000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 86.55124,
+   "sl": 86.41320761919418,
+   "tp": 86.82730476161164,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797591600000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -10671,7 +10720,7 @@
    ]
   }
  ],
- "lastEvalT": 1797595200000,
+ "lastEvalT": 1797598800000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11354,9 +11403,9 @@
   "wouldWin": 169
  },
  "version": 1,
- "lastRun": 1797601922726,
- "lastBarT": 1797598800000,
- "price": 86.54809,
+ "lastRun": 1797602823494,
+ "lastBarT": 1797602400000,
+ "price": 86.55124,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11448,7 +11497,7 @@
   }
  },
  "learned": {
-  "bars": 3592,
+  "bars": 3593,
   "events": 1933,
   "win": [
    {
@@ -11550,7 +11599,36 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11584,7 +11662,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99751.65999999999
+  "equity": 99745.35999999997
  },
  "newsfree": {
   "start": 100000,

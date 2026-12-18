@@ -684,6 +684,22 @@
  },
  "log": [
   {
+   "t": 1797598800000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 161.68247,
+   "sl": 161.4864941777475,
+   "tp": 162.07442164450498,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797580800000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -10653,12 +10669,12 @@
    ]
   }
  ],
- "lastEvalT": 1797595200000,
+ "lastEvalT": 1797598800000,
  "reportDay": "2026-12-18",
  "version": 1,
- "lastRun": 1797601920546,
- "lastBarT": 1797598800000,
- "price": 161.66702,
+ "lastRun": 1797602820635,
+ "lastBarT": 1797602400000,
+ "price": 161.68247,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -10750,7 +10766,7 @@
   }
  },
  "learned": {
-  "bars": 3592,
+  "bars": 3593,
   "events": 1925,
   "win": [
    {
@@ -10865,7 +10881,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106014.4635394658,

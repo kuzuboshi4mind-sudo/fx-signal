@@ -6,7 +6,18 @@
   "balance": 79508.37769882446,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "units": 4000,
+   "entry": 206.92761,
+   "sl": 206.57936851551915,
+   "tp": 207.59409296896166,
+   "barT": 1797602400000,
+   "openT": 1797602821633,
+   "deadline": 1797862021633
+  },
   "trades": [
    {
     "dir": "short",
@@ -923,6 +934,46 @@
   ]
  },
  "log": [
+  {
+   "t": 1797598800000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 206.91761,
+   "sl": 206.57936851551915,
+   "tp": 207.59409296896166,
+   "status": "open",
+   "shadow": true,
+   "skipped": false
+  },
+  {
+   "t": 1797598800000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 206.91761,
+   "sl": 206.57936851551915,
+   "tp": 207.59409296896166,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
+   "t": 1797598800000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 206.91761,
+   "sl": 206.57936851551915,
+   "tp": 207.59409296896166,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
   {
    "t": 1797591600000,
    "pattern": "engulf_up",
@@ -10751,7 +10802,7 @@
    ]
   }
  ],
- "lastEvalT": 1797595200000,
+ "lastEvalT": 1797598800000,
  "adaptive": {
   "start": 100000,
   "balance": 88426.686995774,
@@ -12403,11 +12454,11 @@
   "wouldWin": 174
  },
  "version": 1,
- "lastRun": 1797601921627,
- "lastBarT": 1797598800000,
- "price": 206.93876,
- "equity": 79508.37769882446,
- "unreal": 0,
+ "lastRun": 1797602821633,
+ "lastBarT": 1797602400000,
+ "price": 206.91761,
+ "equity": 79468.37769882451,
+ "unreal": -39.99999999996362,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -12497,7 +12548,7 @@
   }
  },
  "learned": {
-  "bars": 3592,
+  "bars": 3593,
   "events": 1843,
   "win": [
    {
@@ -12654,7 +12705,31 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13385,7 +13460,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 78390.00810553892,
+  "equity": 78305.4081055389,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"

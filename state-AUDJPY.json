@@ -6,7 +6,18 @@
   "balance": 120007.33172442322,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "units": 14000,
+   "entry": 104.51329,
+   "sl": 104.3493164836063,
+   "tp": 104.82323703278738,
+   "barT": 1797602400000,
+   "openT": 1797602822548,
+   "deadline": 1797862022548
+  },
   "trades": [
    {
     "dir": "short",
@@ -747,6 +758,30 @@
   ]
  },
  "log": [
+  {
+   "t": 1797598800000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 104.50729,
+   "sl": 104.3493164836063,
+   "tp": 104.82323703278738,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
+   "t": 1797598800000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 104.50729,
+   "sl": 104.3493164836063,
+   "tp": 104.82323703278738,
+   "status": "open",
+   "shadow": true,
+   "skipped": false
+  },
   {
    "t": 1797591600000,
    "pattern": "engulf_up",
@@ -11088,7 +11123,7 @@
    ]
   }
  ],
- "lastEvalT": 1797595200000,
+ "lastEvalT": 1797598800000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -11720,11 +11755,11 @@
   "wouldWin": 195
  },
  "version": 1,
- "lastRun": 1797601922245,
- "lastBarT": 1797598800000,
- "price": 104.46259,
- "equity": 120007.33172442322,
- "unreal": 0,
+ "lastRun": 1797602822548,
+ "lastBarT": 1797602400000,
+ "price": 104.50729,
+ "equity": 119923.33172442322,
+ "unreal": -84.00000000000318,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -11814,7 +11849,7 @@
   }
  },
  "learned": {
-  "bars": 3592,
+  "bars": 3593,
   "events": 1941,
   "win": [
    {
@@ -11961,7 +11996,22 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11976,7 +12026,18 @@
   "balance": 127604.87810201358,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "units": 15000,
+   "entry": 104.51329,
+   "sl": 104.3493164836063,
+   "tp": 104.82323703278738,
+   "barT": 1797602400000,
+   "openT": 1797602822548,
+   "deadline": 1797862022548
+  },
   "trades": [
    {
     "dir": "short",
@@ -12363,6 +12424,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 127604.87810201358
+  "equity": 127514.87810201358
  }
 }
