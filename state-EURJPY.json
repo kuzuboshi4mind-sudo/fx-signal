@@ -12097,11 +12097,11 @@
   "wouldWin": 193
  },
  "version": 1,
- "lastRun": 1797606421632,
+ "lastRun": 1797607321267,
  "lastBarT": 1797606000000,
- "price": 172.60038,
- "equity": 126663.3043861686,
- "unreal": -60.000000000002274,
+ "price": 172.75128,
+ "equity": 125154.30438616853,
+ "unreal": -1569.0000000000737,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -12348,22 +12348,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12952,6 +12937,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 112641.20809321376
+  "equity": 111283.1080932137
  }
 }
