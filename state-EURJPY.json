@@ -748,6 +748,23 @@
  },
  "log": [
   {
+   "t": 1797595200000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 172.8561,
+   "sl": 173.08773135919526,
+   "tp": 172.39283728160947,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797588000000,
    "pattern": "pullback_dn",
    "name": "下降トレンドの戻り",
@@ -772,7 +789,7 @@
    "entry": 173.1319,
    "sl": 172.886327642407,
    "tp": 173.62304471518598,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10969,7 +10986,7 @@
    ]
   }
  ],
- "lastEvalT": 1797591600000,
+ "lastEvalT": 1797595200000,
  "adaptive": {
   "start": 100000,
   "balance": 117154.02451802547,
@@ -12014,18 +12031,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 117345.99451802553
+  "equity": 117064.08451802548
  },
  "reportDay": "2026-12-18",
  "skipReview": {
-  "n": 556,
-  "wouldLose": 363,
+  "n": 557,
+  "wouldLose": 364,
   "wouldWin": 193
  },
  "version": 1,
- "lastRun": 1797598321592,
- "lastBarT": 1797595200000,
- "price": 172.95007,
+ "lastRun": 1797599221439,
+ "lastBarT": 1797598800000,
+ "price": 172.8561,
  "equity": 126723.3043861686,
  "unreal": 0,
  "config": {
@@ -12117,7 +12134,7 @@
   }
  },
  "learned": {
-  "bars": 3591,
+  "bars": 3592,
   "events": 1850,
   "win": [
    {
@@ -12274,7 +12291,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
