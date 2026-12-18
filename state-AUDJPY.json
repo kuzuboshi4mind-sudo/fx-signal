@@ -748,6 +748,37 @@
  },
  "log": [
   {
+   "t": 1797559200000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 104.26489,
+   "sl": 104.10602525711217,
+   "tp": 104.58261948577564,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797559200000,
+   "pattern": "ema_cross_up",
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "entry": 104.26489,
+   "sl": 104.10602525711217,
+   "tp": 104.58261948577564,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797552000000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -10981,12 +11012,26 @@
    ]
   }
  ],
- "lastEvalT": 1797555600000,
+ "lastEvalT": 1797559200000,
  "adaptive": {
   "start": 100000,
   "balance": 92991.80121988858,
   "startT": 1791967922952,
-  "positions": [],
+  "positions": [
+   {
+    "key": "ema_cross_up|long|3|1",
+    "dir": "long",
+    "pattern": "ema_cross_up",
+    "name": "ゴールデンクロス(EMA20/50)",
+    "units": 3000,
+    "entry": 104.27089,
+    "sl": 104.11202525711217,
+    "tp": 104.74748422866347,
+    "barT": 1797562800000,
+    "openT": 1797563222135,
+    "deadline": 1797822422135
+   }
+  ],
   "trades": [
    {
     "key": "ema_cross_dn|short|3|1",
@@ -11587,7 +11632,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 92991.80121988858
+  "equity": 92973.80121988858
  },
  "reportDay": "2026-12-18",
  "skipReview": {
@@ -11596,9 +11641,9 @@
   "wouldWin": 190
  },
  "version": 1,
- "lastRun": 1797562322233,
- "lastBarT": 1797559200000,
- "price": 104.11339,
+ "lastRun": 1797563222135,
+ "lastBarT": 1797562800000,
+ "price": 104.26489,
  "equity": 120007.33172442322,
  "unreal": 0,
  "config": {
@@ -11690,7 +11735,7 @@
   }
  },
  "learned": {
-  "bars": 3581,
+  "bars": 3582,
   "events": 1933,
   "win": [
    {
@@ -11829,7 +11874,25 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
