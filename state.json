@@ -10634,11 +10634,11 @@
  "lastEvalT": 1797573600000,
  "reportDay": "2026-12-18",
  "version": 1,
- "lastRun": 1797577620126,
+ "lastRun": 1797578521020,
  "lastBarT": 1797577200000,
- "price": 161.09805,
- "equity": 92270.14960670614,
- "unreal": -39.99999999996362,
+ "price": 161.21441,
+ "equity": 93201.02960670603,
+ "unreal": 890.8799999999246,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -10843,23 +10843,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI売られすぎ反発",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106014.4635394658,
@@ -12551,6 +12535,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 93160.2375733151
+  "equity": 94091.11757331499
  }
 }
