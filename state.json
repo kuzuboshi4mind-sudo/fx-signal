@@ -10563,9 +10563,9 @@
  "lastEvalT": 1797555600000,
  "reportDay": "2026-12-18",
  "version": 1,
- "lastRun": 1797559620115,
+ "lastRun": 1797560520569,
  "lastBarT": 1797559200000,
- "price": 161.20172,
+ "price": 161.13067,
  "equity": 92310.1496067061,
  "unreal": 0,
  "config": {
@@ -10658,7 +10658,7 @@
  },
  "learned": {
   "bars": 3581,
-  "events": 1920,
+  "events": 1921,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -10783,9 +10783,10 @@
  "lastSignals": [],
  "adaptive": {
   "start": 100000,
-  "balance": 106705.08234485584,
+  "balance": 106014.4635394658,
   "startT": 1791916832223,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "ema_cross_dn|long|3|1",
     "dir": "long",
@@ -10797,10 +10798,12 @@
     "tp": 161.83979410404257,
     "barT": 1797516000000,
     "openT": 1797516420145,
-    "deadline": 1797602820145
-   }
-  ],
-  "trades": [
+    "deadline": 1797602820145,
+    "exit": 161.1491752986525,
+    "closeT": 1797559200000,
+    "reason": "sl",
+    "pnl": -690.618805390045
+   },
    {
     "key": "ema_cross_dn|long|2|1",
     "dir": "long",
@@ -11825,7 +11828,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 106224.64234485579
+  "equity": 106014.4635394658
  },
  "skipReview": {
   "n": 529,
