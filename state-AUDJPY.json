@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 120007.33172442322,
+  "balance": 117711.70249491147,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": {
-   "dir": "long",
-   "pattern": "donchian_up",
-   "name": "20本高値ブレイク",
-   "units": 14000,
-   "entry": 104.51329,
-   "sl": 104.3493164836063,
-   "tp": 104.82323703278738,
-   "barT": 1797602400000,
-   "openT": 1797602822548,
-   "deadline": 1797862022548
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "donchian_up",
+    "name": "20本高値ブレイク",
+    "units": 14000,
+    "entry": 104.51329,
+    "sl": 104.3493164836063,
+    "tp": 104.82323703278738,
+    "barT": 1797602400000,
+    "openT": 1797602822548,
+    "deadline": 1797862022548,
+    "exit": 104.3493164836063,
+    "closeT": 1797804000000,
+    "reason": "sl",
+    "pnl": -2295.6292295117464
+   },
    {
     "dir": "short",
     "pattern": "donchian_dn",
@@ -766,7 +771,7 @@
    "entry": 104.42446,
    "sl": 104.56170282416015,
    "tp": 104.14997435167967,
-   "status": "open",
+   "status": "expired",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11815,11 +11820,11 @@
   "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1797804421679,
+ "lastRun": 1797805322361,
  "lastBarT": 1797804000000,
- "price": 104.42446,
- "equity": 118763.71172442319,
- "unreal": -1243.6200000000213,
+ "price": 104.44538,
+ "equity": 117711.70249491147,
+ "unreal": 0,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -11910,7 +11915,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1921,
+  "events": 1924,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -11940,9 +11945,9 @@
     "name": "陽の包み足",
     "dir": "long",
     "key": "against|trend",
-    "n": 50,
-    "winRate": 0.38,
-    "avgR": 0.20086079782796254
+    "n": 51,
+    "winRate": 0.37254901960784315,
+    "avgR": 0.176956501355283
    },
    {
     "name": "20本安値ブレイク",
@@ -12056,16 +12061,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12077,22 +12073,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 127604.87810201358,
+  "balance": 125145.27535610813,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": {
-   "dir": "long",
-   "pattern": "donchian_up",
-   "name": "20本高値ブレイク",
-   "units": 15000,
-   "entry": 104.51329,
-   "sl": 104.3493164836063,
-   "tp": 104.82323703278738,
-   "barT": 1797602400000,
-   "openT": 1797602822548,
-   "deadline": 1797862022548
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "donchian_up",
+    "name": "20本高値ブレイク",
+    "units": 15000,
+    "entry": 104.51329,
+    "sl": 104.3493164836063,
+    "tp": 104.82323703278738,
+    "barT": 1797602400000,
+    "openT": 1797602822548,
+    "deadline": 1797862022548,
+    "exit": 104.3493164836063,
+    "closeT": 1797804000000,
+    "reason": "sl",
+    "pnl": -2459.6027459054426
+   },
    {
     "dir": "short",
     "pattern": "donchian_dn",
@@ -12478,6 +12479,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 126272.42810201355
+  "equity": 125145.27535610813
  }
 }
