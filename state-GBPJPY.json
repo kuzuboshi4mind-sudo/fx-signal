@@ -12507,9 +12507,9 @@
   "wouldWin": 174
  },
  "version": 1,
- "lastRun": 1797808021569,
+ "lastRun": 1797808921400,
  "lastBarT": 1797807600000,
- "price": 206.58133,
+ "price": 206.60818,
  "equity": 77925.7776988245,
  "unreal": 0,
  "config": {
@@ -12758,17 +12758,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "下降トレンドの戻り",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12820,7 +12810,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98648.67425020285
+  "equity": 98675.52425020284
  },
  "newsfree": {
   "start": 100000,
@@ -13513,7 +13503,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 76960.28810553894,
+  "equity": 77067.68810553892,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
