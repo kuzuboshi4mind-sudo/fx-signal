@@ -483,7 +483,7 @@
    "entry": 86.83957,
    "sl": 86.71940226798601,
    "tp": 87.07990546402797,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -500,7 +500,7 @@
    "entry": 86.83957,
    "sl": 86.71940226798601,
    "tp": 87.07990546402797,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11652,18 +11652,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96838.63186522454
+  "equity": 96867.34186522453
  },
  "reportDay": "2026-12-22",
  "skipReview": {
-  "n": 587,
-  "wouldLose": 417,
+  "n": 589,
+  "wouldLose": 419,
   "wouldWin": 170
  },
  "version": 1,
- "lastRun": 1797871021652,
+ "lastRun": 1797871921326,
  "lastBarT": 1797868800000,
- "price": 86.72343,
+ "price": 86.71386,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11883,7 +11883,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99400.98000000001
+  "equity": 99420.12
  },
  "newsfree": {
   "start": 100000,
