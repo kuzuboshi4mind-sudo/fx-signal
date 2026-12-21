@@ -684,6 +684,21 @@
  },
  "log": [
   {
+   "t": 1797825600000,
+   "pattern": "ema_cross_up",
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "entry": 161.81815,
+   "sl": 161.65830950728363,
+   "tp": 162.13783098543271,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797811200000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -691,7 +706,7 @@
    "entry": 161.67139,
    "sl": 161.84219100480345,
    "tp": 161.32978799039307,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -10697,12 +10712,12 @@
    ]
   }
  ],
- "lastEvalT": 1797822000000,
+ "lastEvalT": 1797825600000,
  "reportDay": "2026-12-21",
  "version": 1,
- "lastRun": 1797828720788,
- "lastBarT": 1797825600000,
- "price": 161.79491,
+ "lastRun": 1797829620141,
+ "lastBarT": 1797829200000,
+ "price": 161.81815,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -10811,7 +10826,7 @@
     "key": "against|range",
     "n": 55,
     "winRate": 0.41818181818181815,
-    "avgR": 0.23418008327769593
+    "avgR": 0.23418008327810147
    },
    {
     "name": "ボリバン上限から回帰",
@@ -10819,24 +10834,24 @@
     "key": "against|range",
     "n": 61,
     "winRate": 0.3770491803278688,
-    "avgR": 0.1296251790622096
+    "avgR": 0.12962517906477097
    }
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 11,
+   "wins": 3,
+   "recentLosses": 5,
+   "streak": 7,
+   "suspended": true
+  },
   "bb_revert_up": {
    "n": 3,
    "wins": 1,
    "recentLosses": 2,
    "streak": 0,
    "suspended": false
-  },
-  "engulf_dn": {
-   "n": 10,
-   "wins": 3,
-   "recentLosses": 5,
-   "streak": 6,
-   "suspended": true
   },
   "macd_dn": {
    "n": 2,
@@ -10909,7 +10924,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106014.4635394658,
