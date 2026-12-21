@@ -476,6 +476,39 @@
  },
  "log": [
   {
+   "t": 1797811200000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 86.74523,
+   "sl": 86.6098645733603,
+   "tp": 87.01596085327942,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797811200000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 86.74523,
+   "sl": 86.6098645733603,
+   "tp": 87.01596085327942,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797807600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -10817,7 +10850,7 @@
    ]
   }
  ],
- "lastEvalT": 1797807600000,
+ "lastEvalT": 1797811200000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11505,7 +11538,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96804.82186522451
+  "equity": 96773.2318652245
  },
  "reportDay": "2026-12-21",
  "skipReview": {
@@ -11514,9 +11547,9 @@
   "wouldWin": 169
  },
  "version": 1,
- "lastRun": 1797814322085,
- "lastBarT": 1797811200000,
- "price": 86.7347,
+ "lastRun": 1797815222357,
+ "lastBarT": 1797814800000,
+ "price": 86.74523,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11609,7 +11642,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1921,
+  "events": 1920,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11625,7 +11658,7 @@
     "key": "with|trend",
     "n": 49,
     "winRate": 0.40816326530612246,
-    "avgR": 0.19869462336329657
+    "avgR": 0.1986946233729127
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -11633,7 +11666,7 @@
     "key": "*",
     "n": 109,
     "winRate": 0.3669724770642202,
-    "avgR": 0.0802332125612899
+    "avgR": 0.08023321256141955
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11710,7 +11743,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11744,7 +11797,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99378.43999999999
+  "equity": 99357.37999999998
  },
  "newsfree": {
   "start": 100000,
