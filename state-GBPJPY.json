@@ -12539,9 +12539,9 @@
   "wouldWin": 174
  },
  "version": 1,
- "lastRun": 1797840421517,
+ "lastRun": 1797841321821,
  "lastBarT": 1797840000000,
- "price": 206.43038,
+ "price": 206.27169,
  "equity": 77925.7776988245,
  "unreal": 0,
  "config": {
@@ -12790,26 +12790,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "下降トレンドの戻り",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12861,26 +12842,31 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98497.72425020285
+  "equity": 98339.03425020284
  },
  "newsfree": {
   "start": 100000,
-  "balance": 77188.32810553891,
+  "balance": 75775.33897043252,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": {
-   "dir": "long",
-   "pattern": "engulf_up",
-   "name": "陽の包み足",
-   "units": 4000,
-   "entry": 206.63834,
-   "sl": 206.2850927162234,
-   "tp": 207.3148345675532,
-   "barT": 1797595200000,
-   "openT": 1797595621300,
-   "deadline": 1797854821300
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "engulf_up",
+    "name": "陽の包み足",
+    "units": 4000,
+    "entry": 206.63834,
+    "sl": 206.2850927162234,
+    "tp": 207.3148345675532,
+    "barT": 1797595200000,
+    "openT": 1797595621300,
+    "deadline": 1797854821300,
+    "exit": 206.2850927162234,
+    "closeT": 1797840000000,
+    "reason": "sl",
+    "pnl": -1412.9891351063861
+   },
    {
     "dir": "short",
     "pattern": "donchian_dn",
@@ -13554,7 +13540,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 76356.48810553897,
+  "equity": 75775.33897043252,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"

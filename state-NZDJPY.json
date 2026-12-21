@@ -499,7 +499,7 @@
    "entry": 86.71494,
    "sl": 86.59612355213211,
    "tp": 86.95257289573577,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -548,7 +548,7 @@
    "entry": 86.74523,
    "sl": 86.6098645733603,
    "tp": 87.01596085327942,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -565,7 +565,7 @@
    "entry": 86.74523,
    "sl": 86.6098645733603,
    "tp": 87.01596085327942,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -581,7 +581,7 @@
    "entry": 86.6831,
    "sl": 86.54765261746492,
    "tp": 86.95399476507014,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11603,18 +11603,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 97071.6718652245
+  "equity": 97388.9518652245
  },
  "reportDay": "2026-12-21",
  "skipReview": {
-  "n": 581,
-  "wouldLose": 412,
+  "n": 585,
+  "wouldLose": 416,
   "wouldWin": 169
  },
  "version": 1,
- "lastRun": 1797840422318,
+ "lastRun": 1797841322789,
  "lastBarT": 1797840000000,
- "price": 86.64575,
+ "price": 86.53999,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11707,7 +11707,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1919,
+  "events": 1921,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11808,17 +11808,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11852,7 +11842,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99556.33999999998
+  "equity": 99767.85999999999
  },
  "newsfree": {
   "start": 100000,
