@@ -476,6 +476,39 @@
  },
  "log": [
   {
+   "t": 1797890400000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 86.83561,
+   "sl": 86.73186267771165,
+   "tp": 87.0431046445767,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797890400000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 86.83561,
+   "sl": 86.73186267771165,
+   "tp": 87.0431046445767,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797872400000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -10980,7 +11013,7 @@
    ]
   }
  ],
- "lastEvalT": 1797886800000,
+ "lastEvalT": 1797890400000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11668,7 +11701,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96600.6418652245
+  "equity": 96502.09186522452
  },
  "reportDay": "2026-12-22",
  "skipReview": {
@@ -11677,9 +11710,9 @@
   "wouldWin": 170
  },
  "version": 1,
- "lastRun": 1797893523218,
- "lastBarT": 1797890400000,
- "price": 86.80276,
+ "lastRun": 1797894423293,
+ "lastBarT": 1797894000000,
+ "price": 86.83561,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11772,7 +11805,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1914,
+  "events": 1915,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11788,7 +11821,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207374891603
+    "avgR": 0.1759320737490466
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11865,7 +11898,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11899,7 +11952,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99242.31999999998
+  "equity": 99176.61999999998
  },
  "newsfree": {
   "start": 100000,
