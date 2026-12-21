@@ -684,6 +684,22 @@
  },
  "log": [
   {
+   "t": 1797850800000,
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "entry": 161.55266,
+   "sl": 161.71125490982882,
+   "tp": 161.23547018034236,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797843600000,
    "pattern": "bb_revert_up",
    "name": "ボリバン下限から回帰",
@@ -10775,12 +10791,12 @@
    ]
   }
  ],
- "lastEvalT": 1797847200000,
+ "lastEvalT": 1797850800000,
  "reportDay": "2026-12-21",
  "version": 1,
- "lastRun": 1797853920459,
- "lastBarT": 1797850800000,
- "price": 161.56079,
+ "lastRun": 1797854820163,
+ "lastBarT": 1797854400000,
+ "price": 161.55266,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -10873,7 +10889,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1902,
+  "events": 1901,
   "win": [
    {
     "name": "ボリバン下限から回帰",
@@ -10889,7 +10905,7 @@
     "key": "against|range",
     "n": 55,
     "winRate": 0.41818181818181815,
-    "avgR": 0.23418008327888998
+    "avgR": 0.23418008327953746
    },
    {
     "name": "ボリバン上限から回帰",
@@ -10897,7 +10913,7 @@
     "key": "against|range",
     "n": 61,
     "winRate": 0.3770491803278688,
-    "avgR": 0.12962517906975185
+    "avgR": 0.12962517907384197
    },
    {
     "name": "ボリバン下限から回帰",
@@ -10905,7 +10921,7 @@
     "key": "*",
     "n": 89,
     "winRate": 0.34831460674157305,
-    "avgR": 0.08614188037494243
+    "avgR": 0.08614188037495533
    }
   ]
  },
@@ -10995,12 +11011,49 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106014.4635394658,
   "startT": 1791916832223,
-  "positions": [],
+  "positions": [
+   {
+    "key": "ema_cross_dn|long|3|1",
+    "dir": "long",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)（逆向き）",
+    "units": 4000,
+    "entry": 161.55766,
+    "sl": 161.39906509017118,
+    "tp": 162.03344472948646,
+    "barT": 1797854400000,
+    "openT": 1797854820163,
+    "deadline": 1797941220163
+   },
+   {
+    "key": "ema_cross_dn|long|2|1",
+    "dir": "long",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)（逆向き）",
+    "units": 4000,
+    "entry": 161.55766,
+    "sl": 161.39906509017118,
+    "tp": 161.87484981965764,
+    "barT": 1797854400000,
+    "openT": 1797854820163,
+    "deadline": 1797941220163
+   }
+  ],
   "trades": [
    {
     "key": "ema_cross_dn|long|3|1",
@@ -12043,7 +12096,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 106014.4635394658
+  "equity": 105974.46353946583
  },
  "skipReview": {
   "n": 536,
