@@ -11652,7 +11652,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96490.21186522453
+  "equity": 96594.16186522452
  },
  "reportDay": "2026-12-22",
  "skipReview": {
@@ -11661,9 +11661,9 @@
   "wouldWin": 170
  },
  "version": 1,
- "lastRun": 1797865624532,
+ "lastRun": 1797866523304,
  "lastBarT": 1797865200000,
- "price": 86.83957,
+ "price": 86.80492,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11857,27 +11857,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11911,7 +11891,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99168.7
+  "equity": 99238
  },
  "newsfree": {
   "start": 100000,
