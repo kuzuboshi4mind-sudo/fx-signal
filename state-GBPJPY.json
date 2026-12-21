@@ -12595,11 +12595,11 @@
   "wouldWin": 174
  },
  "version": 1,
- "lastRun": 1797847620929,
+ "lastRun": 1797848521602,
  "lastBarT": 1797847200000,
- "price": 206.4388,
- "equity": 77589.42769882461,
- "unreal": -336.34999999989645,
+ "price": 206.49522,
+ "equity": 77307.32769882459,
+ "unreal": -618.4499999999105,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -12846,17 +12846,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12908,7 +12898,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98506.14425020282
+  "equity": 98562.56425020282
  },
  "newsfree": {
   "start": 100000,
@@ -13617,7 +13607,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 75438.98897043263,
+  "equity": 75156.88897043261,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
