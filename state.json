@@ -10853,9 +10853,9 @@
  "lastEvalT": 1797879600000,
  "reportDay": "2026-12-22",
  "version": 1,
- "lastRun": 1797883620663,
+ "lastRun": 1797884520218,
  "lastBarT": 1797883200000,
- "price": 161.67284,
+ "price": 161.67491,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -11078,25 +11078,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "デッドクロス(EMA20/50)",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106014.4635394658,
@@ -12171,7 +12153,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 106935.90353946587
+  "equity": 106952.4635394659
  },
  "skipReview": {
   "n": 539,

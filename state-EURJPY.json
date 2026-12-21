@@ -12351,7 +12351,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 115945.19557976387
+  "equity": 115760.81557976383
  },
  "reportDay": "2026-12-22",
  "skipReview": {
@@ -12360,9 +12360,9 @@
   "wouldWin": 193
  },
  "version": 1,
- "lastRun": 1797883620983,
+ "lastRun": 1797884520512,
  "lastBarT": 1797883200000,
- "price": 172.9926,
+ "price": 172.93114,
  "equity": 124343.67174820956,
  "unreal": 0,
  "config": {
@@ -12603,17 +12603,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
