@@ -10825,9 +10825,9 @@
  "lastEvalT": 1797865200000,
  "reportDay": "2026-12-22",
  "version": 1,
- "lastRun": 1797869220231,
+ "lastRun": 1797870120891,
  "lastBarT": 1797868800000,
- "price": 161.74507,
+ "price": 161.65242,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -11042,25 +11042,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ゴールデンクロス(EMA20/50)",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106014.4635394658,
@@ -12135,7 +12117,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 107513.7435394658
+  "equity": 106772.54353946586
  },
  "skipReview": {
   "n": 539,
