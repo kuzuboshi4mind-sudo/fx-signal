@@ -10715,9 +10715,9 @@
  "lastEvalT": 1797825600000,
  "reportDay": "2026-12-21",
  "version": 1,
- "lastRun": 1797829620141,
+ "lastRun": 1797830520535,
  "lastBarT": 1797829200000,
- "price": 161.81815,
+ "price": 161.79952,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -10924,16 +10924,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ゴールデンクロス(EMA20/50)",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106014.4635394658,
