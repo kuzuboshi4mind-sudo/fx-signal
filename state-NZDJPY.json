@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797807600000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 86.6831,
+   "sl": 86.54765261746492,
+   "tp": 86.95399476507014,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797804000000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -483,7 +499,7 @@
    "entry": 86.56,
    "sl": 86.68998410426855,
    "tp": 86.30003179146293,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10801,12 +10817,26 @@
    ]
   }
  ],
- "lastEvalT": 1797804000000,
+ "lastEvalT": 1797807600000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
   "startT": 1791967923493,
-  "positions": [],
+  "positions": [
+   {
+    "key": "pullback_up|short|2|1.5",
+    "dir": "short",
+    "pattern": "pullback_up",
+    "name": "上昇トレンドの押し目（逆向き）",
+    "units": 3000,
+    "entry": 86.67309999999999,
+    "sl": 86.8762710738026,
+    "tp": 86.40220523492985,
+    "barT": 1797811200000,
+    "openT": 1797811622652,
+    "deadline": 1797898022652
+   }
+  ],
   "trades": [
    {
     "key": "pullback_up|short|2|1.5",
@@ -11475,18 +11505,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96989.62186522454
+  "equity": 96959.62186522453
  },
  "reportDay": "2026-12-21",
  "skipReview": {
-  "n": 579,
-  "wouldLose": 410,
+  "n": 580,
+  "wouldLose": 411,
   "wouldWin": 169
  },
  "version": 1,
- "lastRun": 1797810722159,
- "lastBarT": 1797807600000,
- "price": 86.65447,
+ "lastRun": 1797811622652,
+ "lastBarT": 1797811200000,
+ "price": 86.6831,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11595,7 +11625,7 @@
     "key": "with|trend",
     "n": 49,
     "winRate": 0.40816326530612246,
-    "avgR": 0.19869462335619587
+    "avgR": 0.19869462336329657
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -11603,7 +11633,7 @@
     "key": "*",
     "n": 109,
     "winRate": 0.3669724770642202,
-    "avgR": 0.08023321256119412
+    "avgR": 0.0802332125612899
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11680,7 +11710,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11710,11 +11750,11 @@
    }
   ],
   "trades": [],
-  "lastDay": "2026-12-20",
+  "lastDay": "2026-12-21",
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99538.89999999998
+  "equity": 99481.64
  },
  "newsfree": {
   "start": 100000,
