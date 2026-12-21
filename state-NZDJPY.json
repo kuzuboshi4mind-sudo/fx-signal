@@ -476,6 +476,39 @@
  },
  "log": [
   {
+   "t": 1797861600000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 86.83957,
+   "sl": 86.71940226798601,
+   "tp": 87.07990546402797,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797861600000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 86.83957,
+   "sl": 86.71940226798601,
+   "tp": 87.07990546402797,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797847200000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -10931,7 +10964,7 @@
    ]
   }
  ],
- "lastEvalT": 1797858000000,
+ "lastEvalT": 1797861600000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11619,18 +11652,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96625.6318652245
+  "equity": 96490.21186522453
  },
- "reportDay": "2026-12-21",
+ "reportDay": "2026-12-22",
  "skipReview": {
   "n": 587,
   "wouldLose": 417,
   "wouldWin": 170
  },
  "version": 1,
- "lastRun": 1797864722444,
- "lastBarT": 1797861600000,
- "price": 86.79443,
+ "lastRun": 1797865624532,
+ "lastBarT": 1797865200000,
+ "price": 86.83957,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11747,7 +11780,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.1759320737501319
+    "avgR": 0.17593207375013387
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11824,7 +11857,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11858,7 +11911,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99258.97999999998
+  "equity": 99168.7
  },
  "newsfree": {
   "start": 100000,
