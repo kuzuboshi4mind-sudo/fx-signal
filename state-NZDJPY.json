@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797832800000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 86.71494,
+   "sl": 86.59612355213211,
+   "tp": 86.95257289573577,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797829200000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -10883,7 +10899,7 @@
    ]
   }
  ],
- "lastEvalT": 1797829200000,
+ "lastEvalT": 1797832800000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11571,7 +11587,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96761.26186522453
+  "equity": 96864.10186522453
  },
  "reportDay": "2026-12-21",
  "skipReview": {
@@ -11580,9 +11596,9 @@
   "wouldWin": 169
  },
  "version": 1,
- "lastRun": 1797835922413,
- "lastBarT": 1797832800000,
- "price": 86.74922,
+ "lastRun": 1797836822261,
+ "lastBarT": 1797836400000,
+ "price": 86.71494,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11675,7 +11691,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1921,
+  "events": 1919,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11689,9 +11705,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "with|trend",
-    "n": 49,
-    "winRate": 0.40816326530612246,
-    "avgR": 0.19869462342828273
+    "n": 48,
+    "winRate": 0.4166666666666667,
+    "avgR": 0.22434141987694053
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -11699,7 +11715,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.1759320737506781
+    "avgR": 0.1759320737508136
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11776,7 +11792,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11810,7 +11836,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99349.40000000001
+  "equity": 99417.95999999999
  },
  "newsfree": {
   "start": 100000,
