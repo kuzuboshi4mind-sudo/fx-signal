@@ -684,6 +684,37 @@
  },
  "log": [
   {
+   "t": 1797840000000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 161.609,
+   "sl": 161.76874912725094,
+   "tp": 161.28950174549814,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797840000000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 161.609,
+   "sl": 161.76874912725094,
+   "tp": 161.28950174549814,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797832800000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -10728,12 +10759,12 @@
    ]
   }
  ],
- "lastEvalT": 1797836400000,
+ "lastEvalT": 1797840000000,
  "reportDay": "2026-12-21",
  "version": 1,
- "lastRun": 1797843120352,
- "lastBarT": 1797840000000,
- "price": 161.53507,
+ "lastRun": 1797844020554,
+ "lastBarT": 1797843600000,
+ "price": 161.609,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -10842,7 +10873,7 @@
     "key": "against|range",
     "n": 55,
     "winRate": 0.41818181818181815,
-    "avgR": 0.23418008327812104
+    "avgR": 0.23418008327816772
    },
    {
     "name": "ボリバン上限から回帰",
@@ -10850,7 +10881,7 @@
     "key": "against|range",
     "n": 61,
     "winRate": 0.3770491803278688,
-    "avgR": 0.12962517906489474
+    "avgR": 0.12962517906518956
    },
    {
     "name": "ボリバン下限から回帰",
@@ -10858,7 +10889,7 @@
     "key": "*",
     "n": 89,
     "winRate": 0.34831460674157305,
-    "avgR": 0.0861418803749271
+    "avgR": 0.08614188037492804
    }
   ]
  },
@@ -10948,7 +10979,25 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 106014.4635394658,
