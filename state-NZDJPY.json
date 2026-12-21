@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797836400000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 86.64575,
+   "sl": 86.76470455873448,
+   "tp": 86.40784088253108,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797832800000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -10899,7 +10915,7 @@
    ]
   }
  ],
- "lastEvalT": 1797832800000,
+ "lastEvalT": 1797836400000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11587,7 +11603,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96728.89186522453
+  "equity": 97071.6718652245
  },
  "reportDay": "2026-12-21",
  "skipReview": {
@@ -11596,9 +11612,9 @@
   "wouldWin": 169
  },
  "version": 1,
- "lastRun": 1797839521560,
- "lastBarT": 1797836400000,
- "price": 86.76001,
+ "lastRun": 1797840422318,
+ "lastBarT": 1797840000000,
+ "price": 86.64575,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11707,7 +11723,7 @@
     "key": "with|trend",
     "n": 48,
     "winRate": 0.4166666666666667,
-    "avgR": 0.22434141987694053
+    "avgR": 0.22434141987694103
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -11715,7 +11731,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.1759320737508136
+    "avgR": 0.175932073750935
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11792,7 +11808,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11826,7 +11852,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99327.82
+  "equity": 99556.33999999998
  },
  "newsfree": {
   "start": 100000,
