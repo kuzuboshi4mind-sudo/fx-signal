@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797847200000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 86.69062,
+   "sl": 86.5645484855905,
+   "tp": 86.94276302881897,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797836400000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -10915,7 +10931,7 @@
    ]
   }
  ],
- "lastEvalT": 1797843600000,
+ "lastEvalT": 1797847200000,
  "adaptive": {
   "start": 100000,
   "balance": 96989.62186522454,
@@ -11603,7 +11619,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 97007.5018652245
+  "equity": 96937.06186522453
  },
  "reportDay": "2026-12-21",
  "skipReview": {
@@ -11612,9 +11628,9 @@
   "wouldWin": 170
  },
  "version": 1,
- "lastRun": 1797850323182,
- "lastBarT": 1797847200000,
- "price": 86.66714,
+ "lastRun": 1797851223016,
+ "lastBarT": 1797850800000,
+ "price": 86.69062,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11707,7 +11723,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1922,
+  "events": 1920,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11723,7 +11739,7 @@
     "key": "with|trend",
     "n": 48,
     "winRate": 0.4166666666666667,
-    "avgR": 0.22434141987693793
+    "avgR": 0.22434141987693765
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -11731,7 +11747,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207375022835
+    "avgR": 0.17593207375015485
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -11808,7 +11824,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11842,7 +11868,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99513.55999999998
+  "equity": 99466.6
  },
  "newsfree": {
   "start": 100000,
