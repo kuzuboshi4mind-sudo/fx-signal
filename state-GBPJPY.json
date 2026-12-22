@@ -12959,9 +12959,9 @@
   "wouldWin": 184
  },
  "version": 1,
- "lastRun": 1797959222029,
+ "lastRun": 1797960120875,
  "lastBarT": 1797958800000,
- "price": 206.6918,
+ "price": 206.62738,
  "equity": 75004.38703572784,
  "unreal": 0,
  "config": {
@@ -13210,17 +13210,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ゴールデンクロス(EMA20/50)",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13272,7 +13262,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98759.14425020284
+  "equity": 98694.72425020282
  },
  "newsfree": {
   "start": 100000,
