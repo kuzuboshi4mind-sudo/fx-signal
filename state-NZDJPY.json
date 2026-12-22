@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797901200000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 86.70467,
+   "sl": 86.8143039202141,
+   "tp": 86.48540215957178,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797897600000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -11063,7 +11079,7 @@
    ]
   }
  ],
- "lastEvalT": 1797897600000,
+ "lastEvalT": 1797901200000,
  "adaptive": {
   "start": 100000,
   "balance": 96380.10864381673,
@@ -11763,9 +11779,9 @@
   "wouldWin": 170
  },
  "version": 1,
- "lastRun": 1797904323012,
- "lastBarT": 1797901200000,
- "price": 86.69076,
+ "lastRun": 1797905223485,
+ "lastBarT": 1797904800000,
+ "price": 86.70467,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11874,7 +11890,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.1759320737497975
+    "avgR": 0.1759320737500706
    }
   ]
  },
@@ -11943,7 +11959,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -11977,7 +12003,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99466.31999999999
+  "equity": 99438.5
  },
  "newsfree": {
   "start": 100000,
