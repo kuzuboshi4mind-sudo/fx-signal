@@ -11073,9 +11073,9 @@
  "lastEvalT": 1797944400000,
  "reportDay": "2026-12-22",
  "version": 1,
- "lastRun": 1797948420164,
+ "lastRun": 1797949320215,
  "lastBarT": 1797948000000,
- "price": 161.68804,
+ "price": 161.65545,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -11314,18 +11314,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
