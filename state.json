@@ -751,7 +751,7 @@
    "entry": 161.68629,
    "sl": 161.55611521531026,
    "tp": 161.94663956937956,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -767,7 +767,7 @@
    "entry": 161.68629,
    "sl": 161.55611521531026,
    "tp": 161.94663956937956,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -10977,9 +10977,9 @@
  "lastEvalT": 1797912000000,
  "reportDay": "2026-12-22",
  "version": 1,
- "lastRun": 1797917820472,
+ "lastRun": 1797918721008,
  "lastBarT": 1797915600000,
- "price": 161.6076,
+ "price": 161.54889,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -11072,7 +11072,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1901,
+  "events": 1905,
   "win": [
    {
     "name": "MACD買いクロス",
@@ -12293,11 +12293,11 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 106413.98353946573
+  "equity": 105944.3035394658
  },
  "skipReview": {
-  "n": 545,
-  "wouldLose": 377,
+  "n": 547,
+  "wouldLose": 379,
   "wouldWin": 168
  },
  "latest": {
