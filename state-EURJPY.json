@@ -803,7 +803,7 @@
    "entry": 172.85246,
    "sl": 173.0388056074111,
    "tp": 172.4797687851778,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -819,7 +819,7 @@
    "entry": 172.85246,
    "sl": 173.0388056074111,
    "tp": 172.4797687851778,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -852,7 +852,7 @@
    "entry": 172.87634,
    "sl": 173.06732644409806,
    "tp": 172.49436711180385,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12641,18 +12641,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 114626.11852397655
+  "equity": 115038.88852397661
  },
  "reportDay": "2026-12-22",
  "skipReview": {
-  "n": 579,
-  "wouldLose": 380,
+  "n": 582,
+  "wouldLose": 383,
   "wouldWin": 199
  },
  "version": 1,
- "lastRun": 1797949321199,
+ "lastRun": 1797950220997,
  "lastBarT": 1797948000000,
- "price": 172.97428,
+ "price": 173.11187,
  "equity": 128832.04460053453,
  "unreal": 0,
  "config": {
@@ -12745,7 +12745,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1829,
+  "events": 1832,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -12807,9 +12807,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 147,
-    "winRate": 0.38095238095238093,
-    "avgR": 0.14173760030072777
+    "n": 148,
+    "winRate": 0.3783783783783784,
+    "avgR": 0.13391437922831792
    },
    {
     "name": "MACD売りクロス",
