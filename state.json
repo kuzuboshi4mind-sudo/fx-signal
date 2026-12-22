@@ -684,6 +684,22 @@
  },
  "log": [
   {
+   "t": 1797926400000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 161.42855,
+   "sl": 161.55554008104104,
+   "tp": 161.17456983791791,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797922800000,
    "pattern": "bb_break_dn",
    "name": "ボリバン下抜けブレイク",
@@ -738,7 +754,7 @@
    "entry": 161.65393,
    "sl": 161.77714491443635,
    "tp": 161.4075001711273,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -846,7 +862,7 @@
    "entry": 161.67284,
    "sl": 161.80443822448282,
    "tp": 161.4096435510344,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -858,7 +874,7 @@
    "entry": 161.67284,
    "sl": 161.80443822448282,
    "tp": 161.4096435510344,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11005,12 +11021,12 @@
    ]
   }
  ],
- "lastEvalT": 1797922800000,
+ "lastEvalT": 1797926400000,
  "reportDay": "2026-12-22",
  "version": 1,
- "lastRun": 1797929520567,
- "lastBarT": 1797926400000,
- "price": 161.46723,
+ "lastRun": 1797930420676,
+ "lastBarT": 1797930000000,
+ "price": 161.42855,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -11127,7 +11143,7 @@
     "key": "against|range",
     "n": 57,
     "winRate": 0.42105263157894735,
-    "avgR": 0.2428178528444452
+    "avgR": 0.24281785284817395
    },
    {
     "name": "RSI売られすぎ反発",
@@ -11135,7 +11151,7 @@
     "key": "*",
     "n": 35,
     "winRate": 0.37142857142857144,
-    "avgR": 0.17190338454436513
+    "avgR": 0.1719033845445606
    },
    {
     "name": "ボリバン上限から回帰",
@@ -11143,7 +11159,7 @@
     "key": "against|range",
     "n": 60,
     "winRate": 0.38333333333333336,
-    "avgR": 0.14894226737705557
+    "avgR": 0.14894226739116234
    },
    {
     "name": "陰の包み足",
@@ -11157,19 +11173,19 @@
     "name": "ボリバン下限から回帰",
     "dir": "long",
     "key": "*",
-    "n": 89,
-    "winRate": 0.34831460674157305,
-    "avgR": 0.08614188037498857
+    "n": 90,
+    "winRate": 0.34444444444444444,
+    "avgR": 0.07389926159344949
    }
   ]
  },
  "review": {
   "engulf_dn": {
-   "n": 11,
-   "wins": 3,
-   "recentLosses": 5,
-   "streak": 7,
-   "suspended": true
+   "n": 13,
+   "wins": 5,
+   "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
   },
   "bb_revert_up": {
    "n": 3,
@@ -11249,25 +11265,23 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
-  "balance": 106014.4635394658,
+  "balance": 104745.70426083522,
   "startT": 1791916832223,
-  "positions": [
-   {
-    "key": "ema_cross_dn|long|3|1",
-    "dir": "long",
-    "pattern": "ema_cross_dn",
-    "name": "デッドクロス(EMA20/50)（逆向き）",
-    "units": 4000,
-    "entry": 161.55766,
-    "sl": 161.39906509017118,
-    "tp": 162.03344472948646,
-    "barT": 1797854400000,
-    "openT": 1797854820163,
-    "deadline": 1797941220163
-   },
+  "positions": [],
+  "trades": [
    {
     "key": "ema_cross_dn|long|2|1",
     "dir": "long",
@@ -11279,10 +11293,29 @@
     "tp": 161.87484981965764,
     "barT": 1797854400000,
     "openT": 1797854820163,
-    "deadline": 1797941220163
-   }
-  ],
-  "trades": [
+    "deadline": 1797941220163,
+    "exit": 161.39906509017118,
+    "closeT": 1797930000000,
+    "reason": "sl",
+    "pnl": -634.3796393152843
+   },
+   {
+    "key": "ema_cross_dn|long|3|1",
+    "dir": "long",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)（逆向き）",
+    "units": 4000,
+    "entry": 161.55766,
+    "sl": 161.39906509017118,
+    "tp": 162.03344472948646,
+    "barT": 1797854400000,
+    "openT": 1797854820163,
+    "deadline": 1797941220163,
+    "exit": 161.39906509017118,
+    "closeT": 1797930000000,
+    "reason": "sl",
+    "pnl": -634.3796393152843
+   },
    {
     "key": "ema_cross_dn|long|3|1",
     "dir": "long",
@@ -12324,12 +12357,12 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 105291.02353946581
+  "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 547,
+  "n": 548,
   "wouldLose": 379,
-  "wouldWin": 168
+  "wouldWin": 169
  },
  "latest": {
   "start": 100000,

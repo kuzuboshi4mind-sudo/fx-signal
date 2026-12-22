@@ -476,6 +476,38 @@
  },
  "log": [
   {
+   "t": 1797926400000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 86.81757,
+   "sl": 86.71113268752198,
+   "tp": 87.03044462495605,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1797926400000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 86.81757,
+   "sl": 86.71113268752198,
+   "tp": 87.03044462495605,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797908400000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -499,7 +531,7 @@
    "entry": 86.70467,
    "sl": 86.8143039202141,
    "tp": 86.48540215957178,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11095,12 +11127,26 @@
    ]
   }
  ],
- "lastEvalT": 1797922800000,
+ "lastEvalT": 1797926400000,
  "adaptive": {
   "start": 100000,
   "balance": 96380.10864381673,
   "startT": 1791967923493,
-  "positions": [],
+  "positions": [
+   {
+    "key": "pullback_up|short|2|1.5",
+    "dir": "short",
+    "pattern": "pullback_up",
+    "name": "上昇トレンドの押し目（逆向き）",
+    "units": 4000,
+    "entry": 86.80757,
+    "sl": 86.96722596871703,
+    "tp": 86.59469537504395,
+    "barT": 1797930000000,
+    "openT": 1797930422482,
+    "deadline": 1798016822482
+   }
+  ],
   "trades": [
    {
     "key": "pullback_up|short|2|1.5",
@@ -11786,18 +11832,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96380.10864381673
+  "equity": 96340.10864381671
  },
  "reportDay": "2026-12-22",
  "skipReview": {
-  "n": 595,
-  "wouldLose": 425,
+  "n": 596,
+  "wouldLose": 426,
   "wouldWin": 170
  },
  "version": 1,
- "lastRun": 1797929521888,
- "lastBarT": 1797926400000,
- "price": 86.72437,
+ "lastRun": 1797930422482,
+ "lastBarT": 1797930000000,
+ "price": 86.81757,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11890,7 +11936,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1917,
+  "events": 1918,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11906,7 +11952,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207375155775
+    "avgR": 0.17593207375125772
    }
   ]
  },
@@ -11975,7 +12021,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12009,7 +12074,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99399.1
+  "equity": 99212.69999999998
  },
  "newsfree": {
   "start": 100000,
