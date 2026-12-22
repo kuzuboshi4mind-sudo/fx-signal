@@ -38,11 +38,12 @@ async function step({ book, shadow, cfg, now, ro, tr, navPoints }) {
   // 3) 新規：試し運転が新しく入ったもの
   // 段階2（cfg.riskPct あり）：数量＝口座の時価×リスク%×（試し運転の riskFrac）÷損切り幅。レバレッジ10倍まで、証拠金の余裕の8割まで
   let acct = null;
+  const riskPct = riskPctAt(cfg, now);
   const unitsFor = async (p) => {
-    if (!cfg.riskPct) return cfg.units;
+    if (!riskPct) return cfg.units;
     acct ||= (await ro.summary()).account || {};
     const nav = Number(acct.NAV), avail = Number(acct.marginAvailable);
-    let u = Math.floor(planUnits({ equity: nav, riskPct: cfg.riskPct, entry: p.entry, sl: p.sl }) * (p.riskFrac ?? 1));
+    let u = Math.floor(planUnits({ equity: nav, riskPct, entry: p.entry, sl: p.sl }) * (p.riskFrac ?? 1));
     if (avail > 0) u = Math.min(u, Math.floor(avail * 0.8 / (p.entry * 0.04)));
     return Math.max(0, u);
   };
@@ -111,8 +112,14 @@ async function main() {
   const events = await step({ book, shadow, cfg, now: Date.now(), ro, tr, navPoints });
   fs.writeFileSync(file, JSON.stringify(book, null, 1));
   console.log(`本番の注文：新規 ${events.filter(e => e.type === 'open').length}・決済 ${events.filter(e => e.type === 'close').length}・失敗 ${events.filter(e => e.type === 'fail').length}`);
-  if (events.length) await sendLine(message(events, cfg.riskPct ? `段階2・1回のリスク${cfg.riskPct}%` : `段階1・${cfg.units}通貨`));
+  if (events.length) await sendLine(message(events, riskPctAt(cfg, Date.now()) ? `段階2・1回のリスク${riskPctAt(cfg, Date.now())}%` : `段階1・${cfg.units}通貨`));
 }
 
 if (require.main === module) main().catch(async e => { console.error('本番の注文でエラー：' + e.message); await require('./alert.js').alertError('live', '本番の注文', e); });
-module.exports = { step, message };
+// 1回のリスク%（cfg.riskPctNext = { pct, from } があれば、from の時刻から pct に切り替える。2026-12-22 ユーザー了承：2027-01-01 から 0.7%）
+function riskPctAt(cfg, now) {
+  const n = cfg.riskPctNext;
+  return n && n.pct && Date.parse(n.from) <= now ? n.pct : cfg.riskPct;
+}
+
+module.exports = { step, message, riskPctAt };
