@@ -859,7 +859,7 @@
    "entry": 173.05106,
    "sl": 173.22480136581476,
    "tp": 172.70357726837048,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -876,7 +876,7 @@
    "entry": 173.05106,
    "sl": 173.22480136581476,
    "tp": 172.70357726837048,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -925,7 +925,7 @@
    "entry": 173.12506,
    "sl": 173.3297285686157,
    "tp": 172.7157228627686,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11396,22 +11396,9 @@
  "lastEvalT": 1797908400000,
  "adaptive": {
   "start": 100000,
-  "balance": 115689.29557976381,
+  "balance": 115052.81742433431,
   "startT": 1791953874927,
   "positions": [
-   {
-    "key": "pullback_dn|long|3|1",
-    "dir": "long",
-    "pattern": "pullback_dn",
-    "name": "下降トレンドの戻り（逆向き）",
-    "units": 3000,
-    "entry": 172.9073,
-    "sl": 172.69514061485683,
-    "tp": 173.54377815542946,
-    "barT": 1797872400000,
-    "openT": 1797872821289,
-    "deadline": 1797959221289
-   },
    {
     "key": "ema_cross_dn|short|3|1",
     "dir": "short",
@@ -11427,6 +11414,23 @@
    }
   ],
   "trades": [
+   {
+    "key": "pullback_dn|long|3|1",
+    "dir": "long",
+    "pattern": "pullback_dn",
+    "name": "下降トレンドの戻り（逆向き）",
+    "units": 3000,
+    "entry": 172.9073,
+    "sl": 172.69514061485683,
+    "tp": 173.54377815542946,
+    "barT": 1797872400000,
+    "openT": 1797872821289,
+    "deadline": 1797959221289,
+    "exit": 172.69514061485683,
+    "closeT": 1797912000000,
+    "reason": "sl",
+    "pnl": -636.4781554295007
+   },
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -12485,20 +12489,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 115820.33557976382
+  "equity": 115843.2574243343
  },
  "reportDay": "2026-12-22",
  "skipReview": {
-  "n": 571,
+  "n": 574,
   "wouldLose": 378,
-  "wouldWin": 193
+  "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1797914220875,
+ "lastRun": 1797915120498,
  "lastBarT": 1797912000000,
- "price": 172.72578,
- "equity": 126539.37174820965,
- "unreal": 2195.7000000001017,
+ "price": 172.69707,
+ "equity": 126912.60174820952,
+ "unreal": 2568.929999999966,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -13334,6 +13338,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 112580.3387190507
+  "equity": 112924.85871905058
  }
 }
