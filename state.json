@@ -714,7 +714,7 @@
    "entry": 161.68804,
    "sl": 161.562359815832,
    "tp": 161.939400368336,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11096,11 +11096,11 @@
  "lastEvalT": 1797948000000,
  "reportDay": "2026-12-23",
  "version": 1,
- "lastRun": 1797952020580,
+ "lastRun": 1797952920841,
  "lastBarT": 1797951600000,
- "price": 161.5862,
- "equity": 95531.31015723625,
- "unreal": -69.99999999993634,
+ "price": 161.55326,
+ "equity": 95992.47015723621,
+ "unreal": 391.1600000000135,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -11191,7 +11191,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1904,
+  "events": 1905,
   "win": [
    {
     "name": "MACD買いクロス",
@@ -11337,14 +11337,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -12429,8 +12422,8 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 551,
-  "wouldLose": 382,
+  "n": 552,
+  "wouldLose": 383,
   "wouldWin": 169
  },
  "latest": {
@@ -13088,6 +13081,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 96421.39812384521
+  "equity": 96882.55812384517
  }
 }
