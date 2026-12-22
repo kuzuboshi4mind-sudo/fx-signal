@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797933600000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 86.90114,
+   "sl": 86.79267002138374,
+   "tp": 87.11807995723251,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797926400000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -11127,7 +11143,7 @@
    ]
   }
  ],
- "lastEvalT": 1797930000000,
+ "lastEvalT": 1797933600000,
  "adaptive": {
   "start": 100000,
   "balance": 96380.10864381673,
@@ -11832,7 +11848,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96091.42864381673
+  "equity": 96005.82864381673
  },
  "reportDay": "2026-12-22",
  "skipReview": {
@@ -11841,9 +11857,9 @@
   "wouldWin": 171
  },
  "version": 1,
- "lastRun": 1797936722450,
- "lastBarT": 1797933600000,
- "price": 86.87974,
+ "lastRun": 1797937622624,
+ "lastBarT": 1797937200000,
+ "price": 86.90114,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11936,7 +11952,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1919,
+  "events": 1918,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11952,7 +11968,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207375084122
+    "avgR": 0.17593207374907982
    }
   ]
  },
@@ -12021,7 +12037,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12055,7 +12081,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99088.36
+  "equity": 99045.56
  },
  "newsfree": {
   "start": 100000,
