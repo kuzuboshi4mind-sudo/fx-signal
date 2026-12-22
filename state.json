@@ -10949,9 +10949,9 @@
  "lastEvalT": 1797904800000,
  "reportDay": "2026-12-22",
  "version": 1,
- "lastRun": 1797908820655,
+ "lastRun": 1797909720355,
  "lastBarT": 1797908400000,
- "price": 161.7419,
+ "price": 161.72554,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -12265,7 +12265,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 107488.3835394657
+  "equity": 107357.50353946578
  },
  "skipReview": {
   "n": 539,
@@ -12551,7 +12551,9 @@
     "pnl": 2790.0600000000677
    }
   ],
-  "strategies": [],
+  "strategies": [
+   "aroon_cross"
+  ],
   "equity": 97550.47552961124
  },
  "newsfree": {
