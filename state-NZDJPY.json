@@ -476,6 +476,23 @@
  },
  "log": [
   {
+   "t": 1797937200000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 86.97514,
+   "sl": 86.86695930557062,
+   "tp": 87.19150138885875,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797933600000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -695,7 +712,7 @@
    "entry": 86.69062,
    "sl": 86.5645484855905,
    "tp": 86.94276302881897,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11143,12 +11160,13 @@
    ]
   }
  ],
- "lastEvalT": 1797933600000,
+ "lastEvalT": 1797937200000,
  "adaptive": {
   "start": 100000,
-  "balance": 96380.10864381673,
+  "balance": 95741.48476894859,
   "startT": 1791967923493,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "pullback_up|short|2|1.5",
     "dir": "short",
@@ -11160,10 +11178,12 @@
     "tp": 86.59469537504395,
     "barT": 1797930000000,
     "openT": 1797930422482,
-    "deadline": 1798016822482
-   }
-  ],
-  "trades": [
+    "deadline": 1798016822482,
+    "exit": 86.96722596871703,
+    "closeT": 1797940800000,
+    "reason": "sl",
+    "pnl": -638.6238748681308
+   },
    {
     "key": "pullback_up|short|2|1.5",
     "dir": "short",
@@ -11848,18 +11868,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 95935.3486438167
+  "equity": 95741.48476894859
  },
  "reportDay": "2026-12-22",
  "skipReview": {
-  "n": 597,
+  "n": 598,
   "wouldLose": 426,
-  "wouldWin": 171
+  "wouldWin": 172
  },
  "version": 1,
- "lastRun": 1797940322221,
- "lastBarT": 1797937200000,
- "price": 86.91876,
+ "lastRun": 1797941222165,
+ "lastBarT": 1797940800000,
+ "price": 86.97514,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11952,7 +11972,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1918,
+  "events": 1916,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -11968,7 +11988,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207374907982
+    "avgR": 0.17593207374826864
    }
   ]
  },
@@ -12037,7 +12057,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12071,7 +12102,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99010.31999999998
+  "equity": 98897.56
  },
  "newsfree": {
   "start": 100000,
