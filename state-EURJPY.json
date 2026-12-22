@@ -12505,7 +12505,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 115913.05742433429
+  "equity": 115602.49742433427
  },
  "reportDay": "2026-12-22",
  "skipReview": {
@@ -12514,11 +12514,11 @@
   "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1797916020520,
+ "lastRun": 1797916920887,
  "lastBarT": 1797915600000,
- "price": 172.67962,
- "equity": 127139.45174820948,
- "unreal": 2795.7799999999224,
+ "price": 172.75726,
+ "equity": 126130.13174820945,
+ "unreal": 1786.4599999998916,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -12749,17 +12749,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13364,6 +13354,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 113134.25871905054
+  "equity": 112202.57871905052
  }
 }
