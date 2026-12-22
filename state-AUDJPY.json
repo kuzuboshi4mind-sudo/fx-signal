@@ -12125,9 +12125,9 @@
   "wouldWin": 198
  },
  "version": 1,
- "lastRun": 1797980822618,
+ "lastRun": 1797981722396,
  "lastBarT": 1797980400000,
- "price": 105.11613,
+ "price": 105.13249,
  "equity": 117711.70249491147,
  "unreal": 0,
  "config": {
@@ -12225,7 +12225,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1921,
+  "events": 1922,
   "win": [
    {
     "name": "デッドクロス(EMA20/50)",
@@ -12379,17 +12379,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
