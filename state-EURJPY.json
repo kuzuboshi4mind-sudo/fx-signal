@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 124343.67174820956,
+  "balance": 128832.04460053453,
   "riskPct": 2,
   "startT": 1791953874927,
-  "pos": {
-   "dir": "short",
-   "pattern": "ema_cross_dn",
-   "name": "デッドクロス(EMA20/50)",
-   "units": 13000,
-   "entry": 172.89468,
-   "sl": 173.07630972508943,
-   "tp": 172.54942054982115,
-   "barT": 1797904800000,
-   "openT": 1797905221311,
-   "deadline": 1797991621311
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 13000,
+    "entry": 172.89468,
+    "sl": 173.07630972508943,
+    "tp": 172.54942054982115,
+    "barT": 1797904800000,
+    "openT": 1797905221311,
+    "deadline": 1797991621311,
+    "exit": 172.54942054982115,
+    "closeT": 1797919200000,
+    "reason": "tp",
+    "pnl": 4488.372852324972
+   },
    {
     "dir": "short",
     "pattern": "bb_break_dn",
@@ -798,7 +803,7 @@
    "entry": 172.90068,
    "sl": 173.07630972508943,
    "tp": 172.54942054982115,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -815,7 +820,7 @@
    "entry": 172.90068,
    "sl": 173.07630972508943,
    "tp": 172.54942054982115,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -831,7 +836,7 @@
    "entry": 172.90068,
    "sl": 173.07630972508943,
    "tp": 172.54942054982115,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -12505,20 +12510,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 115896.57742433429
+  "equity": 116451.37742433428
  },
  "reportDay": "2026-12-22",
  "skipReview": {
-  "n": 574,
+  "n": 576,
   "wouldLose": 378,
-  "wouldWin": 196
+  "wouldWin": 198
  },
  "version": 1,
- "lastRun": 1797921421161,
+ "lastRun": 1797922320952,
  "lastBarT": 1797919200000,
- "price": 172.68374,
- "equity": 127085.89174820947,
- "unreal": 2742.219999999918,
+ "price": 172.54504,
+ "equity": 128832.04460053453,
+ "unreal": 0,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -12609,7 +12614,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1826,
+  "events": 1829,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -12644,20 +12649,20 @@
     "avgR": 0.39084924553415507
    },
    {
+    "name": "デッドクロス(EMA20/50)",
+    "dir": "short",
+    "key": "*",
+    "n": 34,
+    "winRate": 0.4411764705882353,
+    "avgR": 0.3068596124665438
+   },
+   {
     "name": "RSI買われすぎ反落",
     "dir": "short",
     "key": "*",
     "n": 40,
     "winRate": 0.4,
     "avgR": 0.26111710933318033
-   },
-   {
-    "name": "デッドクロス(EMA20/50)",
-    "dir": "short",
-    "key": "*",
-    "n": 33,
-    "winRate": 0.42424242424242425,
-    "avgR": 0.25606994590397925
    },
    {
     "name": "陰の包み足",
@@ -12678,6 +12683,13 @@
   ]
  },
  "review": {
+  "ema_cross_dn": {
+   "n": 5,
+   "wins": 4,
+   "recentLosses": 1,
+   "streak": 0,
+   "suspended": false
+  },
   "bb_break_dn": {
    "n": 5,
    "wins": 2,
@@ -12705,13 +12717,6 @@
    "recentLosses": 4,
    "streak": 2,
    "suspended": true
-  },
-  "ema_cross_dn": {
-   "n": 4,
-   "wins": 3,
-   "recentLosses": 1,
-   "streak": 0,
-   "suspended": false
   },
   "bb_revert_dn": {
    "n": 8,
@@ -12761,22 +12766,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 110553.53871905062,
+  "balance": 114696.65212119675,
   "riskPct": 2,
   "startT": 1793840366495,
-  "pos": {
-   "dir": "short",
-   "pattern": "ema_cross_dn",
-   "name": "デッドクロス(EMA20/50)",
-   "units": 12000,
-   "entry": 172.89468,
-   "sl": 173.07630972508943,
-   "tp": 172.54942054982115,
-   "barT": 1797904800000,
-   "openT": 1797905221311,
-   "deadline": 1797991621311
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 12000,
+    "entry": 172.89468,
+    "sl": 173.07630972508943,
+    "tp": 172.54942054982115,
+    "barT": 1797904800000,
+    "openT": 1797905221311,
+    "deadline": 1797991621311,
+    "exit": 172.54942054982115,
+    "closeT": 1797919200000,
+    "reason": "tp",
+    "pnl": 4143.113402146128
+   },
    {
     "dir": "short",
     "pattern": "bb_break_dn",
@@ -13354,6 +13364,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 113084.81871905054
+  "equity": 114696.65212119675
  }
 }
