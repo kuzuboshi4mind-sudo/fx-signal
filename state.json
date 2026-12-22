@@ -11008,9 +11008,9 @@
  "lastEvalT": 1797922800000,
  "reportDay": "2026-12-22",
  "version": 1,
- "lastRun": 1797926820455,
+ "lastRun": 1797927720299,
  "lastBarT": 1797926400000,
- "price": 161.5337,
+ "price": 161.51396,
  "equity": 95601.31015723619,
  "unreal": 0,
  "config": {
@@ -11249,25 +11249,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "デッドクロス(EMA20/50)",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 106014.4635394658,
@@ -12342,7 +12324,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 105822.78353946589
+  "equity": 105664.86353946579
  },
  "skipReview": {
   "n": 547,
