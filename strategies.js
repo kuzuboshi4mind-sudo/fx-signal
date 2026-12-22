@@ -112,7 +112,27 @@
     const wkLast = c.map((b, i) => i + 1 < n && c[i + 1].t - b.t > 1.5 * 86400e3);
     const wkOpen = new Array(n).fill(NaN);
     { let o = NaN; for (let i = 0; i < n; i++) { if (i === 0 || c[i].t - c[i - 1].t > 1.5 * 86400e3) o = c[i].o; wkOpen[i] = o; } }
-    return { kama, wkLast, wkOpen, stDir, prevWkHigh, prevWkLow, cmin7, cmax7, haDir, stoch56, ema312, er24, prevClose, prevHigh, prevLow, prevNR7, hh20: hh(20), ll20: ll(20), hh10: hh(10), ll10: ll(10), sma50: E.sma(close, 50), sma210: E.sma(close, 210), hh24: hh(24), ll24: ll(24), hh80: hh(80), ll80: ll(80), tenkan, kijun, cloudTop, cloudBot, hh55: hh(55), ll55: ll(55), sma200: E.sma(close, 200), sma480: E.sma(close, 480), rsi2: E.rsi(close, 2), stoch, bbW, bbWMin120, rv24, rvMean, dayKey, dayOpen, prevRange };
+    // 2026-12-22 追加：パラボリックSAR（0.02・0.2）の向き、アルーン（25本）、ハル移動平均（20本）、デュアル・スラスト（4本）の幅
+    const psarDir = new Array(n).fill(0);
+    { let dir = 1, af = 0.02, ep = n ? c[0].h : 0, sar = n ? c[0].l : 0;
+      for (let i = 1; i < n; i++) {
+        sar = sar + af * (ep - sar);
+        if (dir > 0) { sar = Math.min(sar, c[i - 1].l, i > 1 ? c[i - 2].l : c[i - 1].l);
+          if (c[i].l < sar) { dir = -1; sar = ep; ep = c[i].l; af = 0.02; } else if (c[i].h > ep) { ep = c[i].h; af = Math.min(0.2, af + 0.02); } }
+        else { sar = Math.max(sar, c[i - 1].h, i > 1 ? c[i - 2].h : c[i - 1].h);
+          if (c[i].h > sar) { dir = 1; sar = ep; ep = c[i].h; af = 0.02; } else if (c[i].l < ep) { ep = c[i].l; af = Math.min(0.2, af + 0.02); } }
+        psarDir[i] = i < 10 ? 0 : dir;
+      } }
+    const aroonUp = new Array(n).fill(NaN), aroonDn = new Array(n).fill(NaN);
+    for (let i = 25; i < n; i++) { let hi = i, lo = i; for (let j = i - 25; j <= i; j++) { if (c[j].h >= c[hi].h) hi = j; if (c[j].l <= c[lo].l) lo = j; }
+      aroonUp[i] = 100 * (25 - (i - hi)) / 25; aroonDn[i] = 100 * (25 - (i - lo)) / 25; }
+    const wma = (arr, k) => arr.map((v, i) => { if (i < k - 1) return NaN; let a = 0, w = 0; for (let j = 0; j < k; j++) { const x = arr[i - j]; if (isNaN(x)) return NaN; a += x * (k - j); w += k - j; } return a / w; });
+    const w10 = wma(close, 10), w20 = wma(close, 20), hmaRaw = w10.map((v, i) => 2 * v - w20[i]);
+    const hma = wma(hmaRaw, 4);
+    const dtRange = c.map((b, i) => { if (i < 4) return NaN; let HH = -Infinity, LL = Infinity, HC = -Infinity, LC = Infinity;
+      for (let j = i - 4; j < i; j++) { HH = Math.max(HH, c[j].h); LL = Math.min(LL, c[j].l); HC = Math.max(HC, c[j].c); LC = Math.min(LC, c[j].c); }
+      return Math.max(HH - LC, HC - LL); });
+    return { psarDir, aroonUp, aroonDn, hma, dtRange, kama, wkLast, wkOpen, stDir, prevWkHigh, prevWkLow, cmin7, cmax7, haDir, stoch56, ema312, er24, prevClose, prevHigh, prevLow, prevNR7, hh20: hh(20), ll20: ll(20), hh10: hh(10), ll10: ll(10), sma50: E.sma(close, 50), sma210: E.sma(close, 210), hh24: hh(24), ll24: ll(24), hh80: hh(80), ll80: ll(80), tenkan, kijun, cloudTop, cloudBot, hh55: hh(55), ll55: ll(55), sma200: E.sma(close, 200), sma480: E.sma(close, 480), rsi2: E.rsi(close, 2), stoch, bbW, bbWMin120, rv24, rvMean, dayKey, dayOpen, prevRange };
   }
 
   // 五十日（ごとおび）：5・10・15・20・25日と月末。土日なら直前の金曜
@@ -547,6 +567,40 @@
         if (isNaN(d.atr[i - 1])) return null;
         const mv = c[i].c - c[i].o;
         return mv > 2 * d.atr[i - 1] ? 'long' : mv < -2 * d.atr[i - 1] ? 'short' : null;
+      } },
+    // 2026-12-22 追加（火曜リサーチ第14弾）
+    { id: 'dual_thrust', name: 'デュアル・スラスト（直近4本の幅の0.5倍を足の始値から抜けたら入る）', source: 'M.チャレックのデュアル・スラスト（https://www.quantconnect.com/tutorials/strategy-library/dual-thrust-trading-algorithm）：直近N本の「最高値−最安終値」と「最高終値−最安値」の大きい方を幅とし、その足の始値±K×幅を終値で抜けたら順張り。反対側を抜けたら手じまう。N=4・K=0.5。最初の損切り ATR×2',
+      exit: { type: 'rule', sl: 2, maxBars: 60, when: (c, d, x, j, dir) => (dir === 'long' ? c[j].c < c[j].o - 0.5 * x.dtRange[j] : c[j].c > c[j].o + 0.5 * x.dtRange[j]) },
+      signal: (c, d, x, i) => {
+        if (isNaN(x.dtRange[i]) || isNaN(d.ema200[i])) return null;
+        if (c[i].c > c[i].o + 0.5 * x.dtRange[i] && c[i].c > d.ema200[i]) return 'long';
+        if (c[i].c < c[i].o - 0.5 * x.dtRange[i] && c[i].c < d.ema200[i]) return 'short';
+        return null;
+      } },
+    { id: 'psar_flip', name: 'パラボリックSARの向き変わり（200EMAの方向だけ）', source: 'J.W.ワイルダー『New Concepts in Technical Trading Systems』(1978)：SAR（0.02・最大0.2）が価格の下に回ったら買い、上に回ったら売り。もみ合いでの往復を減らすため200EMAの向きだけに絞り、SARが反対に変わったら手じまう。最初の損切り ATR×2',
+      exit: { type: 'rule', sl: 2, maxBars: 80, when: (c, d, x, j, dir) => (dir === 'long' ? x.psarDir[j] < 0 : x.psarDir[j] > 0) },
+      signal: (c, d, x, i) => {
+        if (isNaN(d.ema200[i]) || !x.psarDir[i - 1]) return null;
+        if (x.psarDir[i] > 0 && x.psarDir[i - 1] < 0 && c[i].c > d.ema200[i]) return 'long';
+        if (x.psarDir[i] < 0 && x.psarDir[i - 1] > 0 && c[i].c < d.ema200[i]) return 'short';
+        return null;
+      } },
+    { id: 'aroon_cross', name: 'アルーン（25本）の交差', source: 'T.チャンデ（1995）のアルーン：直近25本の中で最高値・最安値が何本前かで流れの新しさを測る。アップがダウンを上抜けし、アップが70以上なら買い（逆は売り）。反対の交差で手じまう。最初の損切り ATR×2',
+      exit: { type: 'rule', sl: 2, maxBars: 80, when: (c, d, x, j, dir) => (dir === 'long' ? x.aroonDn[j] > x.aroonUp[j] : x.aroonUp[j] > x.aroonDn[j]) },
+      signal: (c, d, x, i) => {
+        if (isNaN(x.aroonUp[i - 1])) return null;
+        if (x.aroonUp[i] > x.aroonDn[i] && x.aroonUp[i - 1] <= x.aroonDn[i - 1] && x.aroonUp[i] >= 70) return 'long';
+        if (x.aroonDn[i] > x.aroonUp[i] && x.aroonDn[i - 1] <= x.aroonUp[i - 1] && x.aroonDn[i] >= 70) return 'short';
+        return null;
+      } },
+    { id: 'hma_turn', name: 'ハル移動平均（20本）の向き変わり（200EMAの方向だけ）', source: 'A.ハル（2005）のハル移動平均：加重平均を組み合わせて遅れを小さくした移動平均。HMA(20)の向きが上に変わり、200EMAより上なら買い（逆は売り）、HMAの向きが反対に変わったら手じまう。最初の損切り ATR×2',
+      exit: { type: 'rule', sl: 2, maxBars: 60, when: (c, d, x, j, dir) => (dir === 'long' ? x.hma[j] < x.hma[j - 1] : x.hma[j] > x.hma[j - 1]) },
+      signal: (c, d, x, i) => {
+        if (isNaN(x.hma[i - 2]) || isNaN(d.ema200[i])) return null;
+        const up = x.hma[i] > x.hma[i - 1], upPrev = x.hma[i - 1] > x.hma[i - 2];
+        if (up && !upPrev && c[i].c > d.ema200[i]) return 'long';
+        if (!up && upPrev && x.hma[i] < x.hma[i - 1] && c[i].c < d.ema200[i]) return 'short';
+        return null;
       } },
   ];
 

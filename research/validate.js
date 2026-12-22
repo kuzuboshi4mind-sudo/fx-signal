@@ -20,7 +20,8 @@ const LIST = S.STRATEGIES.filter(st => TF === '1h' || !S.isIntraday(st))
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null;
 if (ONLY) LIST.splice(0, LIST.length, ...LIST.filter(st => ONLY.includes(st.id)));
 const NULLS = Number(process.env.NULLS || 10);
-const SPREADS = { 'USD/JPY': 0.5, 'EUR/JPY': 0.6, 'GBP/JPY': 1.0, 'AUD/JPY': 0.6, 'NZD/JPY': 1.0, 'EUR/USD': 0.4, 'GBP/USD': 0.9, 'AUD/USD': 0.6 };
+// SPREADS_JSON='{"USD/JPY":0.8}' で実測スプレッドに上書き（2026-12-22）
+const SPREADS = { 'USD/JPY': 0.5, 'EUR/JPY': 0.6, 'GBP/JPY': 1.0, 'AUD/JPY': 0.6, 'NZD/JPY': 1.0, 'EUR/USD': 0.4, 'GBP/USD': 0.9, 'AUD/USD': 0.6, ...JSON.parse(process.env.SPREADS_JSON || '{}') };
 // 1周の長さ（年）。日足など取引の少ない時間足では長くする（例 ROUND_YEARS=5 で、直近15年を5年×3周）
 const YEAR = 365.25 * 86400e3 * Number(process.env.ROUND_YEARS || 1);
 

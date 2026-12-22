@@ -21,7 +21,7 @@ const TOPIC = process.env.NTFY_TOPIC;
 const RESET = process.argv.includes('--reset') || process.env.RESET === 'true';
 const IV_MS = { '5min': 5, '15min': 15, '30min': 30, '1h': 60, '4h': 240 }[CONFIG.interval] * 60000;
 const LEVERAGE = 25;
-const REASON = { tp: '利確', sl: '損切り', time: '時間切れ' };
+const REASON = { tp: '利確', sl: '損切り', time: '時間切れ', rule: '流れの終わり' };
 
 const yen = (v) => Math.round(v).toLocaleString('ja-JP') + '円';
 const signedYen = (v) => (v >= 0 ? '+' : '−') + Math.abs(Math.round(v)).toLocaleString('ja-JP') + '円';
@@ -247,8 +247,12 @@ async function main() {
     try { approved = JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'approved.json'), 'utf8')).approved.filter(a => a.symbol === CONFIG.symbol); } catch {}
     const L = (state.latest ||= { start: LT.start, balance: LT.start, startT: now, positions: [], trades: [] });
     L.strategies = approved.map(a => a.strategy);
+    // 出口が「流れの終わり」（exit.type 'rule'）の手法は、新しい足が確定したときに手じまい条件を確かめる（2026-12-22）
+    const dL = signalsChecked || L.positions.length ? E.computeIndicators(c) : null, xL = dL ? S.extras(c, dL) : null;
     for (const pos of [...L.positions]) {
-      const x = E.checkExit(pos, c, now, price);
+      let x = E.checkExit(pos, c, now, price);
+      const stp = S.STRATEGIES.find(s => s.id === pos.key);
+      if (!x && signalsChecked && stp && stp.exit.type === 'rule' && dL && stp.exit.when(c, dL, xL, idx, pos.dir)) x = { price, t: now, reason: 'rule' };
       if (!x) continue;
       const pnl = E.positionPnl(pos, x.price);
       L.balance += pnl;
@@ -257,7 +261,7 @@ async function main() {
       note(`FX 最新型 決済 ${REASON[x.reason]} ${signedYen(pnl)}`, `${pos.dir === 'long' ? '買い' : '売り'} ${fmt(pos.entry)} → ${fmt(x.price)}（${pos.name}）\n残高 ${yen(L.balance)}`);
     }
     if (signalsChecked && approved.length) {
-      const d = E.computeIndicators(c), xx = S.extras(c, d);
+      const d = dL, xx = xL;
       for (const a of approved) {
         const st = S.STRATEGIES.find(s => s.id === a.strategy);
         if (!st || L.positions.some(p => p.key === st.id)) continue;
@@ -267,7 +271,7 @@ async function main() {
         const entry = price + s * CONFIG.spreadPips * E.pipSize(CONFIG.symbol);
         const sl = entry - s * d.atr[idx] * ex.sl;
         const tp = ex.type === 'atr' ? entry + s * d.atr[idx] * ex.tp : entry + s * d.atr[idx] * 100; // 時間決済の手法は利確なし
-        const bars = ex.type === 'atr' ? ex.maxBars : ex.bars;
+        const bars = ex.type === 'atr' || ex.type === 'rule' ? ex.maxBars : ex.bars;
         const units = E.positionUnits({ balance: L.balance, riskPct: LT.riskPct / approved.length, entry, sl, leverage: LEVERAGE });
         if (!units) continue;
         L.positions.push({ key: st.id, dir, pattern: st.id, name: st.name, units, entry, sl, tp, barT: c[c.length - 1].t, openT: now, deadline: E.addMarketTime(now, bars * IV_MS) });
