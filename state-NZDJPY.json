@@ -11193,7 +11193,7 @@
    ]
   }
  ],
- "lastEvalT": 1797944400000,
+ "lastEvalT": 1797948000000,
  "adaptive": {
   "start": 100000,
   "balance": 95741.48476894859,
@@ -11903,16 +11903,16 @@
   "pickTried": "2026-12-01",
   "equity": 95741.48476894859
  },
- "reportDay": "2026-12-22",
+ "reportDay": "2026-12-23",
  "skipReview": {
   "n": 601,
   "wouldLose": 426,
   "wouldWin": 175
  },
  "version": 1,
- "lastRun": 1797951122325,
- "lastBarT": 1797948000000,
- "price": 87.11549,
+ "lastRun": 1797952023353,
+ "lastBarT": 1797951600000,
+ "price": 87.07763,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12021,7 +12021,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207374673792
+    "avgR": 0.1759320737470821
    }
   ]
  },
@@ -12124,7 +12124,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98616.86
+  "equity": 98692.57999999999
  },
  "newsfree": {
   "start": 100000,
