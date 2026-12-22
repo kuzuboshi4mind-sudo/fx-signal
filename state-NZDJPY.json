@@ -11832,7 +11832,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96088.30864381671
+  "equity": 96154.1886438167
  },
  "reportDay": "2026-12-22",
  "skipReview": {
@@ -11841,9 +11841,9 @@
   "wouldWin": 171
  },
  "version": 1,
- "lastRun": 1797934022725,
+ "lastRun": 1797934921561,
  "lastBarT": 1797933600000,
- "price": 86.88052,
+ "price": 86.86405,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -11936,7 +11936,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1918,
+  "events": 1919,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -12055,7 +12055,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99086.79999999999
+  "equity": 99119.73999999998
  },
  "newsfree": {
   "start": 100000,
