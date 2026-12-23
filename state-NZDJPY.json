@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1798030800000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 86.89364,
+   "sl": 87.00239387525585,
+   "tp": 86.67613224948833,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798027200000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -11336,7 +11352,7 @@
    ]
   }
  ],
- "lastEvalT": 1798027200000,
+ "lastEvalT": 1798030800000,
  "adaptive": {
   "start": 100000,
   "balance": 95741.48476894859,
@@ -12058,7 +12074,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 95809.3747689486
+  "equity": 95790.86476894858
  },
  "reportDay": "2026-12-23",
  "skipReview": {
@@ -12067,9 +12083,9 @@
   "wouldWin": 177
  },
  "version": 1,
- "lastRun": 1798033921520,
- "lastBarT": 1798030800000,
- "price": 86.88747,
+ "lastRun": 1798034821931,
+ "lastBarT": 1798034400000,
+ "price": 86.89364,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12183,7 +12199,7 @@
     "key": "with|range",
     "n": 17,
     "winRate": 0.47058823529411764,
-    "avgR": 0.37019360007355356
+    "avgR": 0.370193600073498
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -12191,7 +12207,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.1759320737473551
+    "avgR": 0.175932073743324
    },
    {
     "name": "MACD売りクロス",
@@ -12268,7 +12284,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12302,7 +12328,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99072.90000000001
+  "equity": 99060.55999999998
  },
  "newsfree": {
   "start": 100000,
