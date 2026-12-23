@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 77639.5756393344,
+  "balance": 76215.89121385285,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": {
-   "dir": "short",
-   "pattern": "bb_break_dn",
-   "name": "ボリバン下抜けブレイク",
-   "units": 7000,
-   "entry": 206.31072,
-   "sl": 206.5141034893545,
-   "tp": 205.933953021291,
-   "barT": 1798002000000,
-   "openT": 1798002421727,
-   "deadline": 1798088821727
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "bb_break_dn",
+    "name": "ボリバン下抜けブレイク",
+    "units": 7000,
+    "entry": 206.31072,
+    "sl": 206.5141034893545,
+    "tp": 205.933953021291,
+    "barT": 1798002000000,
+    "openT": 1798002421727,
+    "deadline": 1798088821727,
+    "exit": 206.5141034893545,
+    "closeT": 1798009200000,
+    "reason": "sl",
+    "pnl": -1423.6844254815537
+   },
    {
     "dir": "short",
     "pattern": "engulf_dn",
@@ -1006,7 +1011,7 @@
    "entry": 206.32494,
    "sl": 206.5156832401149,
    "tp": 205.9434535197702,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -1018,7 +1023,7 @@
    "entry": 206.32072,
    "sl": 206.5141034893545,
    "tp": 205.933953021291,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -13096,7 +13101,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 90921.25991978303
+  "equity": 90615.20991978308
  },
  "reportDay": "2026-12-23",
  "skipReview": {
@@ -13105,11 +13110,11 @@
   "wouldWin": 186
  },
  "version": 1,
- "lastRun": 1798010521704,
+ "lastRun": 1798011421618,
  "lastBarT": 1798009200000,
- "price": 206.40734,
- "equity": 76963.2356393344,
- "unreal": -676.3400000000104,
+ "price": 206.46855,
+ "equity": 76215.89121385285,
+ "unreal": 0,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -13205,7 +13210,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1816,
+  "events": 1818,
   "win": [
    {
     "name": "陰の包み足",
@@ -13275,33 +13280,40 @@
     "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "key": "with|range",
-    "n": 34,
-    "winRate": 0.4117647058823529,
-    "avgR": 0.2121604496716771
+    "n": 35,
+    "winRate": 0.4,
+    "avgR": 0.1767885693562379
    },
    {
-    "name": "ボリバン下抜けブレイク",
-    "dir": "short",
-    "key": "*",
-    "n": 101,
-    "winRate": 0.38613861386138615,
-    "avgR": 0.1542987032984953
+    "name": "上昇トレンドの押し目",
+    "dir": "long",
+    "key": "with|range",
+    "n": 117,
+    "winRate": 0.358974358974359,
+    "avgR": 0.13872488879075795
    }
   ]
  },
  "review": {
+  "ema_cross_dn": {
+   "n": 2,
+   "wins": 0,
+   "recentLosses": 2,
+   "streak": 2,
+   "suspended": false
+  },
+  "bb_break_dn": {
+   "n": 12,
+   "wins": 5,
+   "recentLosses": 4,
+   "streak": 3,
+   "suspended": true
+  },
   "engulf_dn": {
    "n": 30,
    "wins": 13,
    "recentLosses": 2,
    "streak": 0,
-   "suspended": false
-  },
-  "bb_break_dn": {
-   "n": 11,
-   "wins": 5,
-   "recentLosses": 3,
-   "streak": 2,
    "suspended": false
   },
   "donchian_up": {
@@ -13331,13 +13343,6 @@
    "recentLosses": 4,
    "streak": 4,
    "suspended": true
-  },
-  "ema_cross_dn": {
-   "n": 1,
-   "wins": 0,
-   "recentLosses": 1,
-   "streak": 1,
-   "suspended": false
   },
   "rsi_fall": {
    "n": 8,
@@ -13413,26 +13418,31 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98474.68425020284
+  "equity": 98535.89425020282
  },
  "newsfree": {
   "start": 100000,
-  "balance": 75707.30811087896,
+  "balance": 74283.62368539741,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": {
-   "dir": "short",
-   "pattern": "bb_break_dn",
-   "name": "ボリバン下抜けブレイク",
-   "units": 7000,
-   "entry": 206.31072,
-   "sl": 206.5141034893545,
-   "tp": 205.933953021291,
-   "barT": 1798002000000,
-   "openT": 1798002421727,
-   "deadline": 1798088821727
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "bb_break_dn",
+    "name": "ボリバン下抜けブレイク",
+    "units": 7000,
+    "entry": 206.31072,
+    "sl": 206.5141034893545,
+    "tp": 205.933953021291,
+    "barT": 1798002000000,
+    "openT": 1798002421727,
+    "deadline": 1798088821727,
+    "exit": 206.5141034893545,
+    "closeT": 1798009200000,
+    "reason": "sl",
+    "pnl": -1423.6844254815537
+   },
    {
     "dir": "short",
     "pattern": "engulf_dn",
@@ -14170,7 +14180,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 75030.96811087895,
+  "equity": 74283.62368539741,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
