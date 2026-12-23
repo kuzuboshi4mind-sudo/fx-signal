@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1798009200000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 86.7869,
+   "sl": 86.67506777338231,
+   "tp": 87.0105644532354,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798002000000,
    "pattern": "bb_revert_up",
    "name": "ボリバン下限から回帰",
@@ -11304,7 +11320,7 @@
    ]
   }
  ],
- "lastEvalT": 1798005600000,
+ "lastEvalT": 1798009200000,
  "adaptive": {
   "start": 100000,
   "balance": 95741.48476894859,
@@ -12021,9 +12037,9 @@
   "wouldWin": 177
  },
  "version": 1,
- "lastRun": 1798012321464,
- "lastBarT": 1798009200000,
- "price": 86.81565,
+ "lastRun": 1798013222348,
+ "lastBarT": 1798012800000,
+ "price": 86.7869,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12137,7 +12153,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207374551348
+    "avgR": 0.17593207374647207
    },
    {
     "name": "MACD売りクロス",
@@ -12214,7 +12230,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12248,7 +12274,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99216.53999999998
+  "equity": 99274.03999999998
  },
  "newsfree": {
   "start": 100000,
