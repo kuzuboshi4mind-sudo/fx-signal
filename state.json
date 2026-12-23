@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 92404.15860282269,
+  "balance": 91090.27389258523,
   "riskPct": 2,
   "startT": 1791866315262,
-  "pos": {
-   "dir": "short",
-   "pattern": "bb_revert_dn",
-   "name": "ボリバン上限から回帰",
-   "units": 14000,
-   "entry": 161.7306,
-   "sl": 161.8244489078741,
-   "tp": 161.5579021842518,
-   "barT": 1798023600000,
-   "openT": 1798024020442,
-   "deadline": 1798110420442
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "bb_revert_dn",
+    "name": "ボリバン上限から回帰",
+    "units": 14000,
+    "entry": 161.7306,
+    "sl": 161.8244489078741,
+    "tp": 161.5579021842518,
+    "barT": 1798023600000,
+    "openT": 1798024020442,
+    "deadline": 1798110420442,
+    "exit": 161.8244489078741,
+    "closeT": 1798030800000,
+    "reason": "sl",
+    "pnl": -1313.8847102374598
+   },
    {
     "dir": "short",
     "pattern": "engulf_dn",
@@ -734,7 +739,7 @@
    "entry": 161.7356,
    "sl": 161.8244489078741,
    "tp": 161.5579021842518,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -858,7 +863,7 @@
    "entry": 161.6465,
    "sl": 161.5588890211569,
    "tp": 161.82172195768624,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -874,7 +879,7 @@
    "entry": 161.6465,
    "sl": 161.5588890211569,
    "tp": 161.82172195768624,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11344,11 +11349,11 @@
  "lastEvalT": 1798027200000,
  "reportDay": "2026-12-23",
  "version": 1,
- "lastRun": 1798032120796,
+ "lastRun": 1798033020705,
  "lastBarT": 1798030800000,
- "price": 161.79882,
- "equity": 91449.07860282273,
- "unreal": -955.0799999999526,
+ "price": 161.82104,
+ "equity": 91090.27389258523,
+ "unreal": 0,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -11444,7 +11449,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1894,
+  "events": 1895,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -11482,9 +11487,9 @@
     "name": "ボリバン上限から回帰",
     "dir": "short",
     "key": "against|range",
-    "n": 58,
-    "winRate": 0.39655172413793105,
-    "avgR": 0.18970571044233292
+    "n": 59,
+    "winRate": 0.3898305084745763,
+    "avgR": 0.16906429745287935
    },
    {
     "name": "RSI売られすぎ反発",
@@ -11513,6 +11518,13 @@
   ]
  },
  "review": {
+  "bb_revert_dn": {
+   "n": 4,
+   "wins": 1,
+   "recentLosses": 3,
+   "streak": 3,
+   "suspended": true
+  },
   "engulf_dn": {
    "n": 15,
    "wins": 5,
@@ -11530,13 +11542,6 @@
   "macd_dn": {
    "n": 2,
    "wins": 0,
-   "recentLosses": 2,
-   "streak": 2,
-   "suspended": false
-  },
-  "bb_revert_dn": {
-   "n": 3,
-   "wins": 1,
    "recentLosses": 2,
    "streak": 2,
    "suspended": false
@@ -12683,9 +12688,9 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 556,
+  "n": 558,
   "wouldLose": 385,
-  "wouldWin": 171
+  "wouldWin": 173
  },
  "latest": {
   "start": 100000,
@@ -12983,26 +12988,31 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 98339.87552961141
+  "equity": 98562.07552961145
  },
  "newsfree": {
   "start": 100000,
-  "balance": 93294.24656943165,
+  "balance": 91980.36185919419,
   "riskPct": 2,
   "startT": 1793840366022,
-  "pos": {
-   "dir": "short",
-   "pattern": "bb_revert_dn",
-   "name": "ボリバン上限から回帰",
-   "units": 14000,
-   "entry": 161.7306,
-   "sl": 161.8244489078741,
-   "tp": 161.5579021842518,
-   "barT": 1798023600000,
-   "openT": 1798024020442,
-   "deadline": 1798110420442
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "bb_revert_dn",
+    "name": "ボリバン上限から回帰",
+    "units": 14000,
+    "entry": 161.7306,
+    "sl": 161.8244489078741,
+    "tp": 161.5579021842518,
+    "barT": 1798023600000,
+    "openT": 1798024020442,
+    "deadline": 1798110420442,
+    "exit": 161.8244489078741,
+    "closeT": 1798030800000,
+    "reason": "sl",
+    "pnl": -1313.8847102374598
+   },
    {
     "dir": "short",
     "pattern": "engulf_dn",
@@ -13388,6 +13398,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 92339.16656943169
+  "equity": 91980.36185919419
  }
 }
