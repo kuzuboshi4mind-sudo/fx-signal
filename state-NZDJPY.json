@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1798063200000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 86.98781,
+   "sl": 87.08828140306719,
+   "tp": 86.78686719386562,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798048800000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -11400,7 +11416,7 @@
    ]
   }
  ],
- "lastEvalT": 1798059600000,
+ "lastEvalT": 1798063200000,
  "adaptive": {
   "start": 100000,
   "balance": 95250.56791193952,
@@ -12134,9 +12150,9 @@
   "wouldWin": 179
  },
  "version": 1,
- "lastRun": 1798066322709,
- "lastBarT": 1798063200000,
- "price": 87.00079,
+ "lastRun": 1798067223300,
+ "lastBarT": 1798066800000,
+ "price": 86.98781,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12250,7 +12266,7 @@
     "key": "with|range",
     "n": 17,
     "winRate": 0.47058823529411764,
-    "avgR": 0.3701936000734775
+    "avgR": 0.37019360007342056
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -12258,7 +12274,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.1759320737418407
+    "avgR": 0.17593207373770867
    }
   ]
  },
@@ -12327,7 +12343,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12361,7 +12387,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98846.26
+  "equity": 98872.22
  },
  "newsfree": {
   "start": 100000,
