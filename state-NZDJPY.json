@@ -12090,7 +12090,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 95782.70476894859
+  "equity": 95752.7947689486
  },
  "reportDay": "2026-12-24",
  "skipReview": {
@@ -12099,9 +12099,9 @@
   "wouldWin": 177
  },
  "version": 1,
- "lastRun": 1798045621366,
+ "lastRun": 1798046521891,
  "lastBarT": 1798045200000,
- "price": 86.89636,
+ "price": 86.90633,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12300,17 +12300,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12344,7 +12334,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99055.12
+  "equity": 99035.18
  },
  "newsfree": {
   "start": 100000,
