@@ -11140,11 +11140,11 @@
  "lastEvalT": 1797984000000,
  "reportDay": "2026-12-23",
  "version": 1,
- "lastRun": 1797988020580,
+ "lastRun": 1797988920056,
  "lastBarT": 1797987600000,
- "price": 161.62909,
- "equity": 93731.86776305237,
- "unreal": -69.99999999993634,
+ "price": 161.66221,
+ "equity": 93268.18776305242,
+ "unreal": -533.6799999998902,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -11394,23 +11394,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13170,6 +13154,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 94621.95572966133
+  "equity": 94158.27572966139
  }
 }
