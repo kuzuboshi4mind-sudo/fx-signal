@@ -803,7 +803,7 @@
    "entry": 172.62676,
    "sl": 172.47312098722315,
    "tp": 172.93403802555363,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -819,7 +819,7 @@
    "entry": 172.76432,
    "sl": 172.92376278299042,
    "tp": 172.44543443401915,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -885,7 +885,7 @@
    "entry": 172.7576,
    "sl": 172.92440231159134,
    "tp": 172.42399537681732,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -935,7 +935,7 @@
    "entry": 172.75815,
    "sl": 172.9251448535448,
    "tp": 172.4241602929104,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -951,7 +951,7 @@
    "entry": 172.75815,
    "sl": 172.9251448535448,
    "tp": 172.4241602929104,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13048,18 +13048,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 111824.96047789884
+  "equity": 113104.2004778989
  },
  "reportDay": "2026-12-24",
  "skipReview": {
-  "n": 596,
-  "wouldLose": 394,
-  "wouldWin": 202
+  "n": 601,
+  "wouldLose": 398,
+  "wouldWin": 203
  },
  "version": 1,
- "lastRun": 1798063621667,
+ "lastRun": 1798064521671,
  "lastBarT": 1798063200000,
- "price": 172.62676,
+ "price": 172.94657,
  "equity": 126290.94343635121,
  "unreal": 0,
  "config": {
@@ -13157,7 +13157,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1835,
+  "events": 1840,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -13219,9 +13219,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 147,
-    "winRate": 0.3741496598639456,
-    "avgR": 0.12133731185119633
+    "n": 148,
+    "winRate": 0.3716216216216216,
+    "avgR": 0.11363932578818896
    },
    {
     "name": "MACD売りクロス",
@@ -13313,17 +13313,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
