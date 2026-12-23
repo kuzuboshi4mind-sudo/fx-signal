@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1798002000000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 86.7492,
+   "sl": 86.63853079043155,
+   "tp": 86.97053841913691,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797998400000,
    "pattern": "bb_break_dn",
    "name": "ボリバン下抜けブレイク",
@@ -11288,7 +11304,7 @@
    ]
   }
  ],
- "lastEvalT": 1797998400000,
+ "lastEvalT": 1798002000000,
  "adaptive": {
   "start": 100000,
   "balance": 95741.48476894859,
@@ -12005,9 +12021,9 @@
   "wouldWin": 177
  },
  "version": 1,
- "lastRun": 1798005121769,
- "lastBarT": 1798002000000,
- "price": 86.77206,
+ "lastRun": 1798006022903,
+ "lastBarT": 1798005600000,
+ "price": 86.7492,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12105,7 +12121,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1915,
+  "events": 1916,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -12121,7 +12137,15 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.1759320737479549
+    "avgR": 0.1759320737495978
+   },
+   {
+    "name": "MACD売りクロス",
+    "dir": "short",
+    "key": "against|range",
+    "n": 28,
+    "winRate": 0.35714285714285715,
+    "avgR": 0.1406565304781158
    }
   ]
  },
@@ -12190,7 +12214,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12224,7 +12258,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99303.72
+  "equity": 99349.43999999999
  },
  "newsfree": {
   "start": 100000,

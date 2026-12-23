@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 93801.86776305232,
+  "balance": 92404.15860282269,
   "riskPct": 2,
   "startT": 1791866315262,
-  "pos": {
-   "dir": "short",
-   "pattern": "engulf_dn",
-   "name": "陰の包み足",
-   "units": 14000,
-   "entry": 161.62409,
-   "sl": 161.72392636858783,
-   "tp": 161.43941726282432,
-   "barT": 1797987600000,
-   "openT": 1797988020580,
-   "deadline": 1798074420580
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 14000,
+    "entry": 161.62409,
+    "sl": 161.72392636858783,
+    "tp": 161.43941726282432,
+    "barT": 1797987600000,
+    "openT": 1797988020580,
+    "deadline": 1798074420580,
+    "exit": 161.72392636858783,
+    "closeT": 1798002000000,
+    "reason": "sl",
+    "pnl": -1397.709160229624
+   },
    {
     "dir": "short",
     "pattern": "engulf_dn",
@@ -711,6 +716,38 @@
  },
  "log": [
   {
+   "t": 1798002000000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 161.71488,
+   "sl": 161.62586980535997,
+   "tp": 161.89290038928004,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798002000000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 161.71488,
+   "sl": 161.62586980535997,
+   "tp": 161.89290038928004,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797998400000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -782,7 +819,7 @@
    "entry": 161.62909,
    "sl": 161.72392636858783,
    "tp": 161.43941726282432,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -794,7 +831,7 @@
    "entry": 161.62909,
    "sl": 161.72392636858783,
    "tp": 161.43941726282432,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11201,14 +11238,14 @@
    ]
   }
  ],
- "lastEvalT": 1797998400000,
+ "lastEvalT": 1798002000000,
  "reportDay": "2026-12-23",
  "version": 1,
- "lastRun": 1798005120352,
- "lastBarT": 1798002000000,
- "price": 161.71548,
- "equity": 92522.40776305206,
- "unreal": -1279.460000000256,
+ "lastRun": 1798006020862,
+ "lastBarT": 1798005600000,
+ "price": 161.71488,
+ "equity": 92404.15860282269,
+ "unreal": 0,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -11304,7 +11341,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1895,
+  "events": 1896,
   "win": [
    {
     "name": "MACD買いクロス",
@@ -11326,9 +11363,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "against|range",
-    "n": 58,
-    "winRate": 0.41379310344827586,
-    "avgR": 0.2209354554237113
+    "n": 59,
+    "winRate": 0.4067796610169492,
+    "avgR": 0.19989862166468833
    },
    {
     "name": "ボリバン上限から回帰",
@@ -11336,7 +11373,7 @@
     "key": "against|range",
     "n": 58,
     "winRate": 0.39655172413793105,
-    "avgR": 0.18970571044220874
+    "avgR": 0.18970571044222204
    },
    {
     "name": "RSI売られすぎ反発",
@@ -11344,7 +11381,7 @@
     "key": "*",
     "n": 35,
     "winRate": 0.37142857142857144,
-    "avgR": 0.17190338454195933
+    "avgR": 0.17190338454237367
    },
    {
     "name": "陰の包み足",
@@ -11360,24 +11397,16 @@
     "key": "*",
     "n": 90,
     "winRate": 0.34444444444444444,
-    "avgR": 0.07389926159243584
-   },
-   {
-    "name": "ボリバン上抜けブレイク",
-    "dir": "long",
-    "key": "*",
-    "n": 97,
-    "winRate": 0.35051546391752575,
-    "avgR": 0.051743805942246424
+    "avgR": 0.0738992615925973
    }
   ]
  },
  "review": {
   "engulf_dn": {
-   "n": 14,
+   "n": 15,
    "wins": 5,
    "recentLosses": 3,
-   "streak": 1,
+   "streak": 2,
    "suspended": false
   },
   "bb_revert_up": {
@@ -11458,7 +11487,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -12543,15 +12591,29 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 552,
-  "wouldLose": 383,
+  "n": 553,
+  "wouldLose": 384,
   "wouldWin": 169
  },
  "latest": {
   "start": 100000,
   "balance": 97550.47552961124,
   "startT": 1792033735611,
-  "positions": [],
+  "positions": [
+   {
+    "key": "aroon_cross",
+    "dir": "long",
+    "pattern": "aroon_cross",
+    "name": "アルーン（25本）の交差",
+    "units": 10000,
+    "entry": 161.71988,
+    "sl": 161.54185961071994,
+    "tp": 170.6208994640031,
+    "barT": 1798005600000,
+    "openT": 1798006020862,
+    "deadline": 1798466820862
+   }
+  ],
   "trades": [
    {
     "key": "vol_breakout",
@@ -12829,26 +12891,31 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 97550.47552961124
+  "equity": 97500.47552961129
  },
  "newsfree": {
   "start": 100000,
-  "balance": 94691.95572966128,
+  "balance": 93294.24656943165,
   "riskPct": 2,
   "startT": 1793840366022,
-  "pos": {
-   "dir": "short",
-   "pattern": "engulf_dn",
-   "name": "陰の包み足",
-   "units": 14000,
-   "entry": 161.62409,
-   "sl": 161.72392636858783,
-   "tp": 161.43941726282432,
-   "barT": 1797987600000,
-   "openT": 1797988020580,
-   "deadline": 1798074420580
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 14000,
+    "entry": 161.62409,
+    "sl": 161.72392636858783,
+    "tp": 161.43941726282432,
+    "barT": 1797987600000,
+    "openT": 1797988020580,
+    "deadline": 1798074420580,
+    "exit": 161.72392636858783,
+    "closeT": 1798002000000,
+    "reason": "sl",
+    "pnl": -1397.709160229624
+   },
    {
     "dir": "short",
     "pattern": "engulf_dn",
@@ -13218,6 +13285,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 93412.49572966102
+  "equity": 93294.24656943165
  }
 }
