@@ -476,6 +476,38 @@
  },
  "log": [
   {
+   "t": 1798048800000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 86.94343,
+   "sl": 86.8390916175824,
+   "tp": 87.15210676483521,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798048800000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 86.94343,
+   "sl": 86.8390916175824,
+   "tp": 87.15210676483521,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798041600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -11368,7 +11400,7 @@
    ]
   }
  ],
- "lastEvalT": 1798045200000,
+ "lastEvalT": 1798048800000,
  "adaptive": {
   "start": 100000,
   "balance": 95741.48476894859,
@@ -12090,7 +12122,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 95636.45476894859
+  "equity": 95641.49476894857
  },
  "reportDay": "2026-12-24",
  "skipReview": {
@@ -12099,9 +12131,9 @@
   "wouldWin": 177
  },
  "version": 1,
- "lastRun": 1798051923317,
- "lastBarT": 1798048800000,
- "price": 86.94511,
+ "lastRun": 1798052823228,
+ "lastBarT": 1798052400000,
+ "price": 86.94343,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12215,7 +12247,7 @@
     "key": "with|range",
     "n": 17,
     "winRate": 0.47058823529411764,
-    "avgR": 0.3701936000736353
+    "avgR": 0.3701936000736307
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -12223,7 +12255,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207375328537
+    "avgR": 0.17593207375295114
    },
    {
     "name": "MACD売りクロス",
@@ -12300,7 +12332,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12334,7 +12385,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98957.62
+  "equity": 98960.97999999998
  },
  "newsfree": {
   "start": 100000,
