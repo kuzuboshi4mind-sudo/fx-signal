@@ -58,6 +58,10 @@ const VARIANTS = {
   // 2026-11-28：損切り幅を広げる（仮説2.5）。本番の形（発表停止・窓開け込み・実測コスト）で再審査
   ev_sl15: { tp: 3, sl: 1.5, maxBars: 36, minER: 0, ev: 'skip', gap: true },
   ev_sl2: { tp: 4, sl: 2, maxBars: 48, minER: 0, ev: 'skip', gap: true },
+  // 2026-12-23（ユーザーの質問）：利確は今のまま（ATR×2）、損切りだけ遠くして「戻るまで持つ」
+  ev_hold3: { tp: 2, sl: 3, maxBars: 72, minER: 0, ev: 'skip', gap: true },
+  ev_hold5: { tp: 2, sl: 5, maxBars: 120, minER: 0, ev: 'skip', gap: true },
+  ev_hold10: { tp: 2, sl: 10, maxBars: 240, minER: 0, ev: 'skip', gap: true },
   // 2026-12-12：「優位性なし」（学習で勝ちとも負けとも言えない）だけが理由の見送りが、実運用の答え合わせでわずかにプラス → 入れたらどうなるか
   ev_nt: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', gap: true, allowNeutral: true },
   // 2026-12-18：今の本番の形（発表前後は新規なし＋窓開けを数える）に、保有中に発表が来るなら1時間前に手じまうを加える
