@@ -11320,7 +11320,7 @@
    ]
   }
  ],
- "lastEvalT": 1798012800000,
+ "lastEvalT": 1798016400000,
  "adaptive": {
   "start": 100000,
   "balance": 95741.48476894859,
@@ -12037,9 +12037,9 @@
   "wouldWin": 177
  },
  "version": 1,
- "lastRun": 1798019521662,
- "lastBarT": 1798016400000,
- "price": 86.8362,
+ "lastRun": 1798020422593,
+ "lastBarT": 1798020000000,
+ "price": 86.85214,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12137,7 +12137,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1914,
+  "events": 1912,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -12153,7 +12153,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207374447117
+    "avgR": 0.17593207374588307
    },
    {
     "name": "MACD売りクロス",
@@ -12264,7 +12264,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99175.43999999997
+  "equity": 99143.55999999998
  },
  "newsfree": {
   "start": 100000,
