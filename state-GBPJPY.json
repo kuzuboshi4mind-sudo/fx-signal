@@ -13071,7 +13071,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 91365.91991978306
+  "equity": 91358.11991978306
  },
  "reportDay": "2026-12-23",
  "skipReview": {
@@ -13080,11 +13080,11 @@
   "wouldWin": 186
  },
  "version": 1,
- "lastRun": 1798002421727,
+ "lastRun": 1798003321805,
  "lastBarT": 1798002000000,
- "price": 206.32072,
- "equity": 77569.57563933446,
- "unreal": -69.99999999993634,
+ "price": 206.32332,
+ "equity": 77551.37563933447,
+ "unreal": -88.19999999994366,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -13336,14 +13336,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13395,7 +13388,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98388.06425020283
+  "equity": 98390.66425020283
  },
  "newsfree": {
   "start": 100000,
@@ -14152,7 +14145,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 75637.30811087902,
+  "equity": 75619.10811087902,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"

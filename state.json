@@ -11204,11 +11204,11 @@
  "lastEvalT": 1797998400000,
  "reportDay": "2026-12-23",
  "version": 1,
- "lastRun": 1798002420938,
+ "lastRun": 1798003321023,
  "lastBarT": 1798002000000,
- "price": 161.6465,
- "equity": 93488.12776305221,
- "unreal": -313.7400000001094,
+ "price": 161.65764,
+ "equity": 93332.16776305244,
+ "unreal": -469.6999999998752,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -11458,25 +11458,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ゴールデンクロス(EMA20/50)",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13236,6 +13218,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 94378.21572966117
+  "equity": 94222.2557296614
  }
 }
