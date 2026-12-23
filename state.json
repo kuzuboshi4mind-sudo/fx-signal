@@ -739,7 +739,7 @@
    "entry": 161.89829,
    "sl": 161.98384372935158,
    "tp": 161.72718254129686,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -827,7 +827,7 @@
    "entry": 161.78195,
    "sl": 161.6903426867259,
    "tp": 161.96516462654822,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -843,7 +843,7 @@
    "entry": 161.78195,
    "sl": 161.6903426867259,
    "tp": 161.96516462654822,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11409,9 +11409,9 @@
  "lastEvalT": 1798041600000,
  "reportDay": "2026-12-24",
  "version": 1,
- "lastRun": 1798047420604,
+ "lastRun": 1798048320124,
  "lastBarT": 1798045200000,
- "price": 161.76504,
+ "price": 161.67467,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11509,7 +11509,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1904,
+  "events": 1908,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -11547,9 +11547,9 @@
     "name": "ボリバン上限から回帰",
     "dir": "short",
     "key": "against|range",
-    "n": 59,
-    "winRate": 0.3898305084745763,
-    "avgR": 0.16906429745279725
+    "n": 60,
+    "winRate": 0.4,
+    "avgR": 0.19909286911260599
    },
    {
     "name": "RSI売られすぎ反発",
@@ -11587,11 +11587,11 @@
  },
  "review": {
   "bb_revert_dn": {
-   "n": 4,
-   "wins": 1,
+   "n": 5,
+   "wins": 2,
    "recentLosses": 3,
-   "streak": 3,
-   "suspended": true
+   "streak": 0,
+   "suspended": false
   },
   "engulf_dn": {
    "n": 15,
@@ -12756,8 +12756,8 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 568,
-  "wouldLose": 388,
+  "n": 570,
+  "wouldLose": 390,
   "wouldWin": 180
  },
  "latest": {
@@ -13056,7 +13056,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 98002.07552961133
+  "equity": 97098.37552961126
  },
  "newsfree": {
   "start": 100000,

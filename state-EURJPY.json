@@ -820,7 +820,7 @@
    "entry": 172.7576,
    "sl": 172.59079768840866,
    "tp": 173.09120462318268,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -903,7 +903,7 @@
    "entry": 172.89262,
    "sl": 173.06268308062218,
    "tp": 172.55249383875562,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -920,7 +920,7 @@
    "entry": 172.75446,
    "sl": 172.59683264022516,
    "tp": 173.06971471954967,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -936,7 +936,7 @@
    "entry": 172.75446,
    "sl": 172.59683264022516,
    "tp": 173.06971471954967,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11788,9 +11788,10 @@
  "lastEvalT": 1798041600000,
  "adaptive": {
   "start": 100000,
-  "balance": 112443.4598920781,
+  "balance": 111775.48047789893,
   "startT": 1791953874927,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -11802,10 +11803,12 @@
     "tp": 173.2651345606344,
     "barT": 1798030800000,
     "openT": 1798031221135,
-    "deadline": 1798117621135
-   }
-  ],
-  "trades": [
+    "deadline": 1798117621135,
+    "exit": 172.5971551464552,
+    "closeT": 1798045200000,
+    "reason": "sl",
+    "pnl": -667.9794141791717
+   },
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -12949,18 +12952,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 112320.6198920781
+  "equity": 111775.48047789893
  },
  "reportDay": "2026-12-24",
  "skipReview": {
-  "n": 590,
-  "wouldLose": 389,
-  "wouldWin": 201
+  "n": 594,
+  "wouldLose": 392,
+  "wouldWin": 202
  },
  "version": 1,
- "lastRun": 1798047420926,
+ "lastRun": 1798048321046,
  "lastBarT": 1798045200000,
- "price": 172.73344,
+ "price": 172.61731,
  "equity": 126290.94343635121,
  "unreal": 0,
  "config": {
@@ -13058,7 +13061,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1833,
+  "events": 1834,
   "win": [
    {
     "name": "RSI買われすぎ反落",
