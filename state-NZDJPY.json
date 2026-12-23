@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797987600000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 87.10161,
+   "sl": 87.00474210690166,
+   "tp": 87.29534578619668,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797980400000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -499,7 +515,7 @@
    "entry": 87.02518,
    "sl": 87.13743244803202,
    "tp": 86.800675103936,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11225,7 +11241,7 @@
    ]
   }
  ],
- "lastEvalT": 1797984000000,
+ "lastEvalT": 1797987600000,
  "adaptive": {
   "start": 100000,
   "balance": 95741.48476894859,
@@ -11937,14 +11953,14 @@
  },
  "reportDay": "2026-12-23",
  "skipReview": {
-  "n": 602,
-  "wouldLose": 427,
+  "n": 603,
+  "wouldLose": 428,
   "wouldWin": 175
  },
  "version": 1,
- "lastRun": 1797990721714,
- "lastBarT": 1797987600000,
- "price": 87.11807,
+ "lastRun": 1797991622790,
+ "lastBarT": 1797991200000,
+ "price": 87.10161,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12058,7 +12074,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207374448075
+    "avgR": 0.17593207374610592
    }
   ]
  },
@@ -12127,7 +12143,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12161,7 +12187,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98611.69999999998
+  "equity": 98644.62000000001
  },
  "newsfree": {
   "start": 100000,
