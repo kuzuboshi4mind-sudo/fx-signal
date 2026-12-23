@@ -12174,9 +12174,9 @@
   "wouldWin": 198
  },
  "version": 1,
- "lastRun": 1797995222262,
+ "lastRun": 1797996121516,
  "lastBarT": 1797994800000,
- "price": 105.06985,
+ "price": 105.04788,
  "equity": 117711.70249491147,
  "unreal": 0,
  "config": {
@@ -12274,7 +12274,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1917,
+  "events": 1919,
   "win": [
    {
     "name": "デッドクロス(EMA20/50)",
@@ -12428,18 +12428,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
