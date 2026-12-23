@@ -1030,7 +1030,7 @@
    "entry": 206.63838,
    "sl": 206.83059416516855,
    "tp": 206.25395166966294,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -13096,7 +13096,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 91584.5599197831
+  "equity": 91617.359919783
  },
  "reportDay": "2026-12-23",
  "skipReview": {
@@ -13105,11 +13105,11 @@
   "wouldWin": 186
  },
  "version": 1,
- "lastRun": 1798006921028,
+ "lastRun": 1798007821466,
  "lastBarT": 1798005600000,
- "price": 206.27468,
- "equity": 77891.8556393345,
- "unreal": 252.28000000009843,
+ "price": 206.26812,
+ "equity": 77937.77563933436,
+ "unreal": 298.1999999999516,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -13291,8 +13291,8 @@
  },
  "review": {
   "engulf_dn": {
-   "n": 29,
-   "wins": 12,
+   "n": 30,
+   "wins": 13,
    "recentLosses": 2,
    "streak": 0,
    "suspended": false
@@ -13413,7 +13413,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98342.02425020283
+  "equity": 98335.46425020284
  },
  "newsfree": {
   "start": 100000,
@@ -14170,7 +14170,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 75959.58811087906,
+  "equity": 76005.50811087892,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
