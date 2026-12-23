@@ -836,7 +836,7 @@
    "entry": 105.11613,
    "sl": 105.21905364823142,
    "tp": 104.91028270353716,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -917,7 +917,7 @@
    "entry": 105.02801,
    "sl": 104.9108842499928,
    "tp": 105.26226150001439,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12185,14 +12185,14 @@
  },
  "reportDay": "2026-12-23",
  "skipReview": {
-  "n": 556,
-  "wouldLose": 358,
-  "wouldWin": 198
+  "n": 558,
+  "wouldLose": 359,
+  "wouldWin": 199
  },
  "version": 1,
- "lastRun": 1797998822548,
+ "lastRun": 1797999721722,
  "lastBarT": 1797998400000,
- "price": 104.94461,
+ "price": 104.90871,
  "equity": 117711.70249491147,
  "unreal": 0,
  "config": {
@@ -12444,17 +12444,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,

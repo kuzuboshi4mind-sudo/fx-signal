@@ -858,7 +858,7 @@
    "entry": 172.90924,
    "sl": 172.7217769359754,
    "tp": 173.28416612804918,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12725,20 +12725,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 114269.97852397656
+  "equity": 114309.01852397657
  },
  "reportDay": "2026-12-23",
  "skipReview": {
-  "n": 584,
-  "wouldLose": 385,
+  "n": 585,
+  "wouldLose": 386,
   "wouldWin": 199
  },
  "version": 1,
- "lastRun": 1797998821483,
+ "lastRun": 1797999720759,
  "lastBarT": 1797998400000,
- "price": 172.75886,
- "equity": 129919.99460053454,
- "unreal": 1087.9500000000064,
+ "price": 172.71982,
+ "equity": 130505.59460053453,
+ "unreal": 1673.5500000000059,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -12834,7 +12834,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1827,
+  "events": 1828,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -12990,17 +12990,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13621,6 +13611,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 115639.54212119675
+  "equity": 116147.06212119675
  }
 }
