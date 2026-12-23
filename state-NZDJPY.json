@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1797980400000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 87.11935,
+   "sl": 87.02409090504571,
+   "tp": 87.30986818990857,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1797951600000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -11209,7 +11225,7 @@
    ]
   }
  ],
- "lastEvalT": 1797976800000,
+ "lastEvalT": 1797980400000,
  "adaptive": {
   "start": 100000,
   "balance": 95741.48476894859,
@@ -11926,9 +11942,9 @@
   "wouldWin": 175
  },
  "version": 1,
- "lastRun": 1797983522217,
- "lastBarT": 1797980400000,
- "price": 87.09777,
+ "lastRun": 1797984422558,
+ "lastBarT": 1797984000000,
+ "price": 87.11935,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12042,7 +12058,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207374212563
+    "avgR": 0.17593207374299305
    }
   ]
  },
@@ -12111,7 +12127,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12141,11 +12167,11 @@
    }
   ],
   "trades": [],
-  "lastDay": "2026-12-22",
+  "lastDay": "2026-12-23",
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98652.3
+  "equity": 98609.14
  },
  "newsfree": {
   "start": 100000,
