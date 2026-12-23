@@ -476,6 +476,21 @@
  },
  "log": [
   {
+   "t": 1797998400000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 86.69928,
+   "sl": 86.80961607184295,
+   "tp": 86.4786078563141,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1797991200000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -11273,7 +11288,7 @@
    ]
   }
  ],
- "lastEvalT": 1797994800000,
+ "lastEvalT": 1797998400000,
  "adaptive": {
   "start": 100000,
   "balance": 95741.48476894859,
@@ -11990,9 +12005,9 @@
   "wouldWin": 177
  },
  "version": 1,
- "lastRun": 1798001521733,
- "lastBarT": 1797998400000,
- "price": 86.73044,
+ "lastRun": 1798002422702,
+ "lastBarT": 1798002000000,
+ "price": 86.69928,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12106,7 +12121,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207374865738
+    "avgR": 0.1759320737479549
    }
   ]
  },
@@ -12175,7 +12190,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12209,7 +12233,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99386.95999999999
+  "equity": 99449.27999999998
  },
  "newsfree": {
   "start": 100000,
