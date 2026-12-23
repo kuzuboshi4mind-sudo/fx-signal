@@ -12150,9 +12150,9 @@
   "wouldWin": 179
  },
  "version": 1,
- "lastRun": 1798067223300,
+ "lastRun": 1798068122797,
  "lastBarT": 1798066800000,
- "price": 86.98781,
+ "price": 86.98195,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12343,17 +12343,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12387,7 +12377,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98872.22
+  "equity": 98883.94
  },
  "newsfree": {
   "start": 100000,
