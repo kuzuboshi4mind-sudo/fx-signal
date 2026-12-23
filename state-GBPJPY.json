@@ -1022,7 +1022,7 @@
    "entry": 206.69499,
    "sl": 206.88962980102386,
    "tp": 206.30571039795225,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -1062,7 +1062,7 @@
    "entry": 206.79888,
    "sl": 207.04030663337488,
    "tp": 206.31602673325023,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13048,18 +13048,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 91201.66991978302
+  "equity": 91424.62991978302
  },
  "reportDay": "2026-12-23",
  "skipReview": {
-  "n": 538,
+  "n": 539,
   "wouldLose": 353,
-  "wouldWin": 185
+  "wouldWin": 186
  },
  "version": 1,
- "lastRun": 1798000621303,
+ "lastRun": 1798001521094,
  "lastBarT": 1797998400000,
- "price": 206.37547,
+ "price": 206.30115,
  "equity": 77639.5756393344,
  "unreal": 0,
  "config": {
@@ -13157,7 +13157,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1813,
+  "events": 1815,
   "win": [
    {
     "name": "陰の包み足",
@@ -13184,6 +13184,14 @@
     "avgR": 0.412234536054721
    },
    {
+    "name": "陰の包み足",
+    "dir": "short",
+    "key": "*",
+    "n": 137,
+    "winRate": 0.4306569343065693,
+    "avgR": 0.28413496611551486
+   },
+   {
     "name": "RSI買われすぎ反落",
     "dir": "short",
     "key": "against|trend",
@@ -13194,10 +13202,10 @@
    {
     "name": "陰の包み足",
     "dir": "short",
-    "key": "*",
-    "n": 136,
-    "winRate": 0.4264705882352941,
-    "avgR": 0.27170857762741524
+    "key": "with|range",
+    "n": 33,
+    "winRate": 0.42424242424242425,
+    "avgR": 0.24967160003913924
    },
    {
     "name": "20本高値ブレイク",
@@ -13224,14 +13232,6 @@
     "avgR": 0.2121604496578082
    },
    {
-    "name": "陰の包み足",
-    "dir": "short",
-    "key": "with|range",
-    "n": 32,
-    "winRate": 0.40625,
-    "avgR": 0.19578246877482924
-   },
-   {
     "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "key": "*",
@@ -13243,8 +13243,8 @@
  },
  "review": {
   "engulf_dn": {
-   "n": 28,
-   "wins": 11,
+   "n": 29,
+   "wins": 12,
    "recentLosses": 2,
    "streak": 0,
    "suspended": false
@@ -13365,7 +13365,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98442.81425020285
+  "equity": 98368.49425020284
  },
  "newsfree": {
   "start": 100000,
