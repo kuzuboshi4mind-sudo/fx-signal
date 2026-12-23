@@ -476,6 +476,22 @@
  },
  "log": [
   {
+   "t": 1798027200000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 86.9201,
+   "sl": 86.8110073651091,
+   "tp": 87.1382852697818,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798009200000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -11320,12 +11336,26 @@
    ]
   }
  ],
- "lastEvalT": 1798023600000,
+ "lastEvalT": 1798027200000,
  "adaptive": {
   "start": 100000,
   "balance": 95741.48476894859,
   "startT": 1791967923493,
-  "positions": [],
+  "positions": [
+   {
+    "key": "pullback_up|short|2|1.5",
+    "dir": "short",
+    "pattern": "pullback_up",
+    "name": "上昇トレンドの押し目（逆向き）",
+    "units": 3000,
+    "entry": 86.9101,
+    "sl": 87.07373895233636,
+    "tp": 86.6919147302182,
+    "barT": 1798030800000,
+    "openT": 1798031222317,
+    "deadline": 1798117622317
+   }
+  ],
   "trades": [
    {
     "key": "pullback_up|short|2|1.5",
@@ -12028,7 +12058,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 95741.48476894859
+  "equity": 95711.48476894858
  },
  "reportDay": "2026-12-23",
  "skipReview": {
@@ -12037,9 +12067,9 @@
   "wouldWin": 177
  },
  "version": 1,
- "lastRun": 1798030321809,
- "lastBarT": 1798027200000,
- "price": 86.95502,
+ "lastRun": 1798031222317,
+ "lastBarT": 1798030800000,
+ "price": 86.9201,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12137,7 +12167,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1910,
+  "events": 1909,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -12153,7 +12183,7 @@
     "key": "with|range",
     "n": 17,
     "winRate": 0.47058823529411764,
-    "avgR": 0.3701936000735242
+    "avgR": 0.37019360007355356
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -12161,7 +12191,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207374522665
+    "avgR": 0.1759320737473551
    },
    {
     "name": "MACD売りクロス",
@@ -12238,7 +12268,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12272,7 +12312,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98937.79999999999
+  "equity": 99007.63999999998
  },
  "newsfree": {
   "start": 100000,
