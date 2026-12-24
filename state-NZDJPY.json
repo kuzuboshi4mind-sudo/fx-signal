@@ -12515,7 +12515,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 97146.68061623453
+  "equity": 96895.88061623451
  },
  "reportDay": "2026-12-25",
  "skipReview": {
@@ -12524,11 +12524,11 @@
   "wouldWin": 187
  },
  "version": 1,
- "lastRun": 1798153622773,
+ "lastRun": 1798154522762,
  "lastBarT": 1798153200000,
- "price": 87.32069,
- "equity": 101441.95293579603,
- "unreal": -282.71000000010815,
+ "price": 87.28934,
+ "equity": 101974.90293579608,
+ "unreal": 250.23999999994828,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -12717,17 +12717,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13042,6 +13032,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 94580.95353827479
+  "equity": 95082.55353827483
  }
 }
