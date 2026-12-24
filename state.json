@@ -732,6 +732,23 @@
  },
  "log": [
   {
+   "t": 1798095600000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 161.92884,
+   "sl": 161.83777331102513,
+   "tp": 162.11097337794973,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798084800000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -11486,12 +11503,12 @@
    ]
   }
  ],
- "lastEvalT": 1798092000000,
+ "lastEvalT": 1798095600000,
  "reportDay": "2026-12-24",
  "version": 1,
- "lastRun": 1798098720261,
- "lastBarT": 1798095600000,
- "price": 161.91713,
+ "lastRun": 1798099620114,
+ "lastBarT": 1798099200000,
+ "price": 161.92884,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11588,7 +11605,7 @@
   }
  },
  "learned": {
-  "bars": 3562,
+  "bars": 3563,
   "events": 1905,
   "win": [
    {
@@ -11751,7 +11768,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -12842,9 +12870,10 @@
  },
  "latest": {
   "start": 100000,
-  "balance": 97550.47552961124,
+  "balance": 99640.07552961144,
   "startT": 1792033735611,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "aroon_cross",
     "dir": "long",
@@ -12856,10 +12885,12 @@
     "tp": 170.6208994640031,
     "barT": 1798005600000,
     "openT": 1798006020862,
-    "deadline": 1798466820862
-   }
-  ],
-  "trades": [
+    "deadline": 1798466820862,
+    "exit": 161.92884,
+    "closeT": 1798099620114,
+    "reason": "rule",
+    "pnl": 2089.600000000189
+   },
    {
     "key": "vol_breakout",
     "dir": "short",
@@ -13136,7 +13167,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 99522.97552961121
+  "equity": 99640.07552961144
  },
  "newsfree": {
   "start": 100000,

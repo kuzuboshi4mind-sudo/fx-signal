@@ -1004,6 +1004,37 @@
  },
  "log": [
   {
+   "t": 1798095600000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 206.77812,
+   "sl": 206.600349002719,
+   "tp": 207.13366199456195,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1798095600000,
+   "pattern": "ema_cross_up",
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "entry": 206.77812,
+   "sl": 206.600349002719,
+   "tp": 207.13366199456195,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798092000000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -11551,7 +11582,7 @@
    ]
   }
  ],
- "lastEvalT": 1798092000000,
+ "lastEvalT": 1798095600000,
  "adaptive": {
   "start": 100000,
   "balance": 91198.61001604245,
@@ -13288,9 +13319,9 @@
   "wouldWin": 190
  },
  "version": 1,
- "lastRun": 1798098721066,
- "lastBarT": 1798095600000,
- "price": 206.78532,
+ "lastRun": 1798099621143,
+ "lastBarT": 1798099200000,
+ "price": 206.77812,
  "equity": 76215.89121385285,
  "unreal": 0,
  "config": {
@@ -13387,7 +13418,7 @@
   }
  },
  "learned": {
-  "bars": 3562,
+  "bars": 3563,
   "events": 1815,
   "win": [
    {
@@ -13544,7 +13575,25 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13596,7 +13645,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98852.66425020286
+  "equity": 98845.46425020284
  },
  "newsfree": {
   "start": 100000,

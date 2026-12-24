@@ -796,6 +796,54 @@
  },
  "log": [
   {
+   "t": 1798095600000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 173.03474,
+   "sl": 172.88800887931242,
+   "tp": 173.32820224137518,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1798095600000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 173.03474,
+   "sl": 172.88800887931242,
+   "tp": 173.32820224137518,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798095600000,
+   "pattern": "ema_cross_up",
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "entry": 173.03474,
+   "sl": 172.88800887931242,
+   "tp": 173.32820224137518,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798092000000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -11981,7 +12029,7 @@
    ]
   }
  ],
- "lastEvalT": 1798092000000,
+ "lastEvalT": 1798095600000,
  "adaptive": {
   "start": 100000,
   "balance": 111775.48047789893,
@@ -13162,7 +13210,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 113364.28047789892
+  "equity": 113456.88047789887
  },
  "reportDay": "2026-12-24",
  "skipReview": {
@@ -13171,9 +13219,9 @@
   "wouldWin": 205
  },
  "version": 1,
- "lastRun": 1798098720723,
- "lastBarT": 1798095600000,
- "price": 173.01159,
+ "lastRun": 1798099620776,
+ "lastBarT": 1798099200000,
+ "price": 173.03474,
  "equity": 126290.94343635121,
  "unreal": 0,
  "config": {
@@ -13270,7 +13318,7 @@
   }
  },
  "learned": {
-  "bars": 3562,
+  "bars": 3563,
   "events": 1840,
   "win": [
    {
@@ -13427,7 +13475,35 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
