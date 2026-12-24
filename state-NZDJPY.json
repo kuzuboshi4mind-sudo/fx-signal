@@ -487,6 +487,22 @@
  },
  "log": [
   {
+   "t": 1798142400000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 87.27382,
+   "sl": 87.36550237051173,
+   "tp": 87.09045525897652,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798138800000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -11701,7 +11717,7 @@
    ]
   }
  ],
- "lastEvalT": 1798138800000,
+ "lastEvalT": 1798142400000,
  "adaptive": {
   "start": 100000,
   "balance": 96438.78061623462,
@@ -12470,7 +12486,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96736.0806162346
+  "equity": 96624.24061623457
  },
  "reportDay": "2026-12-25",
  "skipReview": {
@@ -12479,11 +12495,11 @@
   "wouldWin": 187
  },
  "version": 1,
- "lastRun": 1798145521675,
- "lastBarT": 1798142400000,
- "price": 87.28314,
- "equity": 102080.30293579596,
- "unreal": 355.63999999982343,
+ "lastRun": 1798146422094,
+ "lastBarT": 1798146000000,
+ "price": 87.27382,
+ "equity": 102238.742935796,
+ "unreal": 514.0799999998649,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -12578,7 +12594,7 @@
   }
  },
  "learned": {
-  "bars": 3575,
+  "bars": 3576,
   "events": 1927,
   "win": [
    {
@@ -12672,7 +12688,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12987,6 +13013,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 95181.75353827473
+  "equity": 95330.87353827475
  }
 }

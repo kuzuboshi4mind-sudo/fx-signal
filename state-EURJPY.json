@@ -807,6 +807,18 @@
  },
  "log": [
   {
+   "t": 1798142400000,
+   "pattern": "rsi_fall",
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "entry": 173.32441,
+   "sl": 173.4651453988581,
+   "tp": 173.0429392022838,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1798128000000,
    "pattern": "rsi_fall",
    "name": "RSI買われすぎ反落",
@@ -12159,7 +12171,7 @@
    ]
   }
  ],
- "lastEvalT": 1798138800000,
+ "lastEvalT": 1798142400000,
  "adaptive": {
   "start": 100000,
   "balance": 113847.29766420246,
@@ -13357,7 +13369,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 113856.3776642025
+  "equity": 114001.37766420247
  },
  "reportDay": "2026-12-25",
  "skipReview": {
@@ -13366,11 +13378,11 @@
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798145520977,
- "lastBarT": 1798142400000,
- "price": 173.36066,
- "equity": 126504.69343635127,
- "unreal": 213.7500000000614,
+ "lastRun": 1798146420927,
+ "lastBarT": 1798146000000,
+ "price": 173.32441,
+ "equity": 127048.44343635121,
+ "unreal": 757.4999999999932,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -13465,7 +13477,7 @@
   }
  },
  "learned": {
-  "bars": 3575,
+  "bars": 3576,
   "events": 1850,
   "win": [
    {
@@ -13622,7 +13634,14 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14259,6 +14278,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 112693.86444557126
+  "equity": 113201.3644455712
  }
 }
