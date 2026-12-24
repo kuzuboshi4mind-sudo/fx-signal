@@ -764,6 +764,22 @@
  },
  "log": [
   {
+   "t": 1798102800000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 105.50277,
+   "sl": 105.3915920487252,
+   "tp": 105.72512590254959,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798092000000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -11892,7 +11908,7 @@
    ]
   }
  ],
- "lastEvalT": 1798099200000,
+ "lastEvalT": 1798102800000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -12524,9 +12540,9 @@
   "wouldWin": 205
  },
  "version": 1,
- "lastRun": 1798105921756,
- "lastBarT": 1798102800000,
- "price": 105.52746,
+ "lastRun": 1798106821715,
+ "lastBarT": 1798106400000,
+ "price": 105.50277,
  "equity": 117711.70249491147,
  "unreal": 0,
  "config": {
@@ -12623,7 +12639,7 @@
   }
  },
  "learned": {
-  "bars": 3564,
+  "bars": 3565,
   "events": 1923,
   "win": [
    {
@@ -12786,7 +12802,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
