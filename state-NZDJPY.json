@@ -476,6 +476,39 @@
  },
  "log": [
   {
+   "t": 1798077600000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 87.10189,
+   "sl": 87.00287091672735,
+   "tp": 87.2999281665453,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798077600000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 87.10189,
+   "sl": 87.00287091672735,
+   "tp": 87.2999281665453,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798063200000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -11416,7 +11449,7 @@
    ]
   }
  ],
- "lastEvalT": 1798074000000,
+ "lastEvalT": 1798077600000,
  "adaptive": {
   "start": 100000,
   "balance": 95250.56791193952,
@@ -12150,9 +12183,9 @@
   "wouldWin": 180
  },
  "version": 1,
- "lastRun": 1798080722541,
- "lastBarT": 1798077600000,
- "price": 87.08129,
+ "lastRun": 1798081622764,
+ "lastBarT": 1798081200000,
+ "price": 87.10189,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12266,7 +12299,7 @@
     "key": "with|range",
     "n": 17,
     "winRate": 0.47058823529411764,
-    "avgR": 0.37019360007364943
+    "avgR": 0.3701936000736239
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -12274,7 +12307,7 @@
     "key": "with|trend",
     "n": 35,
     "winRate": 0.4,
-    "avgR": 0.17593207375430708
+    "avgR": 0.1759320737524564
    }
   ]
  },
@@ -12343,7 +12376,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12377,7 +12430,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98685.26
+  "equity": 98644.06
  },
  "newsfree": {
   "start": 100000,
