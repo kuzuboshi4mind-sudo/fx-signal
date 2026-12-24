@@ -11503,12 +11503,12 @@
    ]
   }
  ],
- "lastEvalT": 1798095600000,
+ "lastEvalT": 1798099200000,
  "reportDay": "2026-12-24",
  "version": 1,
- "lastRun": 1798102320704,
- "lastBarT": 1798099200000,
- "price": 161.92544,
+ "lastRun": 1798103220225,
+ "lastBarT": 1798102800000,
+ "price": 161.94811,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11605,7 +11605,7 @@
   }
  },
  "learned": {
-  "bars": 3563,
+  "bars": 3564,
   "events": 1905,
   "win": [
    {
@@ -12861,7 +12861,21 @@
   "start": 100000,
   "balance": 99640.07552961144,
   "startT": 1792033735611,
-  "positions": [],
+  "positions": [
+   {
+    "key": "aroon_cross",
+    "dir": "long",
+    "pattern": "aroon_cross",
+    "name": "アルーン（25本）の交差",
+    "units": 11000,
+    "entry": 161.95311,
+    "sl": 161.77385043476096,
+    "tp": 170.9160882619518,
+    "barT": 1798102800000,
+    "openT": 1798103220225,
+    "deadline": 1798564020225
+   }
+  ],
   "trades": [
    {
     "key": "aroon_cross",
@@ -13156,7 +13170,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 99640.07552961144
+  "equity": 99585.07552961148
  },
  "newsfree": {
   "start": 100000,
