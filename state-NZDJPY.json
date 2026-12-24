@@ -12216,9 +12216,9 @@
   "wouldWin": 182
  },
  "version": 1,
- "lastRun": 1798089721870,
+ "lastRun": 1798090621416,
  "lastBarT": 1798088400000,
- "price": 87.12592,
+ "price": 87.19535,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12421,9 +12421,10 @@
  },
  "swing": {
   "start": 100000,
-  "balance": 100000,
+  "balance": 98447.19739380397,
   "startT": 1793332321641,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "trend_stoch",
     "dir": "short",
@@ -12435,15 +12436,18 @@
     "tp": 84.87111739380396,
     "barT": 1796947200000,
     "openT": 1796947623497,
-    "deadline": 1799885223497
+    "deadline": 1799885223497,
+    "exit": 87.20032130309801,
+    "closeT": 1798088400000,
+    "reason": "sl",
+    "pnl": -1552.8026061960247
    }
   ],
-  "trades": [],
   "lastDay": "2026-12-24",
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98596
+  "equity": 98447.19739380397
  },
  "newsfree": {
   "start": 100000,
