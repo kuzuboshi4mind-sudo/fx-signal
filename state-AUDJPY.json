@@ -6,7 +6,18 @@
   "balance": 117711.70249491147,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "units": 19000,
+   "entry": 105.79237,
+   "sl": 105.67068239033091,
+   "tp": 106.01774521933821,
+   "barT": 1798124400000,
+   "openT": 1798124821703,
+   "deadline": 1798211221703
+  },
   "trades": [
    {
     "dir": "long",
@@ -764,6 +775,34 @@
  },
  "log": [
   {
+   "t": 1798120800000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 105.78637,
+   "sl": 105.67068239033091,
+   "tp": 106.01774521933821,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798120800000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 105.78637,
+   "sl": 105.67068239033091,
+   "tp": 106.01774521933821,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1798117200000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -819,7 +858,7 @@
    "entry": 105.50277,
    "sl": 105.3915920487252,
    "tp": 105.72512590254959,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -867,7 +906,7 @@
    "entry": 105.51854,
    "sl": 105.40201656827244,
    "tp": 105.7515868634551,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -883,7 +922,7 @@
    "entry": 105.51854,
    "sl": 105.40201656827244,
    "tp": 105.7515868634551,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -11956,7 +11995,7 @@
    ]
   }
  ],
- "lastEvalT": 1798117200000,
+ "lastEvalT": 1798120800000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -12581,18 +12620,18 @@
   "pickTried": "2026-12-01",
   "equity": 92445.29121988859
  },
- "reportDay": "2026-12-24",
+ "reportDay": "2026-12-25",
  "skipReview": {
-  "n": 580,
+  "n": 582,
   "wouldLose": 374,
-  "wouldWin": 206
+  "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798123921753,
- "lastBarT": 1798120800000,
- "price": 105.66924,
- "equity": 117711.70249491147,
- "unreal": 0,
+ "lastRun": 1798124821703,
+ "lastBarT": 1798124400000,
+ "price": 105.78637,
+ "equity": 117597.70249491147,
+ "unreal": -114.00000000000432,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -12687,8 +12726,8 @@
   }
  },
  "learned": {
-  "bars": 3569,
-  "events": 1927,
+  "bars": 3570,
+  "events": 1930,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -12715,20 +12754,20 @@
     "avgR": 0.2284809334987624
    },
    {
+    "name": "ボリバン上抜けブレイク",
+    "dir": "long",
+    "key": "with|range",
+    "n": 49,
+    "winRate": 0.40816326530612246,
+    "avgR": 0.24369122919769184
+   },
+   {
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "*",
     "n": 179,
     "winRate": 0.39664804469273746,
     "avgR": 0.18493719249644233
-   },
-   {
-    "name": "ボリバン上抜けブレイク",
-    "dir": "long",
-    "key": "with|range",
-    "n": 48,
-    "winRate": 0.3958333333333333,
-    "avgR": 0.20763783594496324
    },
    {
     "name": "20本高値ブレイク",
@@ -12750,21 +12789,28 @@
     "name": "陽の包み足",
     "dir": "long",
     "key": "with|range",
-    "n": 70,
-    "winRate": 0.34285714285714286,
-    "avgR": 0.08511884611914122
+    "n": 71,
+    "winRate": 0.352112676056338,
+    "avgR": 0.11170895015119547
    },
    {
     "name": "陽の包み足",
     "dir": "long",
     "key": "*",
-    "n": 223,
-    "winRate": 0.3273542600896861,
-    "avgR": 0.040922652620101474
+    "n": 224,
+    "winRate": 0.33035714285714285,
+    "avgR": 0.049548070386953684
    }
   ]
  },
  "review": {
+  "bb_break_up": {
+   "n": 9,
+   "wins": 5,
+   "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
+  },
   "engulf_up": {
    "n": 18,
    "wins": 2,
@@ -12798,13 +12844,6 @@
    "wins": 0,
    "recentLosses": 3,
    "streak": 3,
-   "suspended": true
-  },
-  "bb_break_up": {
-   "n": 8,
-   "wins": 4,
-   "recentLosses": 4,
-   "streak": 2,
    "suspended": true
   },
   "pullback_dn": {
@@ -12850,7 +12889,23 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12865,7 +12920,18 @@
   "balance": 125145.27535610813,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "units": 20000,
+   "entry": 105.79237,
+   "sl": 105.67068239033091,
+   "tp": 106.01774521933821,
+   "barT": 1798124400000,
+   "openT": 1798124821703,
+   "deadline": 1798211221703
+  },
   "trades": [
    {
     "dir": "long",
@@ -13268,6 +13334,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 125145.27535610813
+  "equity": 125025.27535610813
  }
 }
