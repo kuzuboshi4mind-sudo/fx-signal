@@ -804,7 +804,7 @@
    "entry": 161.81256,
    "sl": 161.71450372650926,
    "tp": 162.00867254698142,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -820,7 +820,7 @@
    "entry": 161.81379,
    "sl": 161.71625093624078,
    "tp": 162.00886812751847,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -852,7 +852,7 @@
    "entry": 161.79445,
    "sl": 161.6908589272428,
    "tp": 162.00163214551446,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11538,9 +11538,9 @@
  "lastEvalT": 1798124400000,
  "reportDay": "2026-12-25",
  "version": 1,
- "lastRun": 1798128421003,
+ "lastRun": 1798129320618,
  "lastBarT": 1798128000000,
- "price": 161.97205,
+ "price": 162.02528,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11638,7 +11638,7 @@
  },
  "learned": {
   "bars": 3571,
-  "events": 1906,
+  "events": 1909,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -11663,6 +11663,14 @@
     "n": 32,
     "winRate": 0.4375,
     "avgR": 0.3779559258105518
+   },
+   {
+    "name": "上昇トレンドの押し目",
+    "dir": "long",
+    "key": "with|range",
+    "n": 231,
+    "winRate": 0.3939393939393939,
+    "avgR": 0.24510816067397295
    },
    {
     "name": "陰の包み足",
@@ -11800,26 +11808,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -12904,9 +12893,9 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 571,
+  "n": 574,
   "wouldLose": 391,
-  "wouldWin": 180
+  "wouldWin": 183
  },
  "latest": {
   "start": 100000,
@@ -13221,7 +13210,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 99848.41552961129
+  "equity": 100433.94552961143
  },
  "newsfree": {
   "start": 100000,
