@@ -487,6 +487,23 @@
  },
  "log": [
   {
+   "t": 1798138800000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 87.29516,
+   "sl": 87.39007409132033,
+   "tp": 87.10533181735933,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798124400000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -11684,7 +11701,7 @@
    ]
   }
  ],
- "lastEvalT": 1798135200000,
+ "lastEvalT": 1798138800000,
  "adaptive": {
   "start": 100000,
   "balance": 96438.78061623462,
@@ -12453,7 +12470,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 97293.48061623452
+  "equity": 96880.32061623452
  },
  "reportDay": "2026-12-25",
  "skipReview": {
@@ -12462,11 +12479,11 @@
   "wouldWin": 187
  },
  "version": 1,
- "lastRun": 1798141921712,
- "lastBarT": 1798138800000,
- "price": 87.32959,
- "equity": 101290.65293579608,
- "unreal": -434.0100000000575,
+ "lastRun": 1798142822080,
+ "lastBarT": 1798142400000,
+ "price": 87.29516,
+ "equity": 101875.96293579608,
+ "unreal": 151.29999999994936,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -12561,7 +12578,7 @@
   }
  },
  "learned": {
-  "bars": 3574,
+  "bars": 3575,
   "events": 1927,
   "win": [
    {
@@ -12655,7 +12672,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12970,6 +12998,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 94438.55353827483
+  "equity": 94989.43353827484
  }
 }
