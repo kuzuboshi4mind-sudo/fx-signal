@@ -764,6 +764,38 @@
  },
  "log": [
   {
+   "t": 1798092000000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 105.46308,
+   "sl": 105.57876484674468,
+   "tp": 105.23171030651065,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798092000000,
+   "pattern": "rsi_fall",
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "entry": 105.46308,
+   "sl": 105.57876484674468,
+   "tp": 105.23171030651065,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798084800000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -11860,7 +11892,7 @@
    ]
   }
  ],
- "lastEvalT": 1798088400000,
+ "lastEvalT": 1798092000000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -12492,9 +12524,9 @@
   "wouldWin": 205
  },
  "version": 1,
- "lastRun": 1798095121961,
- "lastBarT": 1798092000000,
- "price": 105.49532,
+ "lastRun": 1798096021906,
+ "lastBarT": 1798095600000,
+ "price": 105.46308,
  "equity": 117711.70249491147,
  "unreal": 0,
  "config": {
@@ -12591,7 +12623,7 @@
   }
  },
  "learned": {
-  "bars": 3561,
+  "bars": 3562,
   "events": 1923,
   "win": [
    {
@@ -12754,7 +12786,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
