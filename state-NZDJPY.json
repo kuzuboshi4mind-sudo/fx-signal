@@ -476,6 +476,39 @@
  },
  "log": [
   {
+   "t": 1798088400000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 87.2324,
+   "sl": 87.13352475730684,
+   "tp": 87.4301504853863,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798088400000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 87.2324,
+   "sl": 87.13352475730684,
+   "tp": 87.4301504853863,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798084800000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -483,7 +516,7 @@
    "entry": 87.1217,
    "sl": 87.21666410751571,
    "tp": 86.9317717849686,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11482,7 +11515,7 @@
    ]
   }
  ],
- "lastEvalT": 1798084800000,
+ "lastEvalT": 1798088400000,
  "adaptive": {
   "start": 100000,
   "balance": 95250.56791193952,
@@ -12211,14 +12244,14 @@
  },
  "reportDay": "2026-12-24",
  "skipReview": {
-  "n": 618,
-  "wouldLose": 436,
+  "n": 619,
+  "wouldLose": 437,
   "wouldWin": 182
  },
  "version": 1,
- "lastRun": 1798091522262,
- "lastBarT": 1798088400000,
- "price": 87.21483,
+ "lastRun": 1798092422092,
+ "lastBarT": 1798092000000,
+ "price": 87.2324,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12315,8 +12348,8 @@
   }
  },
  "learned": {
-  "bars": 3560,
-  "events": 1913,
+  "bars": 3561,
+  "events": 1914,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -12409,7 +12442,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
