@@ -12524,9 +12524,9 @@
   "wouldWin": 205
  },
  "version": 1,
- "lastRun": 1798096021906,
+ "lastRun": 1798096922012,
  "lastBarT": 1798095600000,
- "price": 105.46308,
+ "price": 105.47821,
  "equity": 117711.70249491147,
  "unreal": 0,
  "config": {
@@ -12786,26 +12786,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI買われすぎ反落",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
