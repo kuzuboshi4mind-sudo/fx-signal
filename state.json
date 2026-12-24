@@ -11503,12 +11503,12 @@
    ]
   }
  ],
- "lastEvalT": 1798110000000,
+ "lastEvalT": 1798113600000,
  "reportDay": "2026-12-24",
  "version": 1,
- "lastRun": 1798116720787,
- "lastBarT": 1798113600000,
- "price": 161.9535,
+ "lastRun": 1798117620742,
+ "lastBarT": 1798117200000,
+ "price": 161.95099,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11605,7 +11605,7 @@
   }
  },
  "learned": {
-  "bars": 3567,
+  "bars": 3568,
   "events": 1905,
   "win": [
    {
@@ -13170,7 +13170,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 99644.36552961124
+  "equity": 99616.75552961123
  },
  "newsfree": {
   "start": 100000,
