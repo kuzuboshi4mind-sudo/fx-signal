@@ -764,6 +764,38 @@
  },
  "log": [
   {
+   "t": 1798117200000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 105.63791,
+   "sl": 105.52820565112559,
+   "tp": 105.85731869774884,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798117200000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 105.63791,
+   "sl": 105.52820565112559,
+   "tp": 105.85731869774884,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798110000000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -771,7 +803,7 @@
    "entry": 105.53703,
    "sl": 105.64252486615021,
    "tp": 105.32604026769958,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -863,7 +895,7 @@
    "entry": 105.42385,
    "sl": 105.31026091967803,
    "tp": 105.65102816064396,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11924,7 +11956,7 @@
    ]
   }
  ],
- "lastEvalT": 1798113600000,
+ "lastEvalT": 1798117200000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -12551,14 +12583,14 @@
  },
  "reportDay": "2026-12-24",
  "skipReview": {
-  "n": 578,
-  "wouldLose": 373,
-  "wouldWin": 205
+  "n": 580,
+  "wouldLose": 374,
+  "wouldWin": 206
  },
  "version": 1,
- "lastRun": 1798120321605,
- "lastBarT": 1798117200000,
- "price": 105.60753,
+ "lastRun": 1798121221732,
+ "lastBarT": 1798120800000,
+ "price": 105.63791,
  "equity": 117711.70249491147,
  "unreal": 0,
  "config": {
@@ -12655,8 +12687,8 @@
   }
  },
  "learned": {
-  "bars": 3568,
-  "events": 1925,
+  "bars": 3569,
+  "events": 1927,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -12818,7 +12850,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

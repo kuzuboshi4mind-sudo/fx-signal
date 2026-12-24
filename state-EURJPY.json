@@ -796,6 +796,21 @@
  },
  "log": [
   {
+   "t": 1798117200000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 173.29743,
+   "sl": 173.1422414758127,
+   "tp": 173.60780704837453,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798113600000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -12093,7 +12108,7 @@
    ]
   }
  ],
- "lastEvalT": 1798113600000,
+ "lastEvalT": 1798117200000,
  "adaptive": {
   "start": 100000,
   "balance": 113847.29766420246,
@@ -13286,9 +13301,9 @@
   "wouldWin": 206
  },
  "version": 1,
- "lastRun": 1798120321062,
- "lastBarT": 1798117200000,
- "price": 173.29998,
+ "lastRun": 1798121221157,
+ "lastBarT": 1798120800000,
+ "price": 173.29743,
  "equity": 126290.94343635121,
  "unreal": 0,
  "config": {
@@ -13385,7 +13400,7 @@
   }
  },
  "learned": {
-  "bars": 3568,
+  "bars": 3569,
   "events": 1847,
   "win": [
    {
@@ -13542,7 +13557,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

@@ -476,6 +476,39 @@
  },
  "log": [
   {
+   "t": 1798117200000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 87.31923,
+   "sl": 87.22440445564477,
+   "tp": 87.50888108871048,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798117200000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 87.31923,
+   "sl": 87.22440445564477,
+   "tp": 87.50888108871048,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798113600000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -612,7 +645,7 @@
    "entry": 87.1471,
    "sl": 87.05019942267539,
    "tp": 87.3409011546492,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11595,7 +11628,7 @@
    ]
   }
  ],
- "lastEvalT": 1798113600000,
+ "lastEvalT": 1798117200000,
  "adaptive": {
   "start": 100000,
   "balance": 95250.56791193952,
@@ -12347,18 +12380,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96663.20791193942
+  "equity": 96769.2879119395
  },
  "reportDay": "2026-12-24",
  "skipReview": {
-  "n": 626,
+  "n": 627,
   "wouldLose": 442,
-  "wouldWin": 184
+  "wouldWin": 185
  },
  "version": 1,
- "lastRun": 1798120321819,
- "lastBarT": 1798117200000,
- "price": 87.31039,
+ "lastRun": 1798121222011,
+ "lastBarT": 1798120800000,
+ "price": 87.31923,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12455,7 +12488,7 @@
   }
  },
  "learned": {
-  "bars": 3568,
+  "bars": 3569,
   "events": 1921,
   "win": [
    {
@@ -12549,7 +12582,27 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
