@@ -780,6 +780,22 @@
  },
  "log": [
   {
+   "t": 1798149600000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 105.60097,
+   "sl": 105.48632530583117,
+   "tp": 105.83025938833767,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798131600000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -12048,7 +12064,7 @@
    ]
   }
  ],
- "lastEvalT": 1798146000000,
+ "lastEvalT": 1798149600000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -12680,9 +12696,9 @@
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798152722453,
- "lastBarT": 1798149600000,
- "price": 105.66025,
+ "lastRun": 1798153622242,
+ "lastBarT": 1798153200000,
+ "price": 105.60097,
  "equity": 113675.1524949114,
  "unreal": 0,
  "config": {
@@ -12779,7 +12795,7 @@
   }
  },
  "learned": {
-  "bars": 3577,
+  "bars": 3578,
   "events": 1937,
   "win": [
    {
@@ -12926,7 +12942,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

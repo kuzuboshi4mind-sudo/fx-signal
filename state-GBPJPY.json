@@ -1015,6 +1015,23 @@
  },
  "log": [
   {
+   "t": 1798149600000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 207.17724,
+   "sl": 206.96329458284845,
+   "tp": 207.6051308343031,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798142400000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -11733,7 +11750,7 @@
    ]
   }
  ],
- "lastEvalT": 1798146000000,
+ "lastEvalT": 1798149600000,
  "adaptive": {
   "start": 100000,
   "balance": 90003.95314876296,
@@ -13504,11 +13521,11 @@
   "wouldWin": 195
  },
  "version": 1,
- "lastRun": 1798152721858,
- "lastBarT": 1798149600000,
- "price": 207.18965,
- "equity": 76666.19121385289,
- "unreal": 450.300000000027,
+ "lastRun": 1798153621562,
+ "lastBarT": 1798153200000,
+ "price": 207.17724,
+ "equity": 76740.6512138528,
+ "unreal": 524.7599999999579,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -13603,7 +13620,7 @@
   }
  },
  "learned": {
-  "bars": 3577,
+  "bars": 3578,
   "events": 1826,
   "win": [
    {
@@ -13760,7 +13777,18 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13812,7 +13840,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99256.99425020284
+  "equity": 99244.58425020285
  },
  "newsfree": {
   "start": 100000,
@@ -14585,7 +14613,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 74733.92368539744,
+  "equity": 74808.38368539736,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
