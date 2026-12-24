@@ -1004,6 +1004,23 @@
  },
  "log": [
   {
+   "t": 1798106400000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 206.93145,
+   "sl": 206.7456077474394,
+   "tp": 207.30313450512122,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798095600000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -1042,7 +1059,7 @@
    "entry": 206.74078,
    "sl": 206.92004184322568,
    "tp": 206.38225631354868,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11582,7 +11599,7 @@
    ]
   }
  ],
- "lastEvalT": 1798102800000,
+ "lastEvalT": 1798106400000,
  "adaptive": {
   "start": 100000,
   "balance": 91198.61001604245,
@@ -13314,14 +13331,14 @@
  },
  "reportDay": "2026-12-24",
  "skipReview": {
-  "n": 550,
-  "wouldLose": 360,
+  "n": 551,
+  "wouldLose": 361,
   "wouldWin": 190
  },
  "version": 1,
- "lastRun": 1798109520746,
- "lastBarT": 1798106400000,
- "price": 206.83429,
+ "lastRun": 1798110420698,
+ "lastBarT": 1798110000000,
+ "price": 206.93145,
  "equity": 76215.89121385285,
  "unreal": 0,
  "config": {
@@ -13418,7 +13435,7 @@
   }
  },
  "learned": {
-  "bars": 3565,
+  "bars": 3566,
   "events": 1819,
   "win": [
    {
@@ -13575,7 +13592,18 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13627,7 +13655,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98901.63425020284
+  "equity": 98998.79425020285
  },
  "newsfree": {
   "start": 100000,

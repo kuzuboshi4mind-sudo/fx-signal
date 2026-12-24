@@ -11908,7 +11908,7 @@
    ]
   }
  ],
- "lastEvalT": 1798102800000,
+ "lastEvalT": 1798106400000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -12540,9 +12540,9 @@
   "wouldWin": 205
  },
  "version": 1,
- "lastRun": 1798109521006,
- "lastBarT": 1798106400000,
- "price": 105.53193,
+ "lastRun": 1798110421007,
+ "lastBarT": 1798110000000,
+ "price": 105.5699,
  "equity": 117711.70249491147,
  "unreal": 0,
  "config": {
@@ -12639,8 +12639,8 @@
   }
  },
  "learned": {
-  "bars": 3565,
-  "events": 1923,
+  "bars": 3566,
+  "events": 1925,
   "win": [
    {
     "name": "RSI買われすぎ反落",
