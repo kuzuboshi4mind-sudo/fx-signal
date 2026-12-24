@@ -803,7 +803,7 @@
    "entry": 173.03474,
    "sl": 172.88800887931242,
    "tp": 173.32820224137518,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -819,7 +819,7 @@
    "entry": 173.03474,
    "sl": 172.88800887931242,
    "tp": 173.32820224137518,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -835,7 +835,7 @@
    "entry": 173.03474,
    "sl": 172.88800887931242,
    "tp": 173.32820224137518,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -867,7 +867,7 @@
    "entry": 172.99906,
    "sl": 172.84590503162858,
    "tp": 173.30536993674278,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13210,18 +13210,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 113057.76047789883
+  "equity": 112780.44047789891
  },
  "reportDay": "2026-12-24",
  "skipReview": {
-  "n": 607,
-  "wouldLose": 402,
+  "n": 611,
+  "wouldLose": 406,
   "wouldWin": 205
  },
  "version": 1,
- "lastRun": 1798100520770,
+ "lastRun": 1798101421461,
  "lastBarT": 1798099200000,
- "price": 172.93496,
+ "price": 172.86563,
  "equity": 126290.94343635121,
  "unreal": 0,
  "config": {
@@ -13319,7 +13319,7 @@
  },
  "learned": {
   "bars": 3563,
-  "events": 1840,
+  "events": 1844,
   "win": [
    {
     "name": "RSI買われすぎ反落",
