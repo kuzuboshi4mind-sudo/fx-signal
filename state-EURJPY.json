@@ -13146,7 +13146,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 113314.16047789883
+  "equity": 113248.36047789885
  },
  "reportDay": "2026-12-24",
  "skipReview": {
@@ -13155,9 +13155,9 @@
   "wouldWin": 203
  },
  "version": 1,
- "lastRun": 1798092420888,
+ "lastRun": 1798093320943,
  "lastBarT": 1798092000000,
- "price": 172.99906,
+ "price": 172.98261,
  "equity": 126290.94343635121,
  "unreal": 0,
  "config": {
@@ -13411,17 +13411,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
