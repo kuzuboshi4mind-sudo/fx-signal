@@ -732,6 +732,22 @@
  },
  "log": [
   {
+   "t": 1798128000000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 161.88385,
+   "sl": 161.97388677542781,
+   "tp": 161.70377644914436,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798124400000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -739,7 +755,7 @@
    "entry": 161.97205,
    "sl": 161.8894857803085,
    "tp": 162.137178439383,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -755,7 +771,7 @@
    "entry": 161.97205,
    "sl": 161.8894857803085,
    "tp": 162.137178439383,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -771,7 +787,7 @@
    "entry": 161.92884,
    "sl": 161.83777331102513,
    "tp": 162.11097337794973,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11535,12 +11551,12 @@
    ]
   }
  ],
- "lastEvalT": 1798124400000,
+ "lastEvalT": 1798128000000,
  "reportDay": "2026-12-25",
  "version": 1,
- "lastRun": 1798131120367,
- "lastBarT": 1798128000000,
- "price": 161.90598,
+ "lastRun": 1798132020287,
+ "lastBarT": 1798131600000,
+ "price": 161.88385,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11637,8 +11653,8 @@
   }
  },
  "learned": {
-  "bars": 3571,
-  "events": 1909,
+  "bars": 3572,
+  "events": 1911,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -11663,14 +11679,6 @@
     "n": 32,
     "winRate": 0.4375,
     "avgR": 0.3779559258105518
-   },
-   {
-    "name": "上昇トレンドの押し目",
-    "dir": "long",
-    "key": "with|range",
-    "n": 231,
-    "winRate": 0.3939393939393939,
-    "avgR": 0.24510816067397295
    },
    {
     "name": "陰の包み足",
@@ -11808,7 +11816,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -12893,8 +12911,8 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 574,
-  "wouldLose": 391,
+  "n": 577,
+  "wouldLose": 394,
   "wouldWin": 183
  },
  "latest": {
@@ -13210,7 +13228,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 99121.64552961133
+  "equity": 98878.21552961128
  },
  "newsfree": {
   "start": 100000,

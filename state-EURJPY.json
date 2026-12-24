@@ -807,6 +807,18 @@
  },
  "log": [
   {
+   "t": 1798128000000,
+   "pattern": "rsi_fall",
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "entry": 173.36893,
+   "sl": 173.5254762855829,
+   "tp": 173.05583742883422,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1798124400000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -12147,12 +12159,26 @@
    ]
   }
  ],
- "lastEvalT": 1798124400000,
+ "lastEvalT": 1798128000000,
  "adaptive": {
   "start": 100000,
   "balance": 113847.29766420246,
   "startT": 1791953874927,
-  "positions": [],
+  "positions": [
+   {
+    "key": "rsi_fall|short|3|1",
+    "dir": "short",
+    "pattern": "rsi_fall",
+    "name": "RSI買われすぎ反落",
+    "units": 4000,
+    "entry": 173.36293,
+    "sl": 173.5194762855829,
+    "tp": 172.89329114325136,
+    "barT": 1798131600000,
+    "openT": 1798132020595,
+    "deadline": 1798218420595
+   }
+  ],
   "trades": [
    {
     "key": "pullback_dn|long|3|1",
@@ -13331,7 +13357,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 113847.29766420246
+  "equity": 113823.29766420246
  },
  "reportDay": "2026-12-25",
  "skipReview": {
@@ -13340,11 +13366,11 @@
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798131120666,
- "lastBarT": 1798128000000,
- "price": 173.35165,
- "equity": 126639.84343635112,
- "unreal": 348.89999999990096,
+ "lastRun": 1798132020595,
+ "lastBarT": 1798131600000,
+ "price": 173.36893,
+ "equity": 126380.64343635112,
+ "unreal": 89.69999999990819,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -13439,7 +13465,7 @@
   }
  },
  "learned": {
-  "bars": 3571,
+  "bars": 3572,
   "events": 1850,
   "win": [
    {
@@ -13596,7 +13622,14 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14233,6 +14266,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 112820.00444557112
+  "equity": 112578.08444557112
  }
 }
