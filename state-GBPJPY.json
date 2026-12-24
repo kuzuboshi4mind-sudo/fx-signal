@@ -1022,7 +1022,7 @@
    "entry": 207.10194,
    "sl": 207.30104947787993,
    "tp": 206.70372104424018,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -11733,25 +11733,13 @@
    ]
   }
  ],
- "lastEvalT": 1798142400000,
+ "lastEvalT": 1798146000000,
  "adaptive": {
   "start": 100000,
-  "balance": 91198.61001604245,
+  "balance": 90003.95314876296,
   "startT": 1791953875407,
-  "positions": [
-   {
-    "key": "engulf_dn|short|3|1",
-    "dir": "short",
-    "pattern": "engulf_dn",
-    "name": "陰の包み足",
-    "units": 3000,
-    "entry": 207.09194000000002,
-    "sl": 207.29104947787994,
-    "tp": 206.4946115663603,
-    "barT": 1798146000000,
-    "openT": 1798146421244,
-    "deadline": 1798232821244
-   },
+  "positions": [],
+  "trades": [
    {
     "key": "engulf_dn|short|2|1",
     "dir": "short",
@@ -11763,10 +11751,29 @@
     "tp": 206.6937210442402,
     "barT": 1798146000000,
     "openT": 1798146421244,
-    "deadline": 1798232821244
-   }
-  ],
-  "trades": [
+    "deadline": 1798232821244,
+    "exit": 207.29104947787994,
+    "closeT": 1798149600000,
+    "reason": "sl",
+    "pnl": -597.3284336397455
+   },
+   {
+    "key": "engulf_dn|short|3|1",
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 3000,
+    "entry": 207.09194000000002,
+    "sl": 207.29104947787994,
+    "tp": 206.4946115663603,
+    "barT": 1798146000000,
+    "openT": 1798146421244,
+    "deadline": 1798232821244,
+    "exit": 207.29104947787994,
+    "closeT": 1798149600000,
+    "reason": "sl",
+    "pnl": -597.3284336397455
+   },
    {
     "key": "engulf_dn|short|3|1",
     "dir": "short",
@@ -13488,7 +13495,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 90875.15001604261
+  "equity": 90003.95314876296
  },
  "reportDay": "2026-12-25",
  "skipReview": {
@@ -13497,11 +13504,11 @@
   "wouldWin": 195
  },
  "version": 1,
- "lastRun": 1798149121097,
- "lastBarT": 1798146000000,
- "price": 207.14585,
- "equity": 76928.9912138529,
- "unreal": 713.100000000054,
+ "lastRun": 1798150021654,
+ "lastBarT": 1798149600000,
+ "price": 207.27461,
+ "equity": 76156.4312138529,
+ "unreal": -59.45999999994456,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -13596,8 +13603,8 @@
   }
  },
  "learned": {
-  "bars": 3576,
-  "events": 1825,
+  "bars": 3577,
+  "events": 1826,
   "win": [
    {
     "name": "陰の包み足",
@@ -13616,28 +13623,28 @@
     "avgR": 0.47377801440674766
    },
    {
-    "name": "陰の包み足",
-    "dir": "short",
-    "key": "against|trend",
-    "n": 23,
-    "winRate": 0.4782608695652174,
-    "avgR": 0.412234536054721
-   },
-   {
-    "name": "陰の包み足",
-    "dir": "short",
-    "key": "*",
-    "n": 137,
-    "winRate": 0.4306569343065693,
-    "avgR": 0.28411276165563937
-   },
-   {
     "name": "RSI買われすぎ反落",
     "dir": "short",
     "key": "against|trend",
     "n": 26,
     "winRate": 0.46153846153846156,
     "avgR": 0.3610585161281492
+   },
+   {
+    "name": "陰の包み足",
+    "dir": "short",
+    "key": "*",
+    "n": 138,
+    "winRate": 0.427536231884058,
+    "avgR": 0.27462562705577737
+   },
+   {
+    "name": "陰の包み足",
+    "dir": "short",
+    "key": "against|trend",
+    "n": 24,
+    "winRate": 0.4583333333333333,
+    "avgR": 0.352345104838886
    },
    {
     "name": "陰の包み足",
@@ -13682,6 +13689,13 @@
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 31,
+   "wins": 13,
+   "recentLosses": 2,
+   "streak": 1,
+   "suspended": false
+  },
   "ema_cross_dn": {
    "n": 2,
    "wins": 0,
@@ -13695,13 +13709,6 @@
    "recentLosses": 4,
    "streak": 3,
    "suspended": true
-  },
-  "engulf_dn": {
-   "n": 30,
-   "wins": 13,
-   "recentLosses": 2,
-   "streak": 0,
-   "suspended": false
   },
   "donchian_up": {
    "n": 9,
@@ -13805,7 +13812,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99213.19425020283
+  "equity": 99341.95425020283
  },
  "newsfree": {
   "start": 100000,
@@ -14578,7 +14585,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 74996.72368539746,
+  "equity": 74224.16368539746,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
