@@ -6,7 +6,18 @@
   "balance": 126290.94343635121,
   "riskPct": 2,
   "startT": 1791953874927,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "units": 15000,
+   "entry": 173.37491,
+   "sl": 173.5345806152431,
+   "tp": 173.07356876951377,
+   "barT": 1798128000000,
+   "openT": 1798128421477,
+   "deadline": 1798214821477
+  },
   "trades": [
    {
     "dir": "short",
@@ -795,6 +806,18 @@
   ]
  },
  "log": [
+  {
+   "t": 1798124400000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 173.38091,
+   "sl": 173.5345806152431,
+   "tp": 173.07356876951377,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1798120800000,
    "pattern": "donchian_up",
@@ -12124,7 +12147,7 @@
    ]
   }
  ],
- "lastEvalT": 1798120800000,
+ "lastEvalT": 1798124400000,
  "adaptive": {
   "start": 100000,
   "balance": 113847.29766420246,
@@ -13317,11 +13340,11 @@
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798127521189,
- "lastBarT": 1798124400000,
- "price": 173.46263,
- "equity": 126290.94343635121,
- "unreal": 0,
+ "lastRun": 1798128421477,
+ "lastBarT": 1798128000000,
+ "price": 173.38091,
+ "equity": 126200.94343635121,
+ "unreal": -90.00000000000341,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -13416,7 +13439,7 @@
   }
  },
  "learned": {
-  "bars": 3570,
+  "bars": 3571,
   "events": 1850,
   "win": [
    {
@@ -13573,7 +13596,14 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13588,7 +13618,18 @@
   "balance": 112494.3644455712,
   "riskPct": 2,
   "startT": 1793840366495,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "units": 14000,
+   "entry": 173.37491,
+   "sl": 173.5345806152431,
+   "tp": 173.07356876951377,
+   "barT": 1798128000000,
+   "openT": 1798128421477,
+   "deadline": 1798214821477
+  },
   "trades": [
    {
     "dir": "short",
@@ -14199,6 +14240,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 112494.3644455712
+  "equity": 112410.3644455712
  }
 }

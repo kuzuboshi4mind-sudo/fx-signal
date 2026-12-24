@@ -6,7 +6,18 @@
   "balance": 76215.89121385285,
   "riskPct": 2,
   "startT": 1791953875407,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "rsi_fall",
+   "name": "RSI買われすぎ反落",
+   "units": 6000,
+   "entry": 207.2647,
+   "sl": 207.49159773963225,
+   "tp": 206.84090452073545,
+   "barT": 1798128000000,
+   "openT": 1798128422172,
+   "deadline": 1798214822172
+  },
   "trades": [
    {
     "dir": "short",
@@ -1003,6 +1014,34 @@
   ]
  },
  "log": [
+  {
+   "t": 1798124400000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 207.2747,
+   "sl": 207.49159773963225,
+   "tp": 206.84090452073545,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798124400000,
+   "pattern": "rsi_fall",
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "entry": 207.2747,
+   "sl": 207.49159773963225,
+   "tp": 206.84090452073545,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1798120800000,
    "pattern": "donchian_up",
@@ -11682,7 +11721,7 @@
    ]
   }
  ],
- "lastEvalT": 1798120800000,
+ "lastEvalT": 1798124400000,
  "adaptive": {
   "start": 100000,
   "balance": 91198.61001604245,
@@ -13419,11 +13458,11 @@
   "wouldWin": 195
  },
  "version": 1,
- "lastRun": 1798127521519,
- "lastBarT": 1798124400000,
- "price": 207.33561,
- "equity": 76215.89121385285,
- "unreal": 0,
+ "lastRun": 1798128422172,
+ "lastBarT": 1798128000000,
+ "price": 207.2747,
+ "equity": 76155.89121385291,
+ "unreal": -59.99999999994543,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -13518,7 +13557,7 @@
   }
  },
  "learned": {
-  "bars": 3570,
+  "bars": 3571,
   "events": 1823,
   "win": [
    {
@@ -13675,7 +13714,23 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13727,14 +13782,25 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99402.95425020283
+  "equity": 99342.04425020283
  },
  "newsfree": {
   "start": 100000,
   "balance": 74283.62368539741,
   "riskPct": 2,
   "startT": 1793840366893,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "rsi_fall",
+   "name": "RSI買われすぎ反落",
+   "units": 6000,
+   "entry": 207.2647,
+   "sl": 207.49159773963225,
+   "tp": 206.84090452073545,
+   "barT": 1798128000000,
+   "openT": 1798128422172,
+   "deadline": 1798214822172
+  },
   "trades": [
    {
     "dir": "short",
@@ -14489,7 +14555,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 74283.62368539741,
+  "equity": 74223.62368539747,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"

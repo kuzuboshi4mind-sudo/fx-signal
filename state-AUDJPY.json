@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 117711.70249491147,
+  "balance": 113675.1524949114,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": {
-   "dir": "long",
-   "pattern": "bb_break_up",
-   "name": "ボリバン上抜けブレイク",
-   "units": 19000,
-   "entry": 105.79237,
-   "sl": 105.67068239033091,
-   "tp": 106.01774521933821,
-   "barT": 1798124400000,
-   "openT": 1798124821703,
-   "deadline": 1798211221703
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "bb_break_up",
+    "name": "ボリバン上抜けブレイク",
+    "units": 19000,
+    "entry": 105.79237,
+    "sl": 105.67068239033091,
+    "tp": 106.01774521933821,
+    "barT": 1798124400000,
+    "openT": 1798124821703,
+    "deadline": 1798211221703,
+    "exit": 105.57992,
+    "closeT": 1798128000000,
+    "reason": "sl",
+    "pnl": -4036.5500000000766
+   },
    {
     "dir": "long",
     "pattern": "donchian_up",
@@ -775,6 +780,38 @@
  },
  "log": [
   {
+   "t": 1798124400000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 105.58561,
+   "sl": 105.71043492326417,
+   "tp": 105.33596015347167,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798124400000,
+   "pattern": "rsi_fall",
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "entry": 105.58561,
+   "sl": 105.71043492326417,
+   "tp": 105.33596015347167,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798120800000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -782,7 +819,7 @@
    "entry": 105.78637,
    "sl": 105.67068239033091,
    "tp": 106.01774521933821,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -798,7 +835,7 @@
    "entry": 105.78637,
    "sl": 105.67068239033091,
    "tp": 106.01774521933821,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -11995,7 +12032,7 @@
    ]
   }
  ],
- "lastEvalT": 1798120800000,
+ "lastEvalT": 1798124400000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -12622,16 +12659,16 @@
  },
  "reportDay": "2026-12-25",
  "skipReview": {
-  "n": 582,
-  "wouldLose": 374,
+  "n": 583,
+  "wouldLose": 375,
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798127521822,
- "lastBarT": 1798124400000,
- "price": 105.68768,
- "equity": 115722.59249491137,
- "unreal": -1989.110000000096,
+ "lastRun": 1798128422565,
+ "lastBarT": 1798128000000,
+ "price": 105.58561,
+ "equity": 113675.1524949114,
+ "unreal": 0,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -12726,8 +12763,8 @@
   }
  },
  "learned": {
-  "bars": 3570,
-  "events": 1930,
+  "bars": 3571,
+  "events": 1932,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -12757,9 +12794,9 @@
     "name": "ボリバン上抜けブレイク",
     "dir": "long",
     "key": "with|range",
-    "n": 49,
-    "winRate": 0.40816326530612246,
-    "avgR": 0.24369122919769184
+    "n": 50,
+    "winRate": 0.4,
+    "avgR": 0.21829876653165112
    },
    {
     "name": "20本安値ブレイク",
@@ -12805,10 +12842,10 @@
  },
  "review": {
   "bb_break_up": {
-   "n": 9,
+   "n": 10,
    "wins": 5,
    "recentLosses": 3,
-   "streak": 0,
+   "streak": 1,
    "suspended": false
   },
   "engulf_up": {
@@ -12889,7 +12926,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12901,22 +12957,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 125145.27535610813,
+  "balance": 120896.27535610806,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": {
-   "dir": "long",
-   "pattern": "bb_break_up",
-   "name": "ボリバン上抜けブレイク",
-   "units": 20000,
-   "entry": 105.79237,
-   "sl": 105.67068239033091,
-   "tp": 106.01774521933821,
-   "barT": 1798124400000,
-   "openT": 1798124821703,
-   "deadline": 1798211221703
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "bb_break_up",
+    "name": "ボリバン上抜けブレイク",
+    "units": 20000,
+    "entry": 105.79237,
+    "sl": 105.67068239033091,
+    "tp": 106.01774521933821,
+    "barT": 1798124400000,
+    "openT": 1798124821703,
+    "deadline": 1798211221703,
+    "exit": 105.57992,
+    "closeT": 1798128000000,
+    "reason": "sl",
+    "pnl": -4249.00000000008
+   },
    {
     "dir": "long",
     "pattern": "donchian_up",
@@ -13318,6 +13379,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 123051.47535610803
+  "equity": 120896.27535610806
  }
 }

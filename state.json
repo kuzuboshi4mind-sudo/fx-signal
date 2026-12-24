@@ -732,6 +732,38 @@
  },
  "log": [
   {
+   "t": 1798124400000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 161.97205,
+   "sl": 161.8894857803085,
+   "tp": 162.137178439383,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798124400000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 161.97205,
+   "sl": 161.8894857803085,
+   "tp": 162.137178439383,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798095600000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -11503,12 +11535,12 @@
    ]
   }
  ],
- "lastEvalT": 1798120800000,
+ "lastEvalT": 1798124400000,
  "reportDay": "2026-12-25",
  "version": 1,
- "lastRun": 1798127520723,
- "lastBarT": 1798124400000,
- "price": 161.95588,
+ "lastRun": 1798128421003,
+ "lastBarT": 1798128000000,
+ "price": 161.97205,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11605,7 +11637,7 @@
   }
  },
  "learned": {
-  "bars": 3570,
+  "bars": 3571,
   "events": 1906,
   "win": [
    {
@@ -11768,7 +11800,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13170,7 +13221,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 99670.54552961142
+  "equity": 99848.41552961129
  },
  "newsfree": {
   "start": 100000,
