@@ -796,6 +796,38 @@
  },
  "log": [
   {
+   "t": 1798110000000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 173.14882,
+   "sl": 172.99244887135677,
+   "tp": 173.46156225728646,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798110000000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 173.14882,
+   "sl": 172.99244887135677,
+   "tp": 173.46156225728646,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798099200000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -12045,7 +12077,7 @@
    ]
   }
  ],
- "lastEvalT": 1798106400000,
+ "lastEvalT": 1798110000000,
  "adaptive": {
   "start": 100000,
   "balance": 113847.29766420246,
@@ -13238,9 +13270,9 @@
   "wouldWin": 205
  },
  "version": 1,
- "lastRun": 1798113120774,
- "lastBarT": 1798110000000,
- "price": 173.14154,
+ "lastRun": 1798114020936,
+ "lastBarT": 1798113600000,
+ "price": 173.14882,
  "equity": 126290.94343635121,
  "unreal": 0,
  "config": {
@@ -13337,7 +13369,7 @@
   }
  },
  "learned": {
-  "bars": 3566,
+  "bars": 3567,
   "events": 1846,
   "win": [
    {
@@ -13494,7 +13526,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
