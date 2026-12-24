@@ -804,7 +804,7 @@
    "entry": 161.84686,
    "sl": 161.945781299433,
    "tp": 161.64901740113396,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11506,9 +11506,9 @@
  "lastEvalT": 1798095600000,
  "reportDay": "2026-12-24",
  "version": 1,
- "lastRun": 1798099620114,
+ "lastRun": 1798100520365,
  "lastBarT": 1798099200000,
- "price": 161.92884,
+ "price": 161.93275,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11768,18 +11768,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -12864,8 +12853,8 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 570,
-  "wouldLose": 390,
+  "n": 571,
+  "wouldLose": 391,
   "wouldWin": 180
  },
  "latest": {
