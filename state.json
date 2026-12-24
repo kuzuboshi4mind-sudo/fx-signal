@@ -11554,9 +11554,9 @@
  "lastEvalT": 1798128000000,
  "reportDay": "2026-12-25",
  "version": 1,
- "lastRun": 1798132020287,
+ "lastRun": 1798132920849,
  "lastBarT": 1798131600000,
- "price": 161.88385,
+ "price": 161.86586,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11816,17 +11816,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13228,7 +13218,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 98878.21552961128
+  "equity": 98680.3255296113
  },
  "newsfree": {
   "start": 100000,
