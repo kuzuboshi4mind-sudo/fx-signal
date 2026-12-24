@@ -12200,9 +12200,9 @@
   "wouldWin": 182
  },
  "version": 1,
- "lastRun": 1798085222903,
+ "lastRun": 1798086122548,
  "lastBarT": 1798084800000,
- "price": 87.1471,
+ "price": 87.18489,
  "equity": 101724.66293579614,
  "unreal": 0,
  "config": {
@@ -12300,7 +12300,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1911,
+  "events": 1913,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -12393,18 +12393,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -12438,7 +12427,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98553.64
+  "equity": 98478.06
  },
  "newsfree": {
   "start": 100000,
