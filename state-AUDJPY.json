@@ -780,6 +780,22 @@
  },
  "log": [
   {
+   "t": 1798171200000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 105.51566,
+   "sl": 105.40279836040675,
+   "tp": 105.7413832791865,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798149600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -12064,7 +12080,7 @@
    ]
   }
  ],
- "lastEvalT": 1798167600000,
+ "lastEvalT": 1798171200000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -12696,9 +12712,9 @@
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798174322072,
- "lastBarT": 1798171200000,
- "price": 105.50865,
+ "lastRun": 1798175222339,
+ "lastBarT": 1798174800000,
+ "price": 105.51566,
  "equity": 113675.1524949114,
  "unreal": 0,
  "config": {
@@ -12795,7 +12811,7 @@
   }
  },
  "learned": {
-  "bars": 3583,
+  "bars": 3584,
   "events": 1937,
   "win": [
    {
@@ -12942,7 +12958,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

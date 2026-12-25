@@ -487,6 +487,22 @@
  },
  "log": [
   {
+   "t": 1798171200000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 87.27295,
+   "sl": 87.18561088542317,
+   "tp": 87.44762822915365,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798149600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -11733,7 +11749,7 @@
    ]
   }
  ],
- "lastEvalT": 1798167600000,
+ "lastEvalT": 1798171200000,
  "adaptive": {
   "start": 100000,
   "balance": 95812.59560615191,
@@ -12519,7 +12535,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96428.91560615186
+  "equity": 96445.23560615184
  },
  "reportDay": "2026-12-25",
  "skipReview": {
@@ -12528,11 +12544,11 @@
   "wouldWin": 187
  },
  "version": 1,
- "lastRun": 1798174322552,
- "lastBarT": 1798171200000,
- "price": 87.26479,
- "equity": 102392.25293579593,
- "unreal": 667.589999999791,
+ "lastRun": 1798175222921,
+ "lastBarT": 1798174800000,
+ "price": 87.27295,
+ "equity": 102253.5329357961,
+ "unreal": 528.8699999999693,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -12627,7 +12643,7 @@
   }
  },
  "learned": {
-  "bars": 3583,
+  "bars": 3584,
   "events": 1930,
   "win": [
    {
@@ -12721,7 +12737,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13036,6 +13062,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 95475.35353827469
+  "equity": 95344.79353827485
  }
 }

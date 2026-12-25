@@ -732,6 +732,38 @@
  },
  "log": [
   {
+   "t": 1798171200000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 161.93639,
+   "sl": 161.83543677170033,
+   "tp": 162.1382964565993,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798171200000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 161.93639,
+   "sl": 161.83543677170033,
+   "tp": 162.1382964565993,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798149600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -11599,12 +11631,12 @@
    ]
   }
  ],
- "lastEvalT": 1798167600000,
+ "lastEvalT": 1798171200000,
  "reportDay": "2026-12-25",
  "version": 1,
- "lastRun": 1798174320421,
- "lastBarT": 1798171200000,
- "price": 161.88797,
+ "lastRun": 1798175220342,
+ "lastBarT": 1798174800000,
+ "price": 161.93639,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11701,7 +11733,7 @@
   }
  },
  "learned": {
-  "bars": 3583,
+  "bars": 3584,
   "events": 1915,
   "win": [
    {
@@ -11864,7 +11896,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -12957,7 +13008,21 @@
   "start": 100000,
   "balance": 97668.22031198189,
   "startT": 1792033735611,
-  "positions": [],
+  "positions": [
+   {
+    "key": "aroon_cross",
+    "dir": "short",
+    "pattern": "aroon_cross",
+    "name": "アルーン（25本）の交差",
+    "units": 9000,
+    "entry": 161.93139,
+    "sl": 162.1332964565993,
+    "tp": 151.83606717003357,
+    "barT": 1798174800000,
+    "openT": 1798175220342,
+    "deadline": 1798636020342
+   }
+  ],
   "trades": [
    {
     "key": "aroon_cross",
@@ -13269,7 +13334,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 97668.22031198189
+  "equity": 97623.22031198193
  },
  "newsfree": {
   "start": 100000,
