@@ -1,0 +1,161 @@
+{
+ "note": "本番の形（ev_gap、ドル円＋ユーロ円の合算）で、1日・1週間の損失上限（R）の効果。上限は同じ日（週）に先に入った取引の合計で判定（決済時刻は近似）。3年分",
+ "default_spread": {
+  "dayなし_weekなし": {
+   "rounds": [
+    72.3,
+    53.3,
+    42.1
+   ],
+   "sum": 167.6,
+   "maxDD": 29,
+   "skipped": 0,
+   "skippedR": 0
+  },
+  "day-2_weekなし": {
+   "rounds": [
+    78.9,
+    17.5,
+    19.5
+   ],
+   "sum": 115.9,
+   "maxDD": 22.9,
+   "skipped": 297,
+   "skippedR": 51.7
+  },
+  "day-3_weekなし": {
+   "rounds": [
+    79.3,
+    56.4,
+    31.7
+   ],
+   "sum": 167.3,
+   "maxDD": 25.1,
+   "skipped": 90,
+   "skippedR": 0.3
+  },
+  "day-4_weekなし": {
+   "rounds": [
+    69.5,
+    57.3,
+    40.2
+   ],
+   "sum": 167,
+   "maxDD": 27.9,
+   "skipped": 27,
+   "skippedR": 0.6
+  },
+  "day-3_week-6": {
+   "rounds": [
+    79.8,
+    56.2,
+    31.2
+   ],
+   "sum": 167.2,
+   "maxDD": 25.2,
+   "skipped": 170,
+   "skippedR": 0.4
+  },
+  "day-3_week-4": {
+   "rounds": [
+    72.5,
+    30.6,
+    41.9
+   ],
+   "sum": 145,
+   "maxDD": 25.1,
+   "skipped": 323,
+   "skippedR": 22.6
+  },
+  "dayなし_week-6": {
+   "rounds": [
+    76.9,
+    45.3,
+    35.5
+   ],
+   "sum": 157.7,
+   "maxDD": 35.1,
+   "skipped": 99,
+   "skippedR": 9.9
+  }
+ },
+ "real_spread_usdjpy08_eurjpy20": {
+  "dayなし_weekなし": {
+   "rounds": [
+    40.8,
+    33.7,
+    29.9
+   ],
+   "sum": 104.3,
+   "maxDD": 28.7,
+   "skipped": 0,
+   "skippedR": 0
+  },
+  "day-2_weekなし": {
+   "rounds": [
+    56.5,
+    1.5,
+    2.6
+   ],
+   "sum": 60.7,
+   "maxDD": 29.5,
+   "skipped": 223,
+   "skippedR": 43.6
+  },
+  "day-3_weekなし": {
+   "rounds": [
+    51.6,
+    42,
+    20.8
+   ],
+   "sum": 114.4,
+   "maxDD": 27.6,
+   "skipped": 56,
+   "skippedR": -10.1
+  },
+  "day-4_weekなし": {
+   "rounds": [
+    39.1,
+    38.8,
+    29.2
+   ],
+   "sum": 107.1,
+   "maxDD": 28.7,
+   "skipped": 19,
+   "skippedR": -2.8
+  },
+  "day-3_week-6": {
+   "rounds": [
+    45.3,
+    37.3,
+    18.9
+   ],
+   "sum": 101.5,
+   "maxDD": 25.2,
+   "skipped": 114,
+   "skippedR": 2.8
+  },
+  "day-3_week-4": {
+   "rounds": [
+    42,
+    5.1,
+    29.1
+   ],
+   "sum": 76.2,
+   "maxDD": 25.8,
+   "skipped": 263,
+   "skippedR": 28.1
+  },
+  "dayなし_week-6": {
+   "rounds": [
+    38.6,
+    25.3,
+    27.1
+   ],
+   "sum": 91,
+   "maxDD": 25.8,
+   "skipped": 81,
+   "skippedR": 13.3
+  }
+ }
+}
