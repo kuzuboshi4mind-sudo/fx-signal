@@ -1020,6 +1020,18 @@
  },
  "log": [
   {
+   "t": 1798196400000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 207.12775,
+   "sl": 206.85110787979292,
+   "tp": 207.68103424041416,
+   "status": "open",
+   "shadow": true,
+   "skipped": false
+  },
+  {
    "t": 1798182000000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -11822,7 +11834,7 @@
    ]
   }
  ],
- "lastEvalT": 1798192800000,
+ "lastEvalT": 1798196400000,
  "adaptive": {
   "start": 100000,
   "balance": 90003.95314876296,
@@ -13593,9 +13605,9 @@
   "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1798199521710,
- "lastBarT": 1798196400000,
- "price": 207.18695,
+ "lastRun": 1798200421817,
+ "lastBarT": 1798200000000,
+ "price": 207.12775,
  "equity": 78758.66408944018,
  "unreal": 0,
  "config": {
@@ -13692,7 +13704,7 @@
   }
  },
  "learned": {
-  "bars": 3590,
+  "bars": 3591,
   "events": 1832,
   "win": [
    {
@@ -13849,7 +13861,16 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13901,7 +13922,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99254.29425020283
+  "equity": 99195.09425020283
  },
  "newsfree": {
   "start": 100000,
