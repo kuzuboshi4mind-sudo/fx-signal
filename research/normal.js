@@ -51,6 +51,7 @@ const VARIANTS = {
   ev_rn1: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', rn: { step: 1, dist: 0.1 } }, // 1円刻みの手前0.1円以内へ向かう取引は見送る
   // 2026-11-21：週末の持ち越し（月曜の窓開けで損切りを飛び越えた分も数える gap 計算）。本番の形（発表停止）と比べる
   ev_gap: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', gap: true }, // 今と同じ（窓開けを正しく数えるだけ）
+  gap_noev: { tp: 2, sl: 1, maxBars: 24, minER: 0, gap: true }, // 2026-12-26：発表停止なしの比較（仮説0の再審査）
   ev_wkskip: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', gap: true, wk: 'skip' }, // 金曜 UTC15時（日本時間 土曜0時）以降は新規を入れない
   ev_wkflat: { tp: 2, sl: 1, maxBars: 24, minER: 0, ev: 'skip', gap: true, wk: 'flat' }, // 上に加え、週末をまたぐポジションは閉場前の最後の足で手じまう
   // 2026-11-27：日本時間5〜6時台（ニューヨーク終盤〜オセアニア、薄商い）に入る取引を見送る
