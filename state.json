@@ -11714,9 +11714,9 @@
  "lastEvalT": 1798196400000,
  "reportDay": "2026-12-25",
  "version": 1,
- "lastRun": 1798200420746,
+ "lastRun": 1798201320364,
  "lastBarT": 1798200000000,
- "price": 161.92007,
+ "price": 161.95667,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11976,17 +11976,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13405,7 +13395,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 97770.10031198175
+  "equity": 97440.70031198181
  },
  "newsfree": {
   "start": 100000,
