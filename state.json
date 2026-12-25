@@ -732,6 +732,23 @@
  },
  "log": [
   {
+   "t": 1798203600000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 161.92178,
+   "sl": 161.7760082558412,
+   "tp": 162.21332348831768,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798200000000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -11728,12 +11745,12 @@
    ]
   }
  ],
- "lastEvalT": 1798200000000,
+ "lastEvalT": 1798203600000,
  "reportDay": "2026-12-25",
  "version": 1,
- "lastRun": 1798206720093,
- "lastBarT": 1798203600000,
- "price": 161.92192,
+ "lastRun": 1798207620545,
+ "lastBarT": 1798207200000,
+ "price": 161.92178,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11830,7 +11847,7 @@
   }
  },
  "learned": {
-  "bars": 3592,
+  "bars": 3593,
   "events": 1923,
   "win": [
    {
@@ -11993,7 +12010,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13084,9 +13112,24 @@
  },
  "latest": {
   "start": 100000,
-  "balance": 97668.22031198189,
+  "balance": 97754.71031198172,
   "startT": 1792033735611,
   "positions": [
+   {
+    "key": "aroon_cross",
+    "dir": "long",
+    "pattern": "aroon_cross",
+    "name": "アルーン（25本）の交差",
+    "units": 6000,
+    "entry": 161.92678,
+    "sl": 161.63523651168234,
+    "tp": 176.50395441588316,
+    "barT": 1798207200000,
+    "openT": 1798207620545,
+    "deadline": 1798668420545
+   }
+  ],
+  "trades": [
    {
     "key": "aroon_cross",
     "dir": "short",
@@ -13098,10 +13141,12 @@
     "tp": 151.83606717003357,
     "barT": 1798174800000,
     "openT": 1798175220342,
-    "deadline": 1798636020342
-   }
-  ],
-  "trades": [
+    "deadline": 1798636020342,
+    "exit": 161.92178,
+    "closeT": 1798207620545,
+    "reason": "rule",
+    "pnl": 86.4899999998272
+   },
    {
     "key": "aroon_cross",
     "dir": "long",
@@ -13412,7 +13457,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 97753.45031198183
+  "equity": 97724.71031198175
  },
  "newsfree": {
   "start": 100000,
