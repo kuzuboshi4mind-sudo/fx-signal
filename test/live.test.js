@@ -74,3 +74,20 @@ test('停止ライン（stopBelow）：資産の比率が下回ったら新規�
   f = fakes(); ev = await step({ book: {}, shadow, cfg: { ...cfg, stopBelow: 0.95 }, now: NOW, ...f, navPoints: [{ t: NOW - 60e3, i: 0.97 }] });
   assert.strictEqual(ev[0].type, 'open');
 });
+
+test('決済が通らなかったら（休場など）保有中のまま残し、お知らせは最初の1回だけ。誤って決済済みと記録された取引は保有中に戻す', async () => {
+  const k = `USD/JPY|${NOW - 60e3}`;
+  const book = { open: [{ key: k, tradeID: '101', symbol: 'USD/JPY', dir: 'long' }], seen: [k] };
+  const shadow = { accounts: { normal: { open: [], closed: [{ ...sp(), reason: 'tp' }] } } };
+  const f = fakes({ open: ['101'] });
+  f.tr.closeTrade = async (id) => { f.calls.push(['close', id]); return { orderCancelTransaction: { reason: 'MARKET_HALTED' } }; };
+  let ev = await step({ book, shadow, cfg, now: NOW, ...f });
+  assert.strictEqual(book.open.length, 1); assert.strictEqual(book.closed.length, 0);
+  assert.strictEqual(ev[0].type, 'note'); assert.match(message(ev, 'x'), /MARKET_HALTED/);
+  ev = await step({ book, shadow, cfg, now: NOW + 60e3, ...f });
+  assert.strictEqual(ev.length, 0); assert.strictEqual(book.open.length, 1);
+  const b2 = { open: [], closed: [{ key: k, tradeID: '101', symbol: 'USD/JPY', dir: 'long', closeT: NOW, exit: null, pl: 0, by: 'ボット（利確）' }], seen: [k] };
+  const ev2 = await step({ book: b2, shadow: { accounts: { normal: { open: [], closed: [] } } }, cfg, now: NOW, ...fakes({ open: ['101'] }) });
+  assert.strictEqual(b2.open.length, 1); assert.strictEqual(b2.closed.length, 0); assert.strictEqual(b2.open[0].exit, undefined);
+  assert.strictEqual(ev2[0].type, 'note');
+});

@@ -19,6 +19,15 @@ async function step({ book, shadow, cfg, now, ro, tr, navPoints }) {
   const key = (p) => `${p.symbol}|${p.openT}`;
   // 1) OANDA で今開いている取引
   const oandaOpen = new Set(((await ro.openTrades()).trades || []).map(t => t.id));
+  // 1b) 記録の修復（2026-12-25）：決済が通らなかったのに「決済済み」と記録された取引が OANDA でまだ開いていたら、保有中に戻す
+  for (const c of [...book.closed]) {
+    if (c.exit == null && c.tradeID && oandaOpen.has(c.tradeID)) {
+      book.closed = book.closed.filter(x => x !== c);
+      const { closeT, exit, pl, by, ...o } = c;
+      book.open.push(o);
+      events.push({ type: 'note', text: `${c.symbol} の取引（番号 ${c.tradeID}）は決済が通っておらず OANDA でまだ保有中のため、記録を保有中に戻しました` });
+    }
+  }
   // 2) 決済：OANDA 側で先に閉じた（損切り・利食い）／試し運転が閉じた（時間切れなど）→ 取引番号で決済
   for (const L of [...book.open]) {
     const sh = S.closed.find(x => key(x) === L.key);
@@ -29,7 +38,12 @@ async function step({ book, shadow, cfg, now, ro, tr, navPoints }) {
       book.closed.push(c); events.push({ type: 'close', ...c });
     } else if (sh) {
       const r = await tr.closeTrade(L.tradeID);
-      const f = r.orderFillTransaction || {};
+      const f = r.orderFillTransaction;
+      // 決済が通らなかった（休場など）：保有中のまま次の実行でやり直す。LINE は最初の1回だけ。損切り・利確は OANDA 側に置いたままなので守られる
+      if (!f) {
+        if (!L.closeFailT) { L.closeFailT = now; events.push({ type: 'note', text: `${L.symbol} の決済が通りませんでした（${(r.orderCancelTransaction && r.orderCancelTransaction.reason) || '理由不明'}）。次の実行でやり直します（損切り・利確は OANDA 側に置いたまま）` }); }
+        continue;
+      }
       book.open = book.open.filter(x => x !== L);
       const c = { ...L, closeT: now, exit: Number(f.price) || null, pl: Number(f.pl) || 0, by: `ボット（${sh.reason === 'time' ? '時間切れ' : sh.reason === 'tp' ? '利確' : sh.reason === 'sl' ? '損切り' : sh.reason}）` };
       book.closed.push(c); events.push({ type: 'close', ...c });
@@ -86,6 +100,7 @@ function message(events, label) {
     if (e.type === 'close') L.push(`・決済 ${name} ${e.exit ?? ''} 損益 ${yen(e.pl)}（${e.by}）`);
     if (e.type === 'fail') L.push(`・注文できず ${e.key}：${e.reason}（再送しません）`);
     if (e.type === 'skip') L.push(`・見送り ${e.key}：${e.reason}`);
+    if (e.type === 'note') L.push(`・お知らせ：${e.text}`);
   }
   return L.join('\n');
 }
