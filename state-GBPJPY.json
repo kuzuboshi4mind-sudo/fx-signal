@@ -1027,7 +1027,7 @@
    "entry": 207.00422,
    "sl": 206.75565211146005,
    "tp": 207.50135577707988,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -1039,7 +1039,7 @@
    "entry": 206.99154,
    "sl": 206.74956458157237,
    "tp": 207.47549083685524,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13560,14 +13560,14 @@
  },
  "reportDay": "2026-12-25",
  "skipReview": {
-  "n": 560,
-  "wouldLose": 364,
+  "n": 561,
+  "wouldLose": 365,
   "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1798184221490,
+ "lastRun": 1798185121695,
  "lastBarT": 1798182000000,
- "price": 206.9768,
+ "price": 207.02615,
  "equity": 78758.66408944018,
  "unreal": 0,
  "config": {
@@ -13665,7 +13665,7 @@
  },
  "learned": {
   "bars": 3586,
-  "events": 1830,
+  "events": 1832,
   "win": [
    {
     "name": "陰の包み足",
@@ -13732,24 +13732,31 @@
     "avgR": 0.21555091813681926
    },
    {
-    "name": "上昇トレンドの押し目",
-    "dir": "long",
-    "key": "with|range",
-    "n": 115,
-    "winRate": 0.3652173913043478,
-    "avgR": 0.15894942205592674
-   },
-   {
     "name": "MACD売りクロス",
     "dir": "short",
     "key": "against|trend",
     "n": 22,
     "winRate": 0.4090909090909091,
     "avgR": 0.2030804150873151
+   },
+   {
+    "name": "上昇トレンドの押し目",
+    "dir": "long",
+    "key": "with|range",
+    "n": 116,
+    "winRate": 0.3620689655172414,
+    "avgR": 0.14878507161579038
    }
   ]
  },
  "review": {
+  "pullback_up": {
+   "n": 8,
+   "wins": 4,
+   "recentLosses": 4,
+   "streak": 4,
+   "suspended": true
+  },
   "engulf_dn": {
    "n": 31,
    "wins": 13,
@@ -13812,13 +13819,6 @@
    "recentLosses": 2,
    "streak": 2,
    "suspended": false
-  },
-  "pullback_up": {
-   "n": 7,
-   "wins": 4,
-   "recentLosses": 3,
-   "streak": 3,
-   "suspended": true
   }
  },
  "lastSignals": [],
@@ -13873,7 +13873,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99044.14425020284
+  "equity": 99093.49425020284
  },
  "newsfree": {
   "start": 100000,
