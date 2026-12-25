@@ -732,6 +732,23 @@
  },
  "log": [
   {
+   "t": 1798210800000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 161.96346,
+   "sl": 161.80629599610793,
+   "tp": 162.2777880077841,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798203600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -11745,12 +11762,12 @@
    ]
   }
  ],
- "lastEvalT": 1798207200000,
+ "lastEvalT": 1798210800000,
  "reportDay": "2026-12-26",
  "version": 1,
- "lastRun": 1798213920167,
- "lastBarT": 1798210800000,
- "price": 161.88298,
+ "lastRun": 1798214820426,
+ "lastBarT": 1798214400000,
+ "price": 161.96346,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11847,7 +11864,7 @@
   }
  },
  "learned": {
-  "bars": 3594,
+  "bars": 3595,
   "events": 1923,
   "win": [
    {
@@ -12010,7 +12027,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13446,7 +13474,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 97491.91031198169
+  "equity": 97974.79031198166
  },
  "newsfree": {
   "start": 100000,
