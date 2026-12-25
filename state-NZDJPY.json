@@ -494,7 +494,7 @@
    "entry": 87.30935,
    "sl": 87.22261082217865,
    "tp": 87.48282835564267,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11765,7 +11765,7 @@
    ]
   }
  ],
- "lastEvalT": 1798178400000,
+ "lastEvalT": 1798182000000,
  "adaptive": {
   "start": 100000,
   "balance": 96551.97560615187,
@@ -12555,20 +12555,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96775.81560615187
+  "equity": 96574.49560615186
  },
  "reportDay": "2026-12-25",
  "skipReview": {
-  "n": 634,
-  "wouldLose": 447,
+  "n": 635,
+  "wouldLose": 448,
   "wouldWin": 187
  },
  "version": 1,
- "lastRun": 1798185122681,
- "lastBarT": 1798182000000,
- "price": 87.25473,
- "equity": 102563.27293579609,
- "unreal": 838.6099999999601,
+ "lastRun": 1798186022782,
+ "lastBarT": 1798185600000,
+ "price": 87.30506,
+ "equity": 101707.66293579605,
+ "unreal": -17.000000000081172,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -12663,8 +12663,8 @@
   }
  },
  "learned": {
-  "bars": 3586,
-  "events": 1930,
+  "bars": 3587,
+  "events": 1931,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -13080,6 +13080,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 95636.31353827484
+  "equity": 94831.03353827482
  }
 }
