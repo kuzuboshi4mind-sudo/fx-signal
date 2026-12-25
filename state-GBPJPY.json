@@ -11822,7 +11822,7 @@
    ]
   }
  ],
- "lastEvalT": 1798182000000,
+ "lastEvalT": 1798185600000,
  "adaptive": {
   "start": 100000,
   "balance": 90003.95314876296,
@@ -13593,9 +13593,9 @@
   "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1798188721521,
- "lastBarT": 1798185600000,
- "price": 207.17637,
+ "lastRun": 1798189621533,
+ "lastBarT": 1798189200000,
+ "price": 207.17949,
  "equity": 78758.66408944018,
  "unreal": 0,
  "config": {
@@ -13692,7 +13692,7 @@
   }
  },
  "learned": {
-  "bars": 3587,
+  "bars": 3588,
   "events": 1832,
   "win": [
    {
@@ -13901,7 +13901,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99243.71425020283
+  "equity": 99246.83425020282
  },
  "newsfree": {
   "start": 100000,
