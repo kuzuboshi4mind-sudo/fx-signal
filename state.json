@@ -11815,9 +11815,9 @@
  "lastEvalT": 1798221600000,
  "reportDay": "2026-12-26",
  "version": 1,
- "lastRun": 1798225620200,
+ "lastRun": 1798226520915,
  "lastBarT": 1798225200000,
- "price": 161.91385,
+ "price": 162.00574,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -12069,37 +12069,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "直近の実績不振で一時停止",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13535,7 +13505,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 97677.13031198164
+  "equity": 98228.47031198168
  },
  "newsfree": {
   "start": 100000,
