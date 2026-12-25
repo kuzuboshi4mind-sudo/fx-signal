@@ -1015,6 +1015,18 @@
  },
  "log": [
   {
+   "t": 1798153200000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 207.0395,
+   "sl": 207.2624271730693,
+   "tp": 206.59364565386142,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1798149600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -11750,7 +11762,7 @@
    ]
   }
  ],
- "lastEvalT": 1798149600000,
+ "lastEvalT": 1798153200000,
  "adaptive": {
   "start": 100000,
   "balance": 90003.95314876296,
@@ -13521,11 +13533,11 @@
   "wouldWin": 195
  },
  "version": 1,
- "lastRun": 1798156321814,
- "lastBarT": 1798153200000,
- "price": 207.16431,
- "equity": 76818.23121385288,
- "unreal": 602.3400000000265,
+ "lastRun": 1798157221624,
+ "lastBarT": 1798156800000,
+ "price": 207.0395,
+ "equity": 77567.09121385287,
+ "unreal": 1351.2000000000057,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -13620,7 +13632,7 @@
   }
  },
  "learned": {
-  "bars": 3578,
+  "bars": 3579,
   "events": 1826,
   "win": [
    {
@@ -13777,7 +13789,14 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13825,11 +13844,11 @@
     "pnl": -1431.7157497971778
    }
   ],
-  "lastDay": "2026-12-24",
+  "lastDay": "2026-12-25",
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99231.65425020283
+  "equity": 99106.84425020283
  },
  "newsfree": {
   "start": 100000,
@@ -14602,7 +14621,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 74885.96368539744,
+  "equity": 75634.82368539742,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
