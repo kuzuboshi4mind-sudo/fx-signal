@@ -739,7 +739,7 @@
    "entry": 161.9027,
    "sl": 162.0955049256862,
    "tp": 161.5170901486276,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -754,7 +754,7 @@
    "entry": 161.9027,
    "sl": 162.0955049256862,
    "tp": 161.5170901486276,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11846,9 +11846,9 @@
  "lastEvalT": 1798225200000,
  "reportDay": "2026-12-26",
  "version": 1,
- "lastRun": 1798229220481,
+ "lastRun": 1798230120281,
  "lastBarT": 1798228800000,
- "price": 161.9027,
+ "price": 161.95128,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11946,7 +11946,7 @@
  },
  "learned": {
   "bars": 3599,
-  "events": 1924,
+  "events": 1927,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -12100,25 +12100,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13203,8 +13185,8 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 592,
-  "wouldLose": 408,
+  "n": 594,
+  "wouldLose": 410,
   "wouldWin": 184
  },
  "latest": {
@@ -13554,7 +13536,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 97610.23031198174
+  "equity": 97901.71031198165
  },
  "newsfree": {
   "start": 100000,
