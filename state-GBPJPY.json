@@ -1020,6 +1020,18 @@
  },
  "log": [
   {
+   "t": 1798174800000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 207.00422,
+   "sl": 206.75565211146005,
+   "tp": 207.50135577707988,
+   "status": "open",
+   "shadow": true,
+   "skipped": false
+  },
+  {
    "t": 1798171200000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -11782,7 +11794,7 @@
    ]
   }
  ],
- "lastEvalT": 1798171200000,
+ "lastEvalT": 1798174800000,
  "adaptive": {
   "start": 100000,
   "balance": 90003.95314876296,
@@ -13553,9 +13565,9 @@
   "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1798177922247,
- "lastBarT": 1798174800000,
- "price": 207.07578,
+ "lastRun": 1798178821769,
+ "lastBarT": 1798178400000,
+ "price": 207.00422,
  "equity": 78758.66408944018,
  "unreal": 0,
  "config": {
@@ -13652,7 +13664,7 @@
   }
  },
  "learned": {
-  "bars": 3584,
+  "bars": 3585,
   "events": 1830,
   "win": [
    {
@@ -13701,7 +13713,7 @@
     "key": "with|range",
     "n": 34,
     "winRate": 0.4411764705882353,
-    "avgR": 0.300418558384944
+    "avgR": 0.3004185583849439
    },
    {
     "name": "RSI買われすぎ反落",
@@ -13809,7 +13821,16 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13861,7 +13882,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99143.12425020285
+  "equity": 99071.56425020283
  },
  "newsfree": {
   "start": 100000,
