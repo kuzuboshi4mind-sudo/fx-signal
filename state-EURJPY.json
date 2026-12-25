@@ -812,6 +812,22 @@
  },
  "log": [
   {
+   "t": 1798225200000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 173.30573,
+   "sl": 173.56439949393715,
+   "tp": 172.78839101212577,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798221600000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -12384,7 +12400,7 @@
    ]
   }
  ],
- "lastEvalT": 1798221600000,
+ "lastEvalT": 1798225200000,
  "adaptive": {
   "start": 100000,
   "balance": 113221.11252187089,
@@ -13594,9 +13610,9 @@
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798228321352,
- "lastBarT": 1798225200000,
- "price": 173.38017,
+ "lastRun": 1798229220901,
+ "lastBarT": 1798228800000,
+ "price": 173.30573,
  "equity": 130811.06189364466,
  "unreal": 0,
  "config": {
@@ -13693,7 +13709,7 @@
   }
  },
  "learned": {
-  "bars": 3598,
+  "bars": 3599,
   "events": 1862,
   "win": [
    {
@@ -13842,7 +13858,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
