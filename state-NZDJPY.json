@@ -542,7 +542,7 @@
    "entry": 87.27382,
    "sl": 87.36550237051173,
    "tp": 87.09045525897652,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12551,20 +12551,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96518.03560615184
+  "equity": 96534.35560615185
  },
  "reportDay": "2026-12-25",
  "skipReview": {
-  "n": 633,
-  "wouldLose": 446,
+  "n": 634,
+  "wouldLose": 447,
   "wouldWin": 187
  },
  "version": 1,
- "lastRun": 1798178822902,
+ "lastRun": 1798179722222,
  "lastBarT": 1798178400000,
- "price": 87.30935,
- "equity": 101634.7329357961,
- "unreal": -89.93000000003804,
+ "price": 87.31751,
+ "equity": 101496.01293579604,
+ "unreal": -228.65000000010127,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -12761,17 +12761,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13086,6 +13076,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 94762.39353827486
+  "equity": 94631.83353827479
  }
 }
