@@ -739,7 +739,7 @@
    "entry": 162.01301,
    "sl": 161.8146625690057,
    "tp": 162.40970486198867,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -787,7 +787,7 @@
    "entry": 161.91385,
    "sl": 161.7266339261841,
    "tp": 162.2882821476318,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -804,7 +804,7 @@
    "entry": 161.91385,
    "sl": 161.7266339261841,
    "tp": 162.2882821476318,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -821,7 +821,7 @@
    "entry": 161.91385,
    "sl": 161.7266339261841,
    "tp": 162.2882821476318,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11863,9 +11863,9 @@
  "lastEvalT": 1798228800000,
  "reportDay": "2026-12-26",
  "version": 1,
- "lastRun": 1798232820762,
+ "lastRun": 1798233720821,
  "lastBarT": 1798232400000,
- "price": 162.01301,
+ "price": 161.91566,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11963,7 +11963,7 @@
  },
  "learned": {
   "bars": 3600,
-  "events": 1928,
+  "events": 1931,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -12117,18 +12117,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13213,8 +13202,8 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 594,
-  "wouldLose": 410,
+  "n": 598,
+  "wouldLose": 414,
   "wouldWin": 184
  },
  "latest": {
@@ -13564,7 +13553,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 98272.09031198172
+  "equity": 97687.99031198169
  },
  "newsfree": {
   "start": 100000,

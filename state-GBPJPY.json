@@ -1055,7 +1055,7 @@
    "entry": 207.11401,
    "sl": 206.80736112287767,
    "tp": 207.72730775424466,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -1067,7 +1067,7 @@
    "entry": 207.11401,
    "sl": 206.80736112287767,
    "tp": 207.72730775424466,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1083,7 +1083,7 @@
    "entry": 207.18966,
    "sl": 206.90236828000744,
    "tp": 207.76424343998514,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1099,7 +1099,7 @@
    "entry": 207.18966,
    "sl": 206.90236828000744,
    "tp": 207.76424343998514,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -1111,7 +1111,7 @@
    "entry": 207.13016,
    "sl": 206.83831143716836,
    "tp": 207.71385712566322,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -1123,7 +1123,7 @@
    "entry": 207.20196,
    "sl": 206.91111231695058,
    "tp": 207.78365536609888,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -1135,7 +1135,7 @@
    "entry": 207.12775,
    "sl": 206.85110787979292,
    "tp": 207.68103424041416,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -1147,7 +1147,7 @@
    "entry": 207.14553,
    "sl": 206.86329105528955,
    "tp": 207.71000788942092,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1163,7 +1163,7 @@
    "entry": 207.14553,
    "sl": 206.86329105528955,
    "tp": 207.71000788942092,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -13708,14 +13708,14 @@
  },
  "reportDay": "2026-12-26",
  "skipReview": {
-  "n": 562,
+  "n": 565,
   "wouldLose": 366,
-  "wouldWin": 196
+  "wouldWin": 199
  },
  "version": 1,
- "lastRun": 1798232821599,
+ "lastRun": 1798233721522,
  "lastBarT": 1798232400000,
- "price": 207.26623,
+ "price": 207.5211,
  "equity": 78758.66408944018,
  "unreal": 0,
  "config": {
@@ -13813,7 +13813,7 @@
  },
  "learned": {
   "bars": 3600,
-  "events": 1834,
+  "events": 1843,
   "win": [
    {
     "name": "陰の包み足",
@@ -13872,6 +13872,14 @@
     "avgR": 0.2741823815303884
    },
    {
+    "name": "上昇トレンドの押し目",
+    "dir": "long",
+    "key": "with|range",
+    "n": 123,
+    "winRate": 0.3902439024390244,
+    "avgR": 0.2287786912582251
+   },
+   {
     "name": "20本高値ブレイク",
     "dir": "long",
     "key": "with|trend",
@@ -13886,24 +13894,16 @@
     "n": 22,
     "winRate": 0.4090909090909091,
     "avgR": 0.2030804150873151
-   },
-   {
-    "name": "上昇トレンドの押し目",
-    "dir": "long",
-    "key": "with|range",
-    "n": 117,
-    "winRate": 0.358974358974359,
-    "avgR": 0.1388270343055176
    }
   ]
  },
  "review": {
   "pullback_up": {
-   "n": 8,
-   "wins": 4,
-   "recentLosses": 4,
-   "streak": 4,
-   "suspended": true
+   "n": 14,
+   "wins": 10,
+   "recentLosses": 0,
+   "streak": 0,
+   "suspended": false
   },
   "macd_dn": {
    "n": 3,
@@ -13969,16 +13969,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14030,7 +14021,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99333.57425020284
+  "equity": 99588.44425020283
  },
  "newsfree": {
   "start": 100000,
