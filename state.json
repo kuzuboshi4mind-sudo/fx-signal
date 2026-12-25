@@ -732,6 +732,23 @@
  },
  "log": [
   {
+   "t": 1798228800000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 162.01301,
+   "sl": 161.8146625690057,
+   "tp": 162.40970486198867,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798225200000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -11843,12 +11860,12 @@
    ]
   }
  ],
- "lastEvalT": 1798225200000,
+ "lastEvalT": 1798228800000,
  "reportDay": "2026-12-26",
  "version": 1,
- "lastRun": 1798231920315,
- "lastBarT": 1798228800000,
- "price": 162.0249,
+ "lastRun": 1798232820762,
+ "lastBarT": 1798232400000,
+ "price": 162.01301,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11945,8 +11962,8 @@
   }
  },
  "learned": {
-  "bars": 3599,
-  "events": 1927,
+  "bars": 3600,
+  "events": 1928,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -12100,7 +12117,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13536,7 +13564,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 98343.43031198169
+  "equity": 98272.09031198172
  },
  "newsfree": {
   "start": 100000,

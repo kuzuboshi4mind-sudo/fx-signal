@@ -780,6 +780,22 @@
  },
  "log": [
   {
+   "t": 1798228800000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 105.60264,
+   "sl": 105.43872008916269,
+   "tp": 105.93047982167461,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798225200000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -867,7 +883,7 @@
    "entry": 105.56817,
    "sl": 105.43748221036324,
    "tp": 105.8295455792735,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12241,7 +12257,7 @@
    ]
   }
  ],
- "lastEvalT": 1798225200000,
+ "lastEvalT": 1798228800000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
@@ -12868,14 +12884,14 @@
  },
  "reportDay": "2026-12-26",
  "skipReview": {
-  "n": 593,
-  "wouldLose": 384,
+  "n": 594,
+  "wouldLose": 385,
   "wouldWin": 209
  },
  "version": 1,
- "lastRun": 1798231921424,
- "lastBarT": 1798228800000,
- "price": 105.54662,
+ "lastRun": 1798232822015,
+ "lastBarT": 1798232400000,
+ "price": 105.60264,
  "equity": 113675.1524949114,
  "unreal": 0,
  "config": {
@@ -12972,8 +12988,8 @@
   }
  },
  "learned": {
-  "bars": 3599,
-  "events": 1942,
+  "bars": 3600,
+  "events": 1945,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -13119,7 +13135,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
