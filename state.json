@@ -756,7 +756,7 @@
    "entry": 161.92178,
    "sl": 161.7760082558412,
    "tp": 162.21332348831768,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11765,9 +11765,9 @@
  "lastEvalT": 1798214400000,
  "reportDay": "2026-12-26",
  "version": 1,
- "lastRun": 1798218420621,
+ "lastRun": 1798219320590,
  "lastBarT": 1798218000000,
- "price": 161.93086,
+ "price": 162.17551,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -13112,9 +13112,9 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 590,
+  "n": 591,
   "wouldLose": 407,
-  "wouldWin": 183
+  "wouldWin": 184
  },
  "latest": {
   "start": 100000,
@@ -13463,7 +13463,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 97779.19031198164
+  "equity": 99247.0903119817
  },
  "newsfree": {
   "start": 100000,
