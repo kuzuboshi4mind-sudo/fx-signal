@@ -494,7 +494,7 @@
    "entry": 87.32069,
    "sl": 87.23061183358936,
    "tp": 87.50084633282127,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -588,7 +588,7 @@
    "entry": 87.31923,
    "sl": 87.22440445564477,
    "tp": 87.50888108871048,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -605,7 +605,7 @@
    "entry": 87.31923,
    "sl": 87.22440445564477,
    "tp": 87.50888108871048,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11733,10 +11733,10 @@
    ]
   }
  ],
- "lastEvalT": 1798153200000,
+ "lastEvalT": 1798156800000,
  "adaptive": {
   "start": 100000,
-  "balance": 96438.78061623462,
+  "balance": 95812.59560615191,
   "startT": 1791967923493,
   "positions": [
    {
@@ -11753,19 +11753,6 @@
     "deadline": 1798182422299
    },
    {
-    "key": "rsi_fall|long|2|1",
-    "dir": "long",
-    "pattern": "rsi_fall",
-    "name": "RSI買われすぎ反落（逆向き）",
-    "units": 6000,
-    "entry": 87.32406,
-    "sl": 87.21969583165288,
-    "tp": 87.53278833669424,
-    "barT": 1798128000000,
-    "openT": 1798128422873,
-    "deadline": 1798214822873
-   },
-   {
     "key": "pullback_up|short|2|1.5",
     "dir": "short",
     "pattern": "pullback_up",
@@ -11780,6 +11767,23 @@
    }
   ],
   "trades": [
+   {
+    "key": "rsi_fall|long|2|1",
+    "dir": "long",
+    "pattern": "rsi_fall",
+    "name": "RSI買われすぎ反落（逆向き）",
+    "units": 6000,
+    "entry": 87.32406,
+    "sl": 87.21969583165288,
+    "tp": 87.53278833669424,
+    "barT": 1798128000000,
+    "openT": 1798128422873,
+    "deadline": 1798214822873,
+    "exit": 87.21969583165288,
+    "closeT": 1798156800000,
+    "reason": "sl",
+    "pnl": -626.1850100827075
+   },
    {
     "key": "rsi_fall|long|2|1",
     "dir": "long",
@@ -12515,20 +12519,20 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96879.96061623457
+  "equity": 96404.13560615183
  },
  "reportDay": "2026-12-25",
  "skipReview": {
-  "n": 630,
-  "wouldLose": 443,
+  "n": 633,
+  "wouldLose": 446,
   "wouldWin": 187
  },
  "version": 1,
- "lastRun": 1798159922655,
- "lastBarT": 1798156800000,
- "price": 87.28735,
- "equity": 102008.73293579595,
- "unreal": 284.0699999998151,
+ "lastRun": 1798160823353,
+ "lastBarT": 1798160400000,
+ "price": 87.2524,
+ "equity": 102602.88293579611,
+ "unreal": 878.2199999999705,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -12623,8 +12627,8 @@
   }
  },
  "learned": {
-  "bars": 3579,
-  "events": 1927,
+  "bars": 3580,
+  "events": 1930,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -13032,6 +13036,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 95114.39353827471
+  "equity": 95673.59353827486
  }
 }

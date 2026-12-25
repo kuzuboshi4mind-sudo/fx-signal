@@ -807,6 +807,21 @@
  },
  "log": [
   {
+   "t": 1798156800000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 173.21246,
+   "sl": 173.37152163673431,
+   "tp": 172.89433672653132,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798142400000,
    "pattern": "rsi_fall",
    "name": "RSI買われすぎ反落",
@@ -12171,7 +12186,7 @@
    ]
   }
  ],
- "lastEvalT": 1798153200000,
+ "lastEvalT": 1798156800000,
  "adaptive": {
   "start": 100000,
   "balance": 113847.29766420246,
@@ -13369,7 +13384,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 113971.45766420253
+  "equity": 114449.1776642025
  },
  "reportDay": "2026-12-25",
  "skipReview": {
@@ -13378,11 +13393,11 @@
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798159921078,
- "lastBarT": 1798156800000,
- "price": 173.33189,
- "equity": 126936.2434363514,
- "unreal": 645.3000000001907,
+ "lastRun": 1798160820927,
+ "lastBarT": 1798160400000,
+ "price": 173.21246,
+ "equity": 128727.69343635131,
+ "unreal": 2436.750000000103,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -13477,7 +13492,7 @@
   }
  },
  "learned": {
-  "bars": 3579,
+  "bars": 3580,
   "events": 1852,
   "win": [
    {
@@ -13634,7 +13649,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14271,6 +14295,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 113096.64444557138
+  "equity": 114768.6644455713
  }
 }
