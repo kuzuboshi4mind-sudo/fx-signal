@@ -492,6 +492,22 @@
  },
  "log": [
   {
+   "t": 1798207200000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 87.39059,
+   "sl": 87.53572161923918,
+   "tp": 87.10032676152166,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798200000000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -11898,7 +11914,7 @@
    ]
   }
  ],
- "lastEvalT": 1798203600000,
+ "lastEvalT": 1798207200000,
  "adaptive": {
   "start": 100000,
   "balance": 96011.50660768809,
@@ -12705,18 +12721,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96170.94660768805
+  "equity": 96077.94660768803
  },
- "reportDay": "2026-12-25",
+ "reportDay": "2026-12-26",
  "skipReview": {
   "n": 644,
   "wouldLose": 454,
   "wouldWin": 190
  },
  "version": 1,
- "lastRun": 1798210321778,
- "lastBarT": 1798207200000,
- "price": 87.36734,
+ "lastRun": 1798211222031,
+ "lastBarT": 1798210800000,
+ "price": 87.39059,
  "equity": 99780.47207389504,
  "unreal": 0,
  "config": {
@@ -12813,7 +12829,7 @@
   }
  },
  "learned": {
-  "bars": 3593,
+  "bars": 3594,
   "events": 1942,
   "win": [
    {
@@ -12923,7 +12939,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
