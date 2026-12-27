@@ -732,6 +732,22 @@
  },
  "log": [
   {
+   "t": 1798232400000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 161.8935,
+   "sl": 162.110621900209,
+   "tp": 161.45925619958194,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798228800000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -11860,12 +11876,12 @@
    ]
   }
  ],
- "lastEvalT": 1798228800000,
+ "lastEvalT": 1798232400000,
  "reportDay": "2026-12-28",
  "version": 1,
- "lastRun": 1798408320724,
- "lastBarT": 1798232400000,
- "price": 161.89714,
+ "lastRun": 1798409220357,
+ "lastBarT": 1798408800000,
+ "price": 161.8935,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -11995,7 +12011,7 @@
     "key": "against|range",
     "n": 57,
     "winRate": 0.42105263157894735,
-    "avgR": 0.2432933152010199
+    "avgR": 0.24329331520017294
    },
    {
     "name": "ボリバン上限から回帰",
@@ -12003,7 +12019,7 @@
     "key": "against|range",
     "n": 60,
     "winRate": 0.4,
-    "avgR": 0.19909286911602395
+    "avgR": 0.19909286911351123
    },
    {
     "name": "陰の包み足",
@@ -12019,7 +12035,7 @@
     "key": "*",
     "n": 38,
     "winRate": 0.3684210526315789,
-    "avgR": 0.12271077923279575
+    "avgR": 0.12271077922861383
    }
   ]
  },
@@ -12109,7 +12125,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13200,9 +13226,24 @@
  },
  "latest": {
   "start": 100000,
-  "balance": 97754.71031198172,
+  "balance": 97555.03031198161,
   "startT": 1792033735611,
   "positions": [
+   {
+    "key": "aroon_cross",
+    "dir": "short",
+    "pattern": "aroon_cross",
+    "name": "アルーン（25本）の交差",
+    "units": 4000,
+    "entry": 161.8885,
+    "sl": 162.32274380041804,
+    "tp": 140.1763099790982,
+    "barT": 1798408800000,
+    "openT": 1798409220357,
+    "deadline": 1798697220357
+   }
+  ],
+  "trades": [
    {
     "key": "aroon_cross",
     "dir": "long",
@@ -13214,10 +13255,12 @@
     "tp": 176.50395441588316,
     "barT": 1798207200000,
     "openT": 1798207620545,
-    "deadline": 1798668420545
-   }
-  ],
-  "trades": [
+    "deadline": 1798668420545,
+    "exit": 161.8935,
+    "closeT": 1798409220357,
+    "reason": "rule",
+    "pnl": -199.68000000011443
+   },
    {
     "key": "aroon_cross",
     "dir": "short",
@@ -13545,7 +13588,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 97576.87031198172
+  "equity": 97535.03031198162
  },
  "newsfree": {
   "start": 100000,
