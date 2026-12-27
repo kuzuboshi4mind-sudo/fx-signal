@@ -787,7 +787,7 @@
    "entry": 105.29444,
    "sl": 105.46595991720606,
    "tp": 104.95140016558786,
-   "status": "open",
+   "status": "expired",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12906,9 +12906,9 @@
   "wouldWin": 209
  },
  "version": 1,
- "lastRun": 1798409223332,
+ "lastRun": 1798410121769,
  "lastBarT": 1798408800000,
- "price": 105.29444,
+ "price": 105.27185,
  "equity": 113675.1524949114,
  "unreal": 0,
  "config": {
@@ -13152,18 +13152,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "直近の実績不振で一時停止",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,

@@ -739,7 +739,7 @@
    "entry": 161.8935,
    "sl": 162.110621900209,
    "tp": 161.45925619958194,
-   "status": "open",
+   "status": "expired",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -11879,9 +11879,9 @@
  "lastEvalT": 1798232400000,
  "reportDay": "2026-12-28",
  "version": 1,
- "lastRun": 1798409220357,
+ "lastRun": 1798410120203,
  "lastBarT": 1798408800000,
- "price": 161.8935,
+ "price": 161.89347,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -12125,17 +12125,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13588,7 +13578,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 97535.03031198162
+  "equity": 97535.15031198155
  },
  "newsfree": {
   "start": 100000,

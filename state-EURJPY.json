@@ -819,7 +819,7 @@
    "entry": 173.17154,
    "sl": 172.86795242614605,
    "tp": 173.77871514770789,
-   "status": "open",
+   "status": "expired",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13642,9 +13642,9 @@
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798409221296,
+ "lastRun": 1798410120775,
  "lastBarT": 1798408800000,
- "price": 173.17154,
+ "price": 173.23262,
  "equity": 130811.06189364466,
  "unreal": 0,
  "config": {
@@ -13890,17 +13890,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
