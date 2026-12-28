@@ -812,6 +812,54 @@
  },
  "log": [
   {
+   "t": 1798434000000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 173.54997,
+   "sl": 173.28198425845633,
+   "tp": 174.0859414830873,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798434000000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 173.54997,
+   "sl": 173.28198425845633,
+   "tp": 174.0859414830873,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798434000000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 173.54997,
+   "sl": 173.28198425845633,
+   "tp": 174.0859414830873,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798430400000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -899,7 +947,7 @@
    "entry": 173.24406,
    "sl": 173.54945131857866,
    "tp": 172.63327736284265,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12528,7 +12576,7 @@
    ]
   }
  ],
- "lastEvalT": 1798430400000,
+ "lastEvalT": 1798434000000,
  "adaptive": {
   "start": 100000,
   "balance": 113221.11252187089,
@@ -13733,14 +13781,14 @@
  },
  "reportDay": "2026-12-28",
  "skipReview": {
-  "n": 635,
-  "wouldLose": 427,
+  "n": 636,
+  "wouldLose": 428,
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798437121364,
- "lastBarT": 1798434000000,
- "price": 173.50037,
+ "lastRun": 1798438020910,
+ "lastBarT": 1798437600000,
+ "price": 173.54997,
  "equity": 130811.06189364466,
  "unreal": 0,
  "config": {
@@ -13838,7 +13886,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1843,
+  "events": 1841,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -13870,7 +13918,7 @@
     "key": "with|trend",
     "n": 52,
     "winRate": 0.4423076923076923,
-    "avgR": 0.31342780646573853
+    "avgR": 0.3134278064659511
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13878,7 +13926,7 @@
     "key": "against|range",
     "n": 17,
     "winRate": 0.47058823529411764,
-    "avgR": 0.3908492455310564
+    "avgR": 0.3908492455442566
    },
    {
     "name": "デッドクロス(EMA20/50)",
@@ -13886,7 +13934,7 @@
     "key": "*",
     "n": 34,
     "winRate": 0.4411764705882353,
-    "avgR": 0.30681685000799547
+    "avgR": 0.306816850008154
    },
    {
     "name": "MACD買いクロス",
@@ -13894,7 +13942,7 @@
     "key": "against|trend",
     "n": 52,
     "winRate": 0.38461538461538464,
-    "avgR": 0.2422812790443562
+    "avgR": 0.24228127904397295
    },
    {
     "name": "陰の包み足",
@@ -13902,7 +13950,7 @@
     "key": "*",
     "n": 145,
     "winRate": 0.3724137931034483,
-    "avgR": 0.11643629221358007
+    "avgR": 0.11643629221397628
    }
   ]
  },
@@ -13978,7 +14026,35 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
