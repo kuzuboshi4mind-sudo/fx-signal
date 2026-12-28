@@ -11977,9 +11977,9 @@
  "lastEvalT": 1798426800000,
  "reportDay": "2026-12-28",
  "version": 1,
- "lastRun": 1798430820669,
+ "lastRun": 1798431720134,
  "lastBarT": 1798430400000,
- "price": 162.24723,
+ "price": 162.2645,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -12223,26 +12223,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13712,7 +13693,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 96372.51031198166
+  "equity": 96441.59031198164
  },
  "newsfree": {
   "start": 100000,
