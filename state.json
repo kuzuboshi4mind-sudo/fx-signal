@@ -771,7 +771,7 @@
    "entry": 162.45044,
    "sl": 162.24603574806937,
    "tp": 162.85924850386124,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -787,7 +787,7 @@
    "entry": 162.45044,
    "sl": 162.24603574806937,
    "tp": 162.85924850386124,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -803,7 +803,7 @@
    "entry": 162.45044,
    "sl": 162.24603574806937,
    "tp": 162.85924850386124,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12073,9 +12073,9 @@
  "lastEvalT": 1798441200000,
  "reportDay": "2026-12-28",
  "version": 1,
- "lastRun": 1798446120232,
+ "lastRun": 1798447020344,
  "lastBarT": 1798444800000,
- "price": 162.77188,
+ "price": 162.83704,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -13412,9 +13412,9 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 605,
+  "n": 608,
   "wouldLose": 416,
-  "wouldWin": 189
+  "wouldWin": 192
  },
  "latest": {
   "start": 100000,
@@ -13797,7 +13797,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 98471.11031198168
+  "equity": 98731.75031198165
  },
  "newsfree": {
   "start": 100000,

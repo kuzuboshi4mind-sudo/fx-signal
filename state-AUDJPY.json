@@ -895,7 +895,7 @@
    "entry": 105.43924,
    "sl": 105.61959992311992,
    "tp": 105.07852015376015,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -907,7 +907,7 @@
    "entry": 105.43924,
    "sl": 105.61959992311992,
    "tp": 105.07852015376015,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13037,14 +13037,14 @@
  },
  "reportDay": "2026-12-28",
  "skipReview": {
-  "n": 599,
-  "wouldLose": 390,
+  "n": 600,
+  "wouldLose": 391,
   "wouldWin": 209
  },
  "version": 1,
- "lastRun": 1798446121525,
+ "lastRun": 1798447021517,
  "lastBarT": 1798444800000,
- "price": 105.59837,
+ "price": 105.66022,
  "equity": 113675.1524949114,
  "unreal": 0,
  "config": {
@@ -13204,10 +13204,10 @@
  },
  "review": {
   "donchian_dn": {
-   "n": 33,
+   "n": 34,
    "wins": 16,
    "recentLosses": 5,
-   "streak": 5,
+   "streak": 6,
    "suspended": true
   },
   "bb_break_up": {
