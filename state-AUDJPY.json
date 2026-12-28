@@ -13114,11 +13114,11 @@
   "wouldWin": 210
  },
  "version": 1,
- "lastRun": 1798481222273,
+ "lastRun": 1798482122082,
  "lastBarT": 1798480800000,
- "price": 105.77887,
- "equity": 113804.62249491138,
- "unreal": 129.46999999998354,
+ "price": 105.81156,
+ "equity": 114164.21249491141,
+ "unreal": 489.06000000000915,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13376,18 +13376,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13832,6 +13821,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 121037.51535610804
+  "equity": 121429.79535610806
  }
 }
