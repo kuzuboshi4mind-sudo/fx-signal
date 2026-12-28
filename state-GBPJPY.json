@@ -1075,7 +1075,7 @@
    "entry": 207.1588,
    "sl": 206.85216627428227,
    "tp": 207.7720674514355,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -1135,7 +1135,7 @@
    "entry": 207.05698,
    "sl": 206.69719365474046,
    "tp": 207.7765526905191,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -13879,9 +13879,9 @@
   "wouldWin": 199
  },
  "version": 1,
- "lastRun": 1798445221846,
+ "lastRun": 1798446121073,
  "lastBarT": 1798444800000,
- "price": 207.69123,
+ "price": 207.74721,
  "equity": 77257.86752524522,
  "unreal": 0,
  "config": {
@@ -13979,7 +13979,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1815,
+  "events": 1816,
   "win": [
    {
     "name": "陰の包み足",
@@ -13993,9 +13993,9 @@
     "name": "上昇トレンドの押し目",
     "dir": "long",
     "key": "with|range",
-    "n": 114,
-    "winRate": 0.42105263157894735,
-    "avgR": 0.3277809870429347
+    "n": 115,
+    "winRate": 0.4260869565217391,
+    "avgR": 0.34218022976982826
    },
    {
     "name": "20本安値ブレイク",
@@ -14049,9 +14049,9 @@
     "name": "上昇トレンドの押し目",
     "dir": "long",
     "key": "*",
-    "n": 147,
-    "winRate": 0.38095238095238093,
-    "avgR": 0.18736002746709318
+    "n": 148,
+    "winRate": 0.38513513513513514,
+    "avgR": 0.1994974185020162
    },
    {
     "name": "陰の包み足",
@@ -14064,19 +14064,19 @@
   ]
  },
  "review": {
+  "pullback_up": {
+   "n": 16,
+   "wins": 12,
+   "recentLosses": 0,
+   "streak": 0,
+   "suspended": false
+  },
   "engulf_dn": {
    "n": 33,
    "wins": 13,
    "recentLosses": 3,
    "streak": 3,
    "suspended": true
-  },
-  "pullback_up": {
-   "n": 14,
-   "wins": 10,
-   "recentLosses": 0,
-   "streak": 0,
-   "suspended": false
   },
   "macd_dn": {
    "n": 3,
@@ -14187,7 +14187,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99758.57425020283
+  "equity": 99814.55425020283
  },
  "newsfree": {
   "start": 100000,
