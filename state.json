@@ -819,7 +819,7 @@
    "entry": 162.24723,
    "sl": 162.03813660722838,
    "tp": 162.66541678554321,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -835,7 +835,7 @@
    "entry": 162.24723,
    "sl": 162.03813660722838,
    "tp": 162.66541678554321,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -867,7 +867,7 @@
    "entry": 162.21318,
    "sl": 162.0030347042412,
    "tp": 162.63347059151758,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -884,7 +884,7 @@
    "entry": 162.21318,
    "sl": 162.0030347042412,
    "tp": 162.63347059151758,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -901,7 +901,7 @@
    "entry": 162.21318,
    "sl": 162.0030347042412,
    "tp": 162.63347059151758,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12057,9 +12057,9 @@
  "lastEvalT": 1798437600000,
  "reportDay": "2026-12-28",
  "version": 1,
- "lastRun": 1798443420755,
+ "lastRun": 1798444320151,
  "lastBarT": 1798441200000,
- "price": 162.56136,
+ "price": 162.76013,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -12157,7 +12157,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1911,
+  "events": 1916,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -12214,6 +12214,14 @@
     "n": 38,
     "winRate": 0.3684210526315789,
     "avgR": 0.12271077928977982
+   },
+   {
+    "name": "ボリバン上抜けブレイク",
+    "dir": "long",
+    "key": "*",
+    "n": 102,
+    "winRate": 0.35294117647058826,
+    "avgR": 0.05809464969551572
    }
   ]
  },
@@ -13388,9 +13396,9 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 600,
+  "n": 605,
   "wouldLose": 416,
-  "wouldWin": 184
+  "wouldWin": 189
  },
  "latest": {
   "start": 100000,
@@ -13773,7 +13781,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 97629.03031198168
+  "equity": 98424.11031198167
  },
  "newsfree": {
   "start": 100000,
