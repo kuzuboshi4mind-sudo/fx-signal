@@ -1097,7 +1097,7 @@
    "entry": 207.95083,
    "sl": 207.62311526234805,
    "tp": 208.6062594753039,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -13945,11 +13945,11 @@
   "wouldWin": 201
  },
  "version": 1,
- "lastRun": 1798474021540,
+ "lastRun": 1798474921030,
  "lastBarT": 1798473600000,
- "price": 207.67986,
- "equity": 78056.90752524533,
- "unreal": 799.0400000001046,
+ "price": 207.65246,
+ "equity": 78166.50752524532,
+ "unreal": 908.6400000001049,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -14045,7 +14045,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1819,
+  "events": 1820,
   "win": [
    {
     "name": "陰の包み足",
@@ -14115,9 +14115,9 @@
     "name": "20本高値ブレイク",
     "dir": "long",
     "key": "with|trend",
-    "n": 68,
-    "winRate": 0.39705882352941174,
-    "avgR": 0.21555091813681926
+    "n": 69,
+    "winRate": 0.391304347826087,
+    "avgR": 0.19771311973431474
    },
    {
     "name": "陰の包み足",
@@ -14130,6 +14130,13 @@
   ]
  },
  "review": {
+  "donchian_up": {
+   "n": 10,
+   "wins": 3,
+   "recentLosses": 5,
+   "streak": 6,
+   "suspended": true
+  },
   "pullback_up": {
    "n": 18,
    "wins": 14,
@@ -14170,13 +14177,6 @@
    "wins": 5,
    "recentLosses": 4,
    "streak": 3,
-   "suspended": true
-  },
-  "donchian_up": {
-   "n": 9,
-   "wins": 3,
-   "recentLosses": 5,
-   "streak": 5,
    "suspended": true
   },
   "engulf_up": {
@@ -14253,7 +14253,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99747.20425020282
+  "equity": 99719.80425020283
  },
  "newsfree": {
   "start": 100000,
@@ -15058,7 +15058,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 76124.63999678989,
+  "equity": 76234.23999678988,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
