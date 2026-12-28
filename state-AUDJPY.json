@@ -803,7 +803,7 @@
    "entry": 105.23028,
    "sl": 105.41380701853987,
    "tp": 104.86322596292023,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -815,7 +815,7 @@
    "entry": 105.23028,
    "sl": 105.41380701853987,
    "tp": 104.86322596292023,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13005,14 +13005,14 @@
  },
  "reportDay": "2026-12-28",
  "skipReview": {
-  "n": 597,
-  "wouldLose": 388,
+  "n": 598,
+  "wouldLose": 389,
   "wouldWin": 209
  },
  "version": 1,
- "lastRun": 1798432622733,
+ "lastRun": 1798433522265,
  "lastBarT": 1798430400000,
- "price": 105.3953,
+ "price": 105.40493,
  "equity": 113675.1524949114,
  "unreal": 0,
  "config": {
@@ -13110,7 +13110,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1921,
+  "events": 1923,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -13148,9 +13148,9 @@
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "*",
-    "n": 179,
-    "winRate": 0.39664804469273746,
-    "avgR": 0.18493719249917945
+    "n": 180,
+    "winRate": 0.39444444444444443,
+    "avgR": 0.17826339494639015
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -13171,6 +13171,13 @@
   ]
  },
  "review": {
+  "donchian_dn": {
+   "n": 33,
+   "wins": 16,
+   "recentLosses": 5,
+   "streak": 5,
+   "suspended": true
+  },
   "bb_break_up": {
    "n": 10,
    "wins": 5,
@@ -13183,13 +13190,6 @@
    "wins": 2,
    "recentLosses": 4,
    "streak": 0,
-   "suspended": true
-  },
-  "donchian_dn": {
-   "n": 32,
-   "wins": 16,
-   "recentLosses": 4,
-   "streak": 4,
    "suspended": true
   },
   "rsi_fall": {
