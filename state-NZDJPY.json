@@ -499,7 +499,7 @@
    "entry": 87.36111,
    "sl": 87.20236567148663,
    "tp": 87.67859865702673,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12899,18 +12899,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 96001.75270773671
+  "equity": 96349.07270773672
  },
  "reportDay": "2026-12-28",
  "skipReview": {
-  "n": 649,
-  "wouldLose": 459,
+  "n": 650,
+  "wouldLose": 460,
   "wouldWin": 190
  },
  "version": 1,
- "lastRun": 1798441622242,
+ "lastRun": 1798442521724,
  "lastBarT": 1798441200000,
- "price": 87.36111,
+ "price": 87.18745,
  "equity": 99780.47207389504,
  "unreal": 0,
  "config": {
@@ -13008,7 +13008,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1929,
+  "events": 1930,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -13117,17 +13117,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
