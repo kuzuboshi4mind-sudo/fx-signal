@@ -13162,11 +13162,11 @@
   "wouldWin": 211
  },
  "version": 1,
- "lastRun": 1798495622339,
+ "lastRun": 1798496521812,
  "lastBarT": 1798495200000,
- "price": 105.94553,
- "equity": 115637.88249491146,
- "unreal": 1962.7300000000646,
+ "price": 105.94632,
+ "equity": 115646.57249491141,
+ "unreal": 1971.4200000000092,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13416,17 +13416,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13871,6 +13861,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 123037.43535610814
+  "equity": 123046.91535610807
  }
 }
