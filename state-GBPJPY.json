@@ -13930,11 +13930,11 @@
   "wouldWin": 201
  },
  "version": 1,
- "lastRun": 1798456021665,
+ "lastRun": 1798456921130,
  "lastBarT": 1798455600000,
- "price": 207.88962,
- "equity": 77217.86752524527,
- "unreal": -39.99999999996362,
+ "price": 207.9169,
+ "equity": 77108.7475252453,
+ "unreal": -149.1199999999253,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -14186,23 +14186,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI買われすぎ反落",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14254,7 +14238,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99956.96425020284
+  "equity": 99984.24425020283
  },
  "newsfree": {
   "start": 100000,
@@ -15059,7 +15043,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 75285.59999678982,
+  "equity": 75176.47999678986,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"

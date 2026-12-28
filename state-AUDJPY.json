@@ -13097,11 +13097,11 @@
   "wouldWin": 210
  },
  "version": 1,
- "lastRun": 1798456022434,
+ "lastRun": 1798456921574,
  "lastBarT": 1798455600000,
- "price": 105.75477,
- "equity": 113539.52249491133,
- "unreal": -135.63000000006298,
+ "price": 105.76561,
+ "equity": 113658.76249491135,
+ "unreal": -16.39000000004387,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13343,17 +13343,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13798,6 +13788,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 120748.315356108
+  "equity": 120878.39535610801
  }
 }
