@@ -1070,7 +1070,7 @@
    "entry": 207.59473,
    "sl": 207.8887499584895,
    "tp": 207.00669008302097,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -1082,7 +1082,7 @@
    "entry": 207.59473,
    "sl": 207.8887499584895,
    "tp": 207.00669008302097,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -14019,11 +14019,11 @@
   "wouldWin": 201
  },
  "version": 1,
- "lastRun": 1798492021876,
+ "lastRun": 1798492921237,
  "lastBarT": 1798491600000,
- "price": 207.84643,
- "equity": 77390.6275252453,
- "unreal": 132.7600000000757,
+ "price": 207.88175,
+ "equity": 77249.34752524525,
+ "unreal": -8.51999999997588,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -14204,6 +14204,20 @@
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 34,
+   "wins": 13,
+   "recentLosses": 4,
+   "streak": 4,
+   "suspended": true
+  },
+  "macd_dn": {
+   "n": 4,
+   "wins": 0,
+   "recentLosses": 4,
+   "streak": 4,
+   "suspended": true
+  },
   "donchian_up": {
    "n": 10,
    "wins": 3,
@@ -14217,20 +14231,6 @@
    "recentLosses": 0,
    "streak": 0,
    "suspended": false
-  },
-  "engulf_dn": {
-   "n": 33,
-   "wins": 13,
-   "recentLosses": 3,
-   "streak": 3,
-   "suspended": true
-  },
-  "macd_dn": {
-   "n": 3,
-   "wins": 0,
-   "recentLosses": 3,
-   "streak": 3,
-   "suspended": true
   },
   "rsi_fall": {
    "n": 9,
@@ -14327,7 +14327,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99913.77425020283
+  "equity": 99949.09425020285
  },
  "newsfree": {
   "start": 100000,
@@ -15132,7 +15132,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 75458.35999678986,
+  "equity": 75317.0799967898,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
