@@ -11945,9 +11945,9 @@
  "lastEvalT": 1798423200000,
  "reportDay": "2026-12-28",
  "version": 1,
- "lastRun": 1798427220803,
+ "lastRun": 1798428120822,
  "lastBarT": 1798426800000,
- "price": 162.08029,
+ "price": 162.07701,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -12191,17 +12191,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13671,7 +13661,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 95704.75031198161
+  "equity": 95691.63031198166
  },
  "newsfree": {
   "start": 100000,
