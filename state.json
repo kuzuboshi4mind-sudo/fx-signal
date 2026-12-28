@@ -12153,9 +12153,9 @@
  "lastEvalT": 1798462800000,
  "reportDay": "2026-12-28",
  "version": 1,
- "lastRun": 1798466820867,
+ "lastRun": 1798467720467,
  "lastBarT": 1798466400000,
- "price": 162.65602,
+ "price": 162.61851,
  "equity": 91090.27389258523,
  "unreal": 0,
  "config": {
@@ -12407,17 +12407,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13887,7 +13877,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 98007.6703119817
+  "equity": 97857.6303119816
  },
  "newsfree": {
   "start": 100000,
