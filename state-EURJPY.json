@@ -835,7 +835,7 @@
    "entry": 173.21183,
    "sl": 173.50004441274274,
    "tp": 172.6354011745145,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13733,14 +13733,14 @@
  },
  "reportDay": "2026-12-28",
  "skipReview": {
-  "n": 634,
-  "wouldLose": 426,
+  "n": 635,
+  "wouldLose": 427,
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798436221104,
+ "lastRun": 1798437121364,
  "lastBarT": 1798434000000,
- "price": 173.39751,
+ "price": 173.50037,
  "equity": 130811.06189364466,
  "unreal": 0,
  "config": {
@@ -13838,7 +13838,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1842,
+  "events": 1843,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -13900,9 +13900,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 144,
-    "winRate": 0.375,
-    "avgR": 0.12426160616885094
+    "n": 145,
+    "winRate": 0.3724137931034483,
+    "avgR": 0.11643629221358007
    }
   ]
  },

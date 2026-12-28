@@ -1050,7 +1050,7 @@
    "entry": 206.99973,
    "sl": 207.32620532686792,
    "tp": 206.34677934626416,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -13826,7 +13826,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 89806.053148763
+  "equity": 89552.91314876298
  },
  "reportDay": "2026-12-28",
  "skipReview": {
@@ -13835,11 +13835,11 @@
   "wouldWin": 199
  },
  "version": 1,
- "lastRun": 1798436221368,
+ "lastRun": 1798437121697,
  "lastBarT": 1798434000000,
- "price": 207.19732,
- "equity": 78362.86408944028,
- "unreal": -395.7999999998947,
+ "price": 207.32389,
+ "equity": 77856.58408944022,
+ "unreal": -902.0799999999554,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -13935,7 +13935,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1813,
+  "events": 1814,
   "win": [
    {
     "name": "陰の包み足",
@@ -13972,14 +13972,6 @@
    {
     "name": "陰の包み足",
     "dir": "short",
-    "key": "*",
-    "n": 134,
-    "winRate": 0.4253731343283582,
-    "avgR": 0.26861853333870983
-   },
-   {
-    "name": "陰の包み足",
-    "dir": "short",
     "key": "against|trend",
     "n": 24,
     "winRate": 0.4583333333333333,
@@ -13988,10 +13980,10 @@
    {
     "name": "陰の包み足",
     "dir": "short",
-    "key": "with|range",
-    "n": 34,
-    "winRate": 0.4411764705882353,
-    "avgR": 0.30041855838494413
+    "key": "*",
+    "n": 135,
+    "winRate": 0.4222222222222222,
+    "avgR": 0.25910791388419446
    },
    {
     "name": "RSI買われすぎ反落",
@@ -14000,6 +13992,14 @@
     "n": 40,
     "winRate": 0.425,
     "avgR": 0.2741823815303887
+   },
+   {
+    "name": "陰の包み足",
+    "dir": "short",
+    "key": "with|range",
+    "n": 35,
+    "winRate": 0.42857142857142855,
+    "avgR": 0.2628261683447781
    },
    {
     "name": "20本高値ブレイク",
@@ -14020,6 +14020,13 @@
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 32,
+   "wins": 13,
+   "recentLosses": 2,
+   "streak": 2,
+   "suspended": false
+  },
   "pullback_up": {
    "n": 14,
    "wins": 10,
@@ -14033,13 +14040,6 @@
    "recentLosses": 3,
    "streak": 3,
    "suspended": true
-  },
-  "engulf_dn": {
-   "n": 31,
-   "wins": 13,
-   "recentLosses": 2,
-   "streak": 1,
-   "suspended": false
   },
   "rsi_fall": {
    "n": 9,
@@ -14143,7 +14143,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99264.66425020283
+  "equity": 99391.23425020285
  },
  "newsfree": {
   "start": 100000,
@@ -14932,7 +14932,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 76430.59656098484,
+  "equity": 75924.31656098478,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
