@@ -851,7 +851,7 @@
    "entry": 173.56155,
    "sl": 173.75570037182825,
    "tp": 173.1732492563435,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -868,7 +868,7 @@
    "entry": 173.56155,
    "sl": 173.75570037182825,
    "tp": 173.1732492563435,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -14195,14 +14195,14 @@
  },
  "reportDay": "2026-12-29",
  "skipReview": {
-  "n": 659,
-  "wouldLose": 443,
+  "n": 661,
+  "wouldLose": 445,
   "wouldWin": 216
  },
  "version": 1,
- "lastRun": 1798553220983,
+ "lastRun": 1798554121611,
  "lastBarT": 1798552800000,
- "price": 173.71805,
+ "price": 173.81019,
  "equity": 130601.38189364472,
  "unreal": 0,
  "config": {
@@ -14300,7 +14300,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1845,
+  "events": 1847,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -14362,9 +14362,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 146,
-    "winRate": 0.363013698630137,
-    "avgR": 0.0949054123294164
+    "n": 147,
+    "winRate": 0.36054421768707484,
+    "avgR": 0.08735196094939822
    }
   ]
  },
@@ -14440,17 +14440,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
