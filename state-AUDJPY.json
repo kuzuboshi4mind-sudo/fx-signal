@@ -13375,11 +13375,11 @@
   "wouldWin": 216
  },
  "version": 1,
- "lastRun": 1798556823082,
+ "lastRun": 1798557722114,
  "lastBarT": 1798556400000,
- "price": 105.93634,
- "equity": 117138.63938779084,
- "unreal": 1623.3600000000479,
+ "price": 105.97899,
+ "equity": 116456.23938779093,
+ "unreal": 940.9600000001319,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13645,17 +13645,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14132,6 +14122,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 124702.71359618306
+  "equity": 123977.66359618315
  }
 }
