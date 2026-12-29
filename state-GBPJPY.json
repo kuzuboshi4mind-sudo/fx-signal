@@ -1070,7 +1070,7 @@
    "entry": 207.80609,
    "sl": 208.04625468958338,
    "tp": 207.32576062083328,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -14081,11 +14081,11 @@
   "wouldWin": 201
  },
  "version": 1,
- "lastRun": 1798510921551,
+ "lastRun": 1798511821754,
  "lastBarT": 1798509600000,
- "price": 207.96226,
- "equity": 76927.30752524534,
- "unreal": -330.5599999998776,
+ "price": 208.07072,
+ "equity": 76493.46752524532,
+ "unreal": -764.3999999999096,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -14267,10 +14267,10 @@
  },
  "review": {
   "engulf_dn": {
-   "n": 34,
+   "n": 35,
    "wins": 13,
-   "recentLosses": 4,
-   "streak": 4,
+   "recentLosses": 5,
+   "streak": 5,
    "suspended": true
   },
   "macd_dn": {
@@ -14389,7 +14389,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100029.60425020283
+  "equity": 100138.06425020283
  },
  "newsfree": {
   "start": 100000,
@@ -15194,7 +15194,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 74995.0399967899,
+  "equity": 74561.19999678987,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
