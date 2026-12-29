@@ -6,7 +6,18 @@
   "balance": 99780.47207389504,
   "riskPct": 2,
   "startT": 1791967923493,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "units": 13000,
+   "entry": 87.25246999999999,
+   "sl": 87.40051649680451,
+   "tp": 86.98637700639095,
+   "barT": 1798563600000,
+   "openT": 1798564023872,
+   "deadline": 1798650423872
+  },
   "trades": [
    {
     "dir": "short",
@@ -492,6 +503,51 @@
  },
  "log": [
   {
+   "t": 1798560000000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 87.26247,
+   "sl": 87.40051649680451,
+   "tp": 86.98637700639095,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798560000000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 87.26247,
+   "sl": 87.40051649680451,
+   "tp": 86.98637700639095,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798560000000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 87.26247,
+   "sl": 87.40051649680451,
+   "tp": 86.98637700639095,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1798552800000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -740,7 +796,7 @@
    "entry": 87.42446,
    "sl": 87.25250598066616,
    "tp": 87.76836803866767,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -756,7 +812,7 @@
    "entry": 87.42446,
    "sl": 87.25250598066616,
    "tp": 87.76836803866767,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12331,7 +12387,7 @@
    ]
   }
  ],
- "lastEvalT": 1798556400000,
+ "lastEvalT": 1798560000000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13213,16 +13269,16 @@
  },
  "reportDay": "2026-12-30",
  "skipReview": {
-  "n": 663,
-  "wouldLose": 468,
+  "n": 665,
+  "wouldLose": 470,
   "wouldWin": 195
  },
  "version": 1,
- "lastRun": 1798563123669,
- "lastBarT": 1798560000000,
- "price": 87.29595,
- "equity": 99780.47207389504,
- "unreal": 0,
+ "lastRun": 1798564023872,
+ "lastBarT": 1798563600000,
+ "price": 87.26247,
+ "equity": 99650.47207389497,
+ "unreal": -130.0000000000665,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -13334,7 +13390,7 @@
     "key": "with|trend",
     "n": 48,
     "winRate": 0.4166666666666667,
-    "avgR": 0.2243414198405915
+    "avgR": 0.22434141980957015
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13342,7 +13398,7 @@
     "key": "with|trend",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21156058083235885
+    "avgR": 0.21156058082539902
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13419,7 +13475,33 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13464,7 +13546,18 @@
   "balance": 93017.20684472092,
   "riskPct": 2,
   "startT": 1793840367577,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "units": 12000,
+   "entry": 87.25246999999999,
+   "sl": 87.40051649680451,
+   "tp": 86.98637700639095,
+   "barT": 1798563600000,
+   "openT": 1798564023872,
+   "deadline": 1798650423872
+  },
   "trades": [
    {
     "dir": "short",
@@ -13739,6 +13832,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 93017.20684472092
+  "equity": 92897.20684472086
  }
 }
