@@ -810,7 +810,7 @@
    "entry": 105.85697,
    "sl": 105.98819423792152,
    "tp": 105.59452152415697,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13218,16 +13218,16 @@
  },
  "reportDay": "2026-12-29",
  "skipReview": {
-  "n": 606,
-  "wouldLose": 394,
+  "n": 607,
+  "wouldLose": 395,
   "wouldWin": 212
  },
  "version": 1,
- "lastRun": 1798524422066,
+ "lastRun": 1798525321888,
  "lastBarT": 1798524000000,
- "price": 105.95695,
- "equity": 115763.50249491147,
- "unreal": 2088.3500000000768,
+ "price": 105.99216,
+ "equity": 116150.81249491138,
+ "unreal": 2475.6599999999908,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13323,7 +13323,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1922,
+  "events": 1923,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -13493,16 +13493,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13947,6 +13938,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 123174.47535610815
+  "equity": 123596.99535610805
  }
 }

@@ -14113,11 +14113,11 @@
   "wouldWin": 201
  },
  "version": 1,
- "lastRun": 1798524421669,
+ "lastRun": 1798525321517,
  "lastBarT": 1798524000000,
- "price": 207.99862,
- "equity": 76781.86752524534,
- "unreal": -475.9999999998854,
+ "price": 207.99066,
+ "equity": 76813.70752524532,
+ "unreal": -444.1599999998971,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -14369,17 +14369,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14431,7 +14421,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100065.96425020283
+  "equity": 100058.00425020282
  },
  "newsfree": {
   "start": 100000,
@@ -15236,7 +15226,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 74849.5999967899,
+  "equity": 74881.43999678988,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
