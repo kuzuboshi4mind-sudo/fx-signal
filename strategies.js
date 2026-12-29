@@ -129,10 +129,22 @@
     const wma = (arr, k) => arr.map((v, i) => { if (i < k - 1) return NaN; let a = 0, w = 0; for (let j = 0; j < k; j++) { const x = arr[i - j]; if (isNaN(x)) return NaN; a += x * (k - j); w += k - j; } return a / w; });
     const w10 = wma(close, 10), w20 = wma(close, 20), hmaRaw = w10.map((v, i) => 2 * v - w20[i]);
     const hma = wma(hmaRaw, 4);
+    // 渦（ボルテックス、14本）・CCI（20本）・TRIX（15本＋シグナル9本）
+    const viP = new Array(n).fill(NaN), viM = new Array(n).fill(NaN);
+    for (let i = 15; i < n; i++) { let vp = 0, vm = 0, tr = 0;
+      for (let j = i - 13; j <= i; j++) { vp += Math.abs(c[j].h - c[j - 1].l); vm += Math.abs(c[j].l - c[j - 1].h); tr += Math.max(c[j].h - c[j].l, Math.abs(c[j].h - c[j - 1].c), Math.abs(c[j].l - c[j - 1].c)); }
+      viP[i] = tr ? vp / tr : NaN; viM[i] = tr ? vm / tr : NaN; }
+    const tp = c.map((b) => (b.h + b.l + b.c) / 3), tpS = E.sma(tp, 20);
+    const cci20 = new Array(n).fill(NaN);
+    for (let i = 20; i < n; i++) { let md = 0; for (let j = i - 19; j <= i; j++) md += Math.abs(tp[j] - tpS[i]); md /= 20; cci20[i] = md ? (tp[i] - tpS[i]) / (0.015 * md) : 0; }
+    const emaN = (arr, k) => { const a = 2 / (k + 1); let p = NaN; return arr.map((v) => { if (isNaN(v)) return NaN; p = isNaN(p) ? v : v * a + p * (1 - a); return p; }); };
+    const e3 = emaN(emaN(emaN(close, 15), 15), 15);
+    const trix = e3.map((v, i) => (i && e3[i - 1] ? 1e4 * (v / e3[i - 1] - 1) : NaN));
+    const trixSig = emaN(trix, 9);
     const dtRange = c.map((b, i) => { if (i < 4) return NaN; let HH = -Infinity, LL = Infinity, HC = -Infinity, LC = Infinity;
       for (let j = i - 4; j < i; j++) { HH = Math.max(HH, c[j].h); LL = Math.min(LL, c[j].l); HC = Math.max(HC, c[j].c); LC = Math.min(LC, c[j].c); }
       return Math.max(HH - LC, HC - LL); });
-    return { psarDir, aroonUp, aroonDn, hma, dtRange, kama, wkLast, wkOpen, stDir, prevWkHigh, prevWkLow, cmin7, cmax7, haDir, stoch56, ema312, er24, prevClose, prevHigh, prevLow, prevNR7, hh20: hh(20), ll20: ll(20), hh10: hh(10), ll10: ll(10), sma50: E.sma(close, 50), sma210: E.sma(close, 210), hh24: hh(24), ll24: ll(24), hh80: hh(80), ll80: ll(80), tenkan, kijun, cloudTop, cloudBot, hh55: hh(55), ll55: ll(55), sma200: E.sma(close, 200), sma480: E.sma(close, 480), rsi2: E.rsi(close, 2), stoch, bbW, bbWMin120, rv24, rvMean, dayKey, dayOpen, prevRange };
+    return { viP, viM, cci20, trix, trixSig, psarDir, aroonUp, aroonDn, hma, dtRange, kama, wkLast, wkOpen, stDir, prevWkHigh, prevWkLow, cmin7, cmax7, haDir, stoch56, ema312, er24, prevClose, prevHigh, prevLow, prevNR7, hh20: hh(20), ll20: ll(20), hh10: hh(10), ll10: ll(10), sma50: E.sma(close, 50), sma210: E.sma(close, 210), hh24: hh(24), ll24: ll(24), hh80: hh(80), ll80: ll(80), tenkan, kijun, cloudTop, cloudBot, hh55: hh(55), ll55: ll(55), sma200: E.sma(close, 200), sma480: E.sma(close, 480), rsi2: E.rsi(close, 2), stoch, bbW, bbWMin120, rv24, rvMean, dayKey, dayOpen, prevRange };
   }
 
   // 五十日（ごとおび）：5・10・15・20・25日と月末。土日なら直前の金曜
@@ -591,6 +603,30 @@
         if (isNaN(x.aroonUp[i - 1])) return null;
         if (x.aroonUp[i] > x.aroonDn[i] && x.aroonUp[i - 1] <= x.aroonDn[i - 1] && x.aroonUp[i] >= 70) return 'long';
         if (x.aroonDn[i] > x.aroonUp[i] && x.aroonDn[i - 1] <= x.aroonUp[i - 1] && x.aroonDn[i] >= 70) return 'short';
+        return null;
+      } },
+    { id: 'vortex_cross', name: '渦（ボルテックス14本）の交差（200EMAの方向だけ）', source: 'E.ボッツとD.シーモア（2010）のボルテックス指標：上向きの動き（今の高値−前の安値）と下向きの動きの比で流れの向きを測る。VI+がVI−を上抜けし、200EMAより上なら買い（逆は売り）。反対の交差で手じまう。最初の損切り ATR×2',
+      exit: { type: 'rule', sl: 2, maxBars: 60, when: (c, d, x, j, dir) => (dir === 'long' ? x.viM[j] > x.viP[j] : x.viP[j] > x.viM[j]) },
+      signal: (c, d, x, i) => {
+        if (isNaN(x.viP[i - 1]) || isNaN(d.ema200[i])) return null;
+        if (x.viP[i] > x.viM[i] && x.viP[i - 1] <= x.viM[i - 1] && c[i].c > d.ema200[i]) return 'long';
+        if (x.viM[i] > x.viP[i] && x.viM[i - 1] <= x.viP[i - 1] && c[i].c < d.ema200[i]) return 'short';
+        return null;
+      } },
+    { id: 'cci_follow', name: 'CCI（20本）の±100抜けに乗る（200EMAの方向だけ）', source: 'D.ランバート（1980）のCCIを「行き過ぎ」ではなく「勢いの始まり」と読む使い方（DailyFX の検証記事など）。CCIが+100を上抜け、200EMAより上なら買い（逆は売り）。CCIが0を割ったら手じまう。最初の損切り ATR×2',
+      exit: { type: 'rule', sl: 2, maxBars: 48, when: (c, d, x, j, dir) => (dir === 'long' ? x.cci20[j] < 0 : x.cci20[j] > 0) },
+      signal: (c, d, x, i) => {
+        if (isNaN(x.cci20[i - 1]) || isNaN(d.ema200[i])) return null;
+        if (x.cci20[i] > 100 && x.cci20[i - 1] <= 100 && c[i].c > d.ema200[i]) return 'long';
+        if (x.cci20[i] < -100 && x.cci20[i - 1] >= -100 && c[i].c < d.ema200[i]) return 'short';
+        return null;
+      } },
+    { id: 'trix_cross', name: 'TRIX（15本）とシグナルの交差（200EMAの方向だけ）', source: 'J.ハトソン（1980年代）のTRIX：3回なめらかにした移動平均の変化率で、細かい揺れを消した勢いを見る。TRIXがシグナル線（9本）を上抜け、200EMAより上なら買い（逆は売り）。反対の交差で手じまう。最初の損切り ATR×2',
+      exit: { type: 'rule', sl: 2, maxBars: 80, when: (c, d, x, j, dir) => (dir === 'long' ? x.trix[j] < x.trixSig[j] : x.trix[j] > x.trixSig[j]) },
+      signal: (c, d, x, i) => {
+        if (i < 80 || isNaN(x.trix[i - 1]) || isNaN(d.ema200[i])) return null;
+        if (x.trix[i] > x.trixSig[i] && x.trix[i - 1] <= x.trixSig[i - 1] && c[i].c > d.ema200[i]) return 'long';
+        if (x.trix[i] < x.trixSig[i] && x.trix[i - 1] >= x.trixSig[i - 1] && c[i].c < d.ema200[i]) return 'short';
         return null;
       } },
     { id: 'hma_turn', name: 'ハル移動平均（20本）の向き変わり（200EMAの方向だけ）', source: 'A.ハル（2005）のハル移動平均：加重平均を組み合わせて遅れを小さくした移動平均。HMA(20)の向きが上に変わり、200EMAより上なら買い（逆は売り）、HMAの向きが反対に変わったら手じまう。最初の損切り ATR×2',
