@@ -798,7 +798,7 @@
    "entry": 105.98525,
    "sl": 105.85192812982763,
    "tp": 106.25189374034473,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13190,16 +13190,16 @@
  },
  "reportDay": "2026-12-29",
  "skipReview": {
-  "n": 605,
-  "wouldLose": 393,
+  "n": 606,
+  "wouldLose": 394,
   "wouldWin": 212
  },
  "version": 1,
- "lastRun": 1798514522082,
+ "lastRun": 1798515421435,
  "lastBarT": 1798513200000,
- "price": 105.87422,
- "equity": 114853.47249491134,
- "unreal": 1178.3199999999424,
+ "price": 105.82179,
+ "equity": 114276.74249491132,
+ "unreal": 601.5899999999306,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13295,7 +13295,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1921,
+  "events": 1922,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -13910,6 +13910,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 122181.715356108
+  "equity": 121552.55535610799
  }
 }
