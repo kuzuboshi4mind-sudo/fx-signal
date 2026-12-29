@@ -492,6 +492,22 @@
  },
  "log": [
   {
+   "t": 1798520400000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 87.49187,
+   "sl": 87.37551289732755,
+   "tp": 87.72458420534491,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798513200000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -12185,12 +12201,26 @@
    ]
   }
  ],
- "lastEvalT": 1798516800000,
+ "lastEvalT": 1798520400000,
  "adaptive": {
   "start": 100000,
   "balance": 95545.51972219664,
   "startT": 1791967923493,
-  "positions": [],
+  "positions": [
+   {
+    "key": "pullback_up|short|2|1.5",
+    "dir": "short",
+    "pattern": "pullback_up",
+    "name": "上昇トレンドの押し目（逆向き）",
+    "units": 3000,
+    "entry": 87.48187,
+    "sl": 87.65640565400868,
+    "tp": 87.2491557946551,
+    "barT": 1798524000000,
+    "openT": 1798524422462,
+    "deadline": 1798610822462
+   }
+  ],
   "trades": [
    {
     "key": "pullback_up|short|2|1.5",
@@ -13029,7 +13059,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 95545.51972219664
+  "equity": 95515.51972219662
  },
  "reportDay": "2026-12-29",
  "skipReview": {
@@ -13038,9 +13068,9 @@
   "wouldWin": 191
  },
  "version": 1,
- "lastRun": 1798523521741,
- "lastBarT": 1798520400000,
- "price": 87.5146,
+ "lastRun": 1798524422462,
+ "lastBarT": 1798524000000,
+ "price": 87.49187,
  "equity": 99780.47207389504,
  "unreal": 0,
  "config": {
@@ -13154,7 +13184,7 @@
     "key": "with|trend",
     "n": 48,
     "winRate": 0.4166666666666667,
-    "avgR": 0.22434141984863623
+    "avgR": 0.22434141983308972
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13162,7 +13192,7 @@
     "key": "with|trend",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.2115605808341637
+    "avgR": 0.21156058083067578
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13239,7 +13269,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
