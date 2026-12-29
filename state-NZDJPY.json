@@ -492,6 +492,55 @@
  },
  "log": [
   {
+   "t": 1798531200000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 87.69227,
+   "sl": 87.56415963390255,
+   "tp": 87.94849073219488,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798531200000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 87.69227,
+   "sl": 87.56415963390255,
+   "tp": 87.94849073219488,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798531200000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 87.69227,
+   "sl": 87.56415963390255,
+   "tp": 87.94849073219488,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798520400000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -546,7 +595,7 @@
    "entry": 87.38236,
    "sl": 87.24297563052885,
    "tp": 87.66112873894232,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -578,7 +627,7 @@
    "entry": 87.52202,
    "sl": 87.69102226693748,
    "tp": 87.18401546612503,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12201,12 +12250,27 @@
    ]
   }
  ],
- "lastEvalT": 1798527600000,
+ "lastEvalT": 1798531200000,
  "adaptive": {
   "start": 100000,
-  "balance": 95545.51972219664,
+  "balance": 95021.9127601706,
   "startT": 1791967923493,
   "positions": [
+   {
+    "key": "pullback_up|short|2|1.5",
+    "dir": "short",
+    "pattern": "pullback_up",
+    "name": "上昇トレンドの押し目（逆向き）",
+    "units": 3000,
+    "entry": 87.68226999999999,
+    "sl": 87.87443554914616,
+    "tp": 87.4260492678051,
+    "barT": 1798534800000,
+    "openT": 1798535222414,
+    "deadline": 1798621622414
+   }
+  ],
+  "trades": [
    {
     "key": "pullback_up|short|2|1.5",
     "dir": "short",
@@ -12218,10 +12282,12 @@
     "tp": 87.2491557946551,
     "barT": 1798524000000,
     "openT": 1798524422462,
-    "deadline": 1798610822462
-   }
-  ],
-  "trades": [
+    "deadline": 1798610822462,
+    "exit": 87.65640565400868,
+    "closeT": 1798534800000,
+    "reason": "sl",
+    "pnl": -523.6069620260366
+   },
    {
     "key": "pullback_up|short|2|1.5",
     "dir": "short",
@@ -13059,18 +13125,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 95174.11972219663
+  "equity": 94991.91276017058
  },
  "reportDay": "2026-12-29",
  "skipReview": {
-  "n": 654,
-  "wouldLose": 463,
-  "wouldWin": 191
+  "n": 656,
+  "wouldLose": 464,
+  "wouldWin": 192
  },
  "version": 1,
- "lastRun": 1798534321743,
- "lastBarT": 1798531200000,
- "price": 87.60567,
+ "lastRun": 1798535222414,
+ "lastBarT": 1798534800000,
+ "price": 87.69227,
  "equity": 99780.47207389504,
  "unreal": 0,
  "config": {
@@ -13168,7 +13234,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1925,
+  "events": 1928,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -13184,7 +13250,7 @@
     "key": "with|trend",
     "n": 48,
     "winRate": 0.4166666666666667,
-    "avgR": 0.2243414198425542
+    "avgR": 0.22434141983072034
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13192,7 +13258,7 @@
     "key": "with|trend",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21156058083279922
+    "avgR": 0.21156058083014417
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13269,7 +13335,36 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
