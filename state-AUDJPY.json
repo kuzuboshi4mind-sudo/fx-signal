@@ -847,7 +847,7 @@
    "entry": 105.93634,
    "sl": 105.80305742047872,
    "tp": 106.20290515904257,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13387,16 +13387,16 @@
  },
  "reportDay": "2026-12-30",
  "skipReview": {
-  "n": 614,
-  "wouldLose": 398,
+  "n": 615,
+  "wouldLose": 399,
   "wouldWin": 216
  },
  "version": 1,
- "lastRun": 1798561322836,
+ "lastRun": 1798562222949,
  "lastBarT": 1798560000000,
- "price": 105.84515,
- "equity": 118597.6793877908,
- "unreal": 3082.400000000007,
+ "price": 105.78874,
+ "equity": 119500.2393877908,
+ "unreal": 3984.960000000001,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13492,15 +13492,15 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1928,
+  "events": 1931,
   "win": [
    {
     "name": "RSI買われすぎ反落",
     "dir": "short",
     "key": "against|trend",
-    "n": 25,
-    "winRate": 0.48,
-    "avgR": 0.4170108519401839
+    "n": 26,
+    "winRate": 0.5,
+    "avgR": 0.4770567969750401
    },
    {
     "name": "デッドクロス(EMA20/50)",
@@ -14139,6 +14139,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 126252.94359618302
+  "equity": 127211.91359618302
  }
 }

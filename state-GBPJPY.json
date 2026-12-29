@@ -1059,7 +1059,7 @@
    "entry": 208.02275,
    "sl": 208.26835408994762,
    "tp": 207.53154182010476,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -1071,7 +1071,7 @@
    "entry": 208.02275,
    "sl": 208.26835408994762,
    "tp": 207.53154182010476,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12421,9 +12421,10 @@
  "lastEvalT": 1798556400000,
  "adaptive": {
   "start": 100000,
-  "balance": 87237.73903013754,
+  "balance": 88680.84240160735,
   "startT": 1791953875407,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "engulf_dn|short|3|1",
     "dir": "short",
@@ -12435,10 +12436,12 @@
     "tp": 207.3694483142651,
     "barT": 1798549200000,
     "openT": 1798549621940,
-    "deadline": 1798636021940
-   }
-  ],
-  "trades": [
+    "deadline": 1798636021940,
+    "exit": 207.3694483142651,
+    "closeT": 1798560000000,
+    "reason": "tp",
+    "pnl": 1443.1033714698174
+   },
    {
     "key": "engulf_dn|short|2|1",
     "dir": "short",
@@ -14347,18 +14350,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 88178.13903013755
+  "equity": 88680.84240160735
  },
  "reportDay": "2026-12-30",
  "skipReview": {
-  "n": 579,
+  "n": 580,
   "wouldLose": 375,
-  "wouldWin": 204
+  "wouldWin": 205
  },
  "version": 1,
- "lastRun": 1798561321824,
+ "lastRun": 1798562222092,
  "lastBarT": 1798560000000,
- "price": 207.6208,
+ "price": 207.2658,
  "equity": 75894.63278539512,
  "unreal": 0,
  "config": {
@@ -14456,7 +14459,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1829,
+  "events": 1830,
   "win": [
    {
     "name": "陰の包み足",
@@ -14510,9 +14513,17 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 139,
-    "winRate": 0.39568345323741005,
-    "avgR": 0.17934521521675115
+    "n": 140,
+    "winRate": 0.4,
+    "avgR": 0.19220140273968597
+   },
+   {
+    "name": "陰の包み足",
+    "dir": "short",
+    "key": "against|trend",
+    "n": 29,
+    "winRate": 0.41379310344827586,
+    "avgR": 0.21910642968123076
    },
    {
     "name": "陰の包み足",
@@ -14529,24 +14540,16 @@
     "n": 32,
     "winRate": 0.40625,
     "avgR": 0.19581577014388948
-   },
-   {
-    "name": "20本高値ブレイク",
-    "dir": "long",
-    "key": "with|trend",
-    "n": 71,
-    "winRate": 0.38028169014084506,
-    "avgR": 0.16336335661389906
    }
   ]
  },
  "review": {
   "engulf_dn": {
-   "n": 37,
-   "wins": 14,
-   "recentLosses": 4,
+   "n": 38,
+   "wins": 15,
+   "recentLosses": 3,
    "streak": 0,
-   "suspended": true
+   "suspended": false
   },
   "donchian_up": {
    "n": 12,
@@ -14664,7 +14667,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99688.14425020284
+  "equity": 99333.14425020285
  },
  "newsfree": {
   "start": 100000,
