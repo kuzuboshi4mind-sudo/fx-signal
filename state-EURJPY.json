@@ -14151,9 +14151,9 @@
   "wouldWin": 216
  },
  "version": 1,
- "lastRun": 1798546021217,
+ "lastRun": 1798547821536,
  "lastBarT": 1798545600000,
- "price": 173.78593,
+ "price": 173.65676,
  "equity": 130601.38189364472,
  "unreal": 0,
  "config": {
@@ -14251,7 +14251,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1840,
+  "events": 1841,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -14391,16 +14391,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,

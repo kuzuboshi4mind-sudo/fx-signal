@@ -14284,9 +14284,9 @@
   "wouldWin": 204
  },
  "version": 1,
- "lastRun": 1798546021835,
+ "lastRun": 1798547822024,
  "lastBarT": 1798545600000,
- "price": 208.19086,
+ "price": 208.16214,
  "equity": 75894.63278539512,
  "unreal": 0,
  "config": {
@@ -14540,17 +14540,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14602,7 +14592,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100258.20425020282
+  "equity": 100229.48425020283
  },
  "newsfree": {
   "start": 100000,
