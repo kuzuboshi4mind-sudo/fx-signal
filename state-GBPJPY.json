@@ -1103,7 +1103,7 @@
    "entry": 208.23936,
    "sl": 208.01130589184328,
    "tp": 208.69546821631343,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -1115,7 +1115,7 @@
    "entry": 208.23936,
    "sl": 208.01130589184328,
    "tp": 208.69546821631343,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1131,7 +1131,7 @@
    "entry": 208.23936,
    "sl": 208.01130589184328,
    "tp": 208.69546821631343,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -14263,14 +14263,14 @@
  },
  "reportDay": "2026-12-29",
  "skipReview": {
-  "n": 573,
-  "wouldLose": 370,
+  "n": 575,
+  "wouldLose": 372,
   "wouldWin": 203
  },
  "version": 1,
- "lastRun": 1798540621030,
+ "lastRun": 1798541521174,
  "lastBarT": 1798538400000,
- "price": 208.0626,
+ "price": 208.11701,
  "equity": 75894.63278539512,
  "unreal": 0,
  "config": {
@@ -14453,6 +14453,13 @@
   ]
  },
  "review": {
+  "donchian_up": {
+   "n": 11,
+   "wins": 3,
+   "recentLosses": 5,
+   "streak": 7,
+   "suspended": true
+  },
   "engulf_dn": {
    "n": 36,
    "wins": 13,
@@ -14473,13 +14480,6 @@
    "recentLosses": 3,
    "streak": 1,
    "suspended": false
-  },
-  "donchian_up": {
-   "n": 10,
-   "wins": 3,
-   "recentLosses": 5,
-   "streak": 6,
-   "suspended": true
   },
   "pullback_up": {
    "n": 18,
@@ -14576,7 +14576,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100129.94425020284
+  "equity": 100184.35425020283
  },
  "newsfree": {
   "start": 100000,

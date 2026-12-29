@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 117828.06684556088,
+  "balance": 115515.2793877908,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": {
-   "dir": "long",
-   "pattern": "bb_break_up",
-   "name": "ボリバン上抜けブレイク",
-   "units": 17000,
-   "entry": 106.16943,
-   "sl": 106.0333836789547,
-   "tp": 106.42352264209062,
-   "barT": 1798534800000,
-   "openT": 1798535221983,
-   "deadline": 1798621621983
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "bb_break_up",
+    "name": "ボリバン上抜けブレイク",
+    "units": 17000,
+    "entry": 106.16943,
+    "sl": 106.0333836789547,
+    "tp": 106.42352264209062,
+    "barT": 1798534800000,
+    "openT": 1798535221983,
+    "deadline": 1798621621983,
+    "exit": 106.0333836789547,
+    "closeT": 1798538400000,
+    "reason": "sl",
+    "pnl": -2312.787457770085
+   },
    {
     "dir": "long",
     "pattern": "bb_break_up",
@@ -814,7 +819,7 @@
    "entry": 106.14254,
    "sl": 106.0107527018865,
    "tp": 106.40611459622698,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -830,7 +835,7 @@
    "entry": 106.16343,
    "sl": 106.0333836789547,
    "tp": 106.42352264209062,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -846,7 +851,7 @@
    "entry": 106.16343,
    "sl": 106.0333836789547,
    "tp": 106.42352264209062,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -862,7 +867,7 @@
    "entry": 106.16343,
    "sl": 106.0333836789547,
    "tp": 106.42352264209062,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -13294,16 +13299,16 @@
  },
  "reportDay": "2026-12-29",
  "skipReview": {
-  "n": 611,
-  "wouldLose": 395,
+  "n": 614,
+  "wouldLose": 398,
   "wouldWin": 216
  },
  "version": 1,
- "lastRun": 1798540621302,
+ "lastRun": 1798541521518,
  "lastBarT": 1798538400000,
- "price": 106.0536,
- "equity": 115858.95684556084,
- "unreal": -1969.1100000000433,
+ "price": 106.05188,
+ "equity": 115515.2793877908,
+ "unreal": 0,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13484,16 +13489,16 @@
   ]
  },
  "review": {
+  "bb_break_up": {
+   "n": 12,
+   "wins": 6,
+   "recentLosses": 3,
+   "streak": 1,
+   "suspended": false
+  },
   "engulf_up": {
    "n": 19,
    "wins": 3,
-   "recentLosses": 3,
-   "streak": 0,
-   "suspended": false
-  },
-  "bb_break_up": {
-   "n": 11,
-   "wins": 6,
    "recentLosses": 3,
    "streak": 0,
    "suspended": false
@@ -13581,22 +13586,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 125426.7273749984,
+  "balance": 122977.89359618301,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": {
-   "dir": "long",
-   "pattern": "bb_break_up",
-   "name": "ボリバン上抜けブレイク",
-   "units": 18000,
-   "entry": 106.16943,
-   "sl": 106.0333836789547,
-   "tp": 106.42352264209062,
-   "barT": 1798534800000,
-   "openT": 1798535221983,
-   "deadline": 1798621621983
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "bb_break_up",
+    "name": "ボリバン上抜けブレイク",
+    "units": 18000,
+    "entry": 106.16943,
+    "sl": 106.0333836789547,
+    "tp": 106.42352264209062,
+    "barT": 1798534800000,
+    "openT": 1798535221983,
+    "deadline": 1798621621983,
+    "exit": 106.0333836789547,
+    "closeT": 1798538400000,
+    "reason": "sl",
+    "pnl": -2448.833778815384
+   },
    {
     "dir": "long",
     "pattern": "bb_break_up",
@@ -14030,6 +14040,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 123341.78737499836
+  "equity": 122977.89359618301
  }
 }
