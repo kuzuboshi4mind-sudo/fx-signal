@@ -499,7 +499,7 @@
    "entry": 87.5697,
    "sl": 87.44036966005237,
    "tp": 87.82836067989524,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12285,9 +12285,10 @@
  "lastEvalT": 1798542000000,
  "adaptive": {
   "start": 100000,
-  "balance": 95021.9127601706,
+  "balance": 95790.57495675527,
   "startT": 1791967923493,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "pullback_up|short|2|1.5",
     "dir": "short",
@@ -12299,10 +12300,12 @@
     "tp": 87.4260492678051,
     "barT": 1798534800000,
     "openT": 1798535222414,
-    "deadline": 1798621622414
-   }
-  ],
-  "trades": [
+    "deadline": 1798621622414,
+    "exit": 87.4260492678051,
+    "closeT": 1798545600000,
+    "reason": "tp",
+    "pnl": 768.6621965846712
+   },
    {
     "key": "pullback_up|short|2|1.5",
     "dir": "short",
@@ -13157,18 +13160,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 95718.99276017056
+  "equity": 95790.57495675527
  },
  "reportDay": "2026-12-29",
  "skipReview": {
-  "n": 661,
-  "wouldLose": 467,
+  "n": 662,
+  "wouldLose": 468,
   "wouldWin": 194
  },
  "version": 1,
- "lastRun": 1798547823157,
+ "lastRun": 1798548723159,
  "lastBarT": 1798545600000,
- "price": 87.44991,
+ "price": 87.40475,
  "equity": 99780.47207389504,
  "unreal": 0,
  "config": {
@@ -13266,7 +13269,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1931,
+  "events": 1932,
   "win": [
    {
     "name": "ボリバン上限から回帰",
