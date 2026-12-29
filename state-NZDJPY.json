@@ -492,6 +492,21 @@
  },
  "log": [
   {
+   "t": 1798513200000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 87.42811,
+   "sl": 87.54845545635385,
+   "tp": 87.1874190872923,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798480800000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -12170,7 +12185,7 @@
    ]
   }
  ],
- "lastEvalT": 1798509600000,
+ "lastEvalT": 1798513200000,
  "adaptive": {
   "start": 100000,
   "balance": 95545.51972219664,
@@ -13023,9 +13038,9 @@
   "wouldWin": 191
  },
  "version": 1,
- "lastRun": 1798516322072,
- "lastBarT": 1798513200000,
- "price": 87.41293,
+ "lastRun": 1798517222031,
+ "lastBarT": 1798516800000,
+ "price": 87.42811,
  "equity": 99780.47207389504,
  "unreal": 0,
  "config": {
@@ -13123,7 +13138,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1924,
+  "events": 1922,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -13134,20 +13149,12 @@
     "avgR": 0.3497290784231038
    },
    {
-    "name": "ゴールデンクロス(EMA20/50)",
-    "dir": "long",
-    "key": "with|range",
-    "n": 17,
-    "winRate": 0.47058823529411764,
-    "avgR": 0.3701936000231873
-   },
-   {
     "name": "陰の包み足",
     "dir": "short",
     "key": "with|trend",
     "n": 48,
     "winRate": 0.4166666666666667,
-    "avgR": 0.2243414198608379
+    "avgR": 0.22434141986085268
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13155,7 +13162,7 @@
     "key": "with|trend",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21156058083690124
+    "avgR": 0.21156058083690454
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13232,7 +13239,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
