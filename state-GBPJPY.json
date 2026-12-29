@@ -14159,7 +14159,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 87096.81627437394
+  "equity": 87243.81627437388
  },
  "reportDay": "2026-12-29",
  "skipReview": {
@@ -14168,11 +14168,11 @@
   "wouldWin": 201
  },
  "version": 1,
- "lastRun": 1798528021469,
+ "lastRun": 1798528921593,
  "lastBarT": 1798527600000,
- "price": 207.93952,
- "equity": 77018.26752524535,
- "unreal": -239.59999999988213,
+ "price": 207.90277,
+ "equity": 77165.26752524528,
+ "unreal": -92.59999999994761,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -14424,25 +14424,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14494,7 +14476,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100006.86425020282
+  "equity": 99970.11425020284
  },
  "newsfree": {
   "start": 100000,
@@ -15299,7 +15281,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 75085.9999967899,
+  "equity": 75232.99999678983,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
