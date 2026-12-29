@@ -13211,11 +13211,11 @@
   "wouldWin": 212
  },
  "version": 1,
- "lastRun": 1798520821834,
+ "lastRun": 1798521721878,
  "lastBarT": 1798520400000,
- "price": 105.85697,
- "equity": 114663.72249491145,
- "unreal": 988.5700000000526,
+ "price": 105.89935,
+ "equity": 115129.90249491138,
+ "unreal": 1454.74999999999,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13481,17 +13481,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD売りクロス",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13936,6 +13926,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 121974.71535610812
+  "equity": 122483.27535610805
  }
 }
