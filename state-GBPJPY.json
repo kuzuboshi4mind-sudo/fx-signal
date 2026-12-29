@@ -12211,22 +12211,10 @@
  "lastEvalT": 1798506000000,
  "adaptive": {
   "start": 100000,
-  "balance": 88097.47503270739,
+  "balance": 87136.81627437391,
   "startT": 1791953875407,
-  "positions": [
-   {
-    "key": "engulf_dn|short|3|1",
-    "dir": "short",
-    "pattern": "engulf_dn",
-    "name": "陰の包み足",
-    "units": 2000,
-    "entry": 207.79609000000002,
-    "sl": 208.0362546895834,
-    "tp": 207.07559593124992,
-    "barT": 1798498800000,
-    "openT": 1798499222028,
-    "deadline": 1798585622028
-   },
+  "positions": [],
+  "trades": [
    {
     "key": "engulf_dn|short|2|1",
     "dir": "short",
@@ -12238,10 +12226,29 @@
     "tp": 207.3157606208333,
     "barT": 1798498800000,
     "openT": 1798499222028,
-    "deadline": 1798585622028
-   }
-  ],
-  "trades": [
+    "deadline": 1798585622028,
+    "exit": 208.0362546895834,
+    "closeT": 1798509600000,
+    "reason": "sl",
+    "pnl": -480.3293791667329
+   },
+   {
+    "key": "engulf_dn|short|3|1",
+    "dir": "short",
+    "pattern": "engulf_dn",
+    "name": "陰の包み足",
+    "units": 2000,
+    "entry": 207.79609000000002,
+    "sl": 208.0362546895834,
+    "tp": 207.07559593124992,
+    "barT": 1798498800000,
+    "openT": 1798499222028,
+    "deadline": 1798585622028,
+    "exit": 208.0362546895834,
+    "closeT": 1798509600000,
+    "reason": "sl",
+    "pnl": -480.3293791667329
+   },
    {
     "key": "engulf_dn|short|2|1",
     "dir": "short",
@@ -14065,7 +14072,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 87450.91503270747
+  "equity": 87136.81627437391
  },
  "reportDay": "2026-12-29",
  "skipReview": {
@@ -14074,11 +14081,11 @@
   "wouldWin": 201
  },
  "version": 1,
- "lastRun": 1798510021426,
+ "lastRun": 1798510921551,
  "lastBarT": 1798509600000,
- "price": 207.95773,
- "equity": 76945.4275252453,
- "unreal": -312.4399999999241,
+ "price": 207.96226,
+ "equity": 76927.30752524534,
+ "unreal": -330.5599999998776,
  "config": {
   "symbol": "GBP/JPY",
   "interval": "1h",
@@ -14174,7 +14181,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1818,
+  "events": 1819,
   "win": [
    {
     "name": "陰の包み足",
@@ -14219,18 +14226,18 @@
    {
     "name": "陰の包み足",
     "dir": "short",
-    "key": "against|trend",
-    "n": 25,
-    "winRate": 0.44,
-    "avgR": 0.2975710747143173
+    "key": "*",
+    "n": 138,
+    "winRate": 0.4057971014492754,
+    "avgR": 0.2097316951773706
    },
    {
     "name": "陰の包み足",
     "dir": "short",
-    "key": "*",
-    "n": 137,
-    "winRate": 0.40875912408759124,
-    "avgR": 0.2187138173842552
+    "key": "against|trend",
+    "n": 26,
+    "winRate": 0.4230769230769231,
+    "avgR": 0.24686376233431212
    },
    {
     "name": "20本高値ブレイク",
@@ -14330,17 +14337,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14392,7 +14389,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 100025.07425020283
+  "equity": 100029.60425020283
  },
  "newsfree": {
   "start": 100000,
@@ -15197,7 +15194,7 @@
     "pnl": -1837.4347114240663
    }
   ],
-  "equity": 75013.15999678985,
+  "equity": 74995.0399967899,
   "lastSkip": {
    "t": 1797556021170,
    "name": "陰の包み足"
