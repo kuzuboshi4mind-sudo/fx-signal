@@ -858,7 +858,7 @@
    "entry": 105.95695,
    "sl": 105.82635535050146,
    "tp": 106.21813929899712,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -919,7 +919,7 @@
    "entry": 105.94553,
    "sl": 105.8047897534124,
    "tp": 106.22701049317523,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -935,7 +935,7 @@
    "entry": 105.94838,
    "sl": 105.80334896521335,
    "tp": 106.23844206957331,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13278,16 +13278,16 @@
  },
  "reportDay": "2026-12-29",
  "skipReview": {
-  "n": 609,
+  "n": 611,
   "wouldLose": 395,
-  "wouldWin": 214
+  "wouldWin": 216
  },
  "version": 1,
- "lastRun": 1798536121754,
+ "lastRun": 1798537021615,
  "lastBarT": 1798534800000,
- "price": 106.17917,
- "equity": 117993.64684556077,
- "unreal": 165.57999999989192,
+ "price": 106.24798,
+ "equity": 119163.41684556076,
+ "unreal": 1335.3499999998776,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13383,7 +13383,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1925,
+  "events": 1927,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -13442,6 +13442,14 @@
     "avgR": 0.19184752752515102
    },
    {
+    "name": "陽の包み足",
+    "dir": "long",
+    "key": "with|range",
+    "n": 74,
+    "winRate": 0.36486486486486486,
+    "avgR": 0.1469363861934118
+   },
+   {
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "against|range",
@@ -13452,22 +13460,21 @@
    {
     "name": "陽の包み足",
     "dir": "long",
-    "key": "with|range",
-    "n": 73,
-    "winRate": 0.3561643835616438,
-    "avgR": 0.12186663593095061
-   },
-   {
-    "name": "陽の包み足",
-    "dir": "long",
     "key": "*",
-    "n": 220,
-    "winRate": 0.33636363636363636,
-    "avgR": 0.05898319207601972
+    "n": 221,
+    "winRate": 0.3393665158371041,
+    "avgR": 0.06766212856143627
    }
   ]
  },
  "review": {
+  "engulf_up": {
+   "n": 19,
+   "wins": 3,
+   "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
+  },
   "bb_break_up": {
    "n": 11,
    "wins": 6,
@@ -13480,13 +13487,6 @@
    "wins": 16,
    "recentLosses": 5,
    "streak": 6,
-   "suspended": true
-  },
-  "engulf_up": {
-   "n": 18,
-   "wins": 2,
-   "recentLosses": 4,
-   "streak": 0,
    "suspended": true
   },
   "rsi_fall": {
@@ -14014,6 +14014,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 125602.04737499829
+  "equity": 126840.62737499826
  }
 }
