@@ -13306,11 +13306,11 @@
   "wouldWin": 195
  },
  "version": 1,
- "lastRun": 1798578422804,
+ "lastRun": 1798579322587,
  "lastBarT": 1798578000000,
- "price": 87.2353,
- "equity": 100003.68207389495,
- "unreal": 223.20999999990931,
+ "price": 87.24153,
+ "equity": 99922.69207389493,
+ "unreal": 142.219999999881,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -13507,17 +13507,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "デッドクロス(EMA20/50)",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13848,6 +13838,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 93223.24684472084
+  "equity": 93148.48684472081
  }
 }
