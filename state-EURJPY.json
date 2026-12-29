@@ -14271,11 +14271,11 @@
   "wouldWin": 219
  },
  "version": 1,
- "lastRun": 1798564020794,
+ "lastRun": 1798564921378,
  "lastBarT": 1798563600000,
- "price": 173.06733,
- "equity": 133547.9818936448,
- "unreal": 2946.600000000103,
+ "price": 173.09535,
+ "equity": 133211.74189364485,
+ "unreal": 2610.360000000128,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -14511,17 +14511,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -15190,6 +15180,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 118985.17167237856
+  "equity": 118704.97167237858
  }
 }

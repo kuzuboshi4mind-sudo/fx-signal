@@ -13274,11 +13274,11 @@
   "wouldWin": 195
  },
  "version": 1,
- "lastRun": 1798564023872,
+ "lastRun": 1798564922971,
  "lastBarT": 1798563600000,
- "price": 87.26247,
- "equity": 99650.47207389497,
- "unreal": -130.0000000000665,
+ "price": 87.28499,
+ "equity": 99357.71207389497,
+ "unreal": -422.76000000006775,
  "config": {
   "symbol": "NZD/JPY",
   "interval": "1h",
@@ -13475,33 +13475,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13832,6 +13806,6 @@
     "pnl": -1987.5958736044197
    }
   ],
-  "equity": 92897.20684472086
+  "equity": 92626.96684472085
  }
 }
