@@ -492,6 +492,38 @@
  },
  "log": [
   {
+   "t": 1798534800000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 87.5697,
+   "sl": 87.44036966005237,
+   "tp": 87.82836067989524,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798534800000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 87.5697,
+   "sl": 87.69903033994763,
+   "tp": 87.31103932010475,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798531200000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -499,7 +531,7 @@
    "entry": 87.69227,
    "sl": 87.56415963390255,
    "tp": 87.94849073219488,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -516,7 +548,7 @@
    "entry": 87.69227,
    "sl": 87.56415963390255,
    "tp": 87.94849073219488,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -532,7 +564,7 @@
    "entry": 87.69227,
    "sl": 87.56415963390255,
    "tp": 87.94849073219488,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12250,7 +12282,7 @@
    ]
   }
  ],
- "lastEvalT": 1798531200000,
+ "lastEvalT": 1798534800000,
  "adaptive": {
   "start": 100000,
   "balance": 95021.9127601706,
@@ -13125,18 +13157,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 95187.33276017058
+  "equity": 95359.62276017058
  },
  "reportDay": "2026-12-29",
  "skipReview": {
-  "n": 658,
-  "wouldLose": 464,
+  "n": 661,
+  "wouldLose": 467,
   "wouldWin": 194
  },
  "version": 1,
- "lastRun": 1798537922306,
- "lastBarT": 1798534800000,
- "price": 87.62713,
+ "lastRun": 1798538822168,
+ "lastBarT": 1798538400000,
+ "price": 87.5697,
  "equity": 99780.47207389504,
  "unreal": 0,
  "config": {
@@ -13250,7 +13282,7 @@
     "key": "with|trend",
     "n": 48,
     "winRate": 0.4166666666666667,
-    "avgR": 0.22434141983072034
+    "avgR": 0.2243414198413671
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13258,7 +13290,7 @@
     "key": "with|trend",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21156058083014417
+    "avgR": 0.21156058083253287
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13335,7 +13367,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
