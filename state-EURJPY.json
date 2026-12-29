@@ -6,7 +6,18 @@
   "balance": 130601.38189364472,
   "riskPct": 2,
   "startT": 1791953874927,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "units": 12000,
+   "entry": 173.31288,
+   "sl": 173.52620104114675,
+   "tp": 172.90423791770652,
+   "barT": 1798560000000,
+   "openT": 1798560420964,
+   "deadline": 1798646820964
+  },
   "trades": [
    {
     "dir": "short",
@@ -828,6 +839,34 @@
  },
  "log": [
   {
+   "t": 1798556400000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 173.31888,
+   "sl": 173.52620104114675,
+   "tp": 172.90423791770652,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798556400000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 173.31888,
+   "sl": 173.52620104114675,
+   "tp": 172.90423791770652,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1798552800000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -851,7 +890,7 @@
    "entry": 173.71805,
    "sl": 173.5238639404452,
    "tp": 174.10642211910962,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1075,7 +1114,7 @@
    "entry": 173.58049,
    "sl": 173.36634992675963,
    "tp": 174.00877014648074,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1107,7 +1146,7 @@
    "entry": 173.57346,
    "sl": 173.33204981293966,
    "tp": 174.0562803741207,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12989,7 +13028,7 @@
    ]
   }
  ],
- "lastEvalT": 1798552800000,
+ "lastEvalT": 1798556400000,
  "adaptive": {
   "start": 100000,
   "balance": 113168.69252187091,
@@ -14211,16 +14250,16 @@
  },
  "reportDay": "2026-12-30",
  "skipReview": {
-  "n": 661,
-  "wouldLose": 445,
+  "n": 664,
+  "wouldLose": 448,
   "wouldWin": 216
  },
  "version": 1,
- "lastRun": 1798559521374,
- "lastBarT": 1798556400000,
- "price": 173.58591,
- "equity": 130601.38189364472,
- "unreal": 0,
+ "lastRun": 1798560420964,
+ "lastBarT": 1798560000000,
+ "price": 173.31888,
+ "equity": 130529.38189364472,
+ "unreal": -72.00000000000273,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -14316,7 +14355,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1846,
+  "events": 1851,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -14348,7 +14387,7 @@
     "key": "against|range",
     "n": 16,
     "winRate": 0.5,
-    "avgR": 0.47913530734699905
+    "avgR": 0.47913530734658805
    },
    {
     "name": "陰の包み足",
@@ -14356,7 +14395,7 @@
     "key": "with|trend",
     "n": 52,
     "winRate": 0.4423076923076923,
-    "avgR": 0.3134278064670755
+    "avgR": 0.3134278064670145
    },
    {
     "name": "デッドクロス(EMA20/50)",
@@ -14364,7 +14403,7 @@
     "key": "*",
     "n": 34,
     "winRate": 0.4411764705882353,
-    "avgR": 0.306816850008993
+    "avgR": 0.3068168500089475
    },
    {
     "name": "MACD買いクロス",
@@ -14372,7 +14411,7 @@
     "key": "against|trend",
     "n": 52,
     "winRate": 0.38461538461538464,
-    "avgR": 0.24228127904194535
+    "avgR": 0.24228127904205543
    },
    {
     "name": "陰の包み足",
@@ -14380,7 +14419,7 @@
     "key": "*",
     "n": 147,
     "winRate": 0.36054421768707484,
-    "avgR": 0.08735196094865237
+    "avgR": 0.08735196094863064
    }
   ]
  },
@@ -14456,7 +14495,23 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14471,7 +14526,18 @@
   "balance": 116529.67167237848,
   "riskPct": 2,
   "startT": 1793840366495,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "units": 10000,
+   "entry": 173.31288,
+   "sl": 173.52620104114675,
+   "tp": 172.90423791770652,
+   "barT": 1798560000000,
+   "openT": 1798560420964,
+   "deadline": 1798646820964
+  },
   "trades": [
    {
     "dir": "short",
@@ -15114,6 +15180,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 116529.67167237848
+  "equity": 116469.67167237848
  }
 }
