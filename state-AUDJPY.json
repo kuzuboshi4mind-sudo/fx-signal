@@ -951,7 +951,7 @@
    "entry": 105.87855,
    "sl": 105.72985427022977,
    "tp": 106.1759414595405,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13278,16 +13278,16 @@
  },
  "reportDay": "2026-12-29",
  "skipReview": {
-  "n": 608,
+  "n": 609,
   "wouldLose": 395,
-  "wouldWin": 213
+  "wouldWin": 214
  },
  "version": 1,
- "lastRun": 1798535221983,
+ "lastRun": 1798536121754,
  "lastBarT": 1798534800000,
- "price": 106.16343,
- "equity": 117726.06684556088,
- "unreal": -102.00000000000387,
+ "price": 106.17917,
+ "equity": 117993.64684556077,
+ "unreal": 165.57999999989192,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13383,7 +13383,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1924,
+  "events": 1925,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -13553,32 +13553,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14039,6 +14014,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 125318.7273749984
+  "equity": 125602.04737499829
  }
 }
