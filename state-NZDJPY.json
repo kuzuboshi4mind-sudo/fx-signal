@@ -492,6 +492,38 @@
  },
  "log": [
   {
+   "t": 1798545600000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 87.36915,
+   "sl": 87.50639366868256,
+   "tp": 87.09466266263489,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798545600000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 87.36915,
+   "sl": 87.50639366868256,
+   "tp": 87.09466266263489,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798534800000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -12282,7 +12314,7 @@
    ]
   }
  ],
- "lastEvalT": 1798542000000,
+ "lastEvalT": 1798545600000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13169,9 +13201,9 @@
   "wouldWin": 194
  },
  "version": 1,
- "lastRun": 1798548723159,
- "lastBarT": 1798545600000,
- "price": 87.40475,
+ "lastRun": 1798549623758,
+ "lastBarT": 1798549200000,
+ "price": 87.36915,
  "equity": 99780.47207389504,
  "unreal": 0,
  "config": {
@@ -13285,7 +13317,7 @@
     "key": "with|trend",
     "n": 48,
     "winRate": 0.4166666666666667,
-    "avgR": 0.2243414198377932
+    "avgR": 0.22434141985195774
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13293,7 +13325,7 @@
     "key": "with|trend",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21156058083173104
+    "avgR": 0.2115605808349089
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13370,7 +13402,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
