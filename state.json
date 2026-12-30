@@ -12404,9 +12404,9 @@
  "lastEvalT": 1798606800000,
  "reportDay": "2026-12-30",
  "version": 1,
- "lastRun": 1798610820437,
+ "lastRun": 1798611720065,
  "lastBarT": 1798610400000,
- "price": 162.54403,
+ "price": 162.52326,
  "equity": 89778.76109508555,
  "unreal": 0,
  "config": {
@@ -12658,17 +12658,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,

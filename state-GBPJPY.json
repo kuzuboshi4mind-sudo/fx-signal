@@ -14546,9 +14546,9 @@
   "wouldWin": 208
  },
  "version": 1,
- "lastRun": 1798610821510,
+ "lastRun": 1798611721122,
  "lastBarT": 1798610400000,
- "price": 206.93552,
+ "price": 206.86995,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -14802,17 +14802,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "RSI売られすぎ反発",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14864,7 +14854,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 99002.86425020284
+  "equity": 98937.29425020283
  },
  "newsfree": {
   "start": 100000,

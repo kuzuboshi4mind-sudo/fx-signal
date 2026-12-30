@@ -13506,7 +13506,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 92397.29121988859
+  "equity": 92918.8112198886
  },
  "reportDay": "2026-12-30",
  "skipReview": {
@@ -13515,11 +13515,11 @@
   "wouldWin": 219
  },
  "version": 1,
- "lastRun": 1798610822214,
+ "lastRun": 1798611721725,
  "lastBarT": 1798610400000,
- "price": 105.55489,
- "equity": 119734.04481744904,
- "unreal": -90.00000000000341,
+ "price": 105.4897,
+ "equity": 120711.89481744907,
+ "unreal": 887.8500000000145,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13785,32 +13785,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "デッドクロス(EMA20/50)",
-   "dir": "short",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "RSI売られすぎ反発",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "ボリバン下限から回帰",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14303,6 +14278,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 127459.95686519491
+  "equity": 128502.99686519493
  }
 }
