@@ -12539,7 +12539,7 @@
    ]
   }
  ],
- "lastEvalT": 1798635600000,
+ "lastEvalT": 1798639200000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13419,16 +13419,16 @@
   "pickTried": "2026-12-01",
   "equity": 95790.57495675527
  },
- "reportDay": "2026-12-30",
+ "reportDay": "2026-12-31",
  "skipReview": {
   "n": 677,
   "wouldLose": 479,
   "wouldWin": 198
  },
  "version": 1,
- "lastRun": 1798642322471,
- "lastBarT": 1798639200000,
- "price": 87.01548,
+ "lastRun": 1798643222846,
+ "lastBarT": 1798642800000,
+ "price": 87.06463,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13542,7 +13542,7 @@
     "key": "with|trend",
     "n": 45,
     "winRate": 0.4,
-    "avgR": 0.17602752302979405
+    "avgR": 0.17602752304452124
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13671,7 +13671,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99094.80739380396
+  "equity": 98947.35739380396
  },
  "newsfree": {
   "start": 100000,
