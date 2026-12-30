@@ -770,7 +770,7 @@
    "entry": 162.54403,
    "sl": 162.4044945945153,
    "tp": 162.82310081096935,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12419,9 +12419,9 @@
  "lastEvalT": 1798610400000,
  "reportDay": "2026-12-30",
  "version": 1,
- "lastRun": 1798614420132,
+ "lastRun": 1798615320139,
  "lastBarT": 1798614000000,
- "price": 162.46694,
+ "price": 162.36277,
  "equity": 89778.76109508555,
  "unreal": 0,
  "config": {
@@ -12519,7 +12519,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1910,
+  "events": 1911,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -12673,16 +12673,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13767,8 +13758,8 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 628,
-  "wouldLose": 434,
+  "n": 629,
+  "wouldLose": 435,
   "wouldWin": 194
  },
  "latest": {
