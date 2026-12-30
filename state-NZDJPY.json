@@ -13442,9 +13442,9 @@
   "wouldWin": 198
  },
  "version": 1,
- "lastRun": 1798646822744,
+ "lastRun": 1798647721791,
  "lastBarT": 1798646400000,
- "price": 87.02232,
+ "price": 86.98394,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13542,7 +13542,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1925,
+  "events": 1928,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -13635,17 +13635,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13697,7 +13687,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99074.28739380397
+  "equity": 99189.42739380394
  },
  "newsfree": {
   "start": 100000,
