@@ -12336,11 +12336,11 @@
  "lastEvalT": 1798592400000,
  "reportDay": "2026-12-30",
  "version": 1,
- "lastRun": 1798596420538,
+ "lastRun": 1798597320377,
  "lastBarT": 1798596000000,
- "price": 162.74596,
- "equity": 90238.77389258542,
- "unreal": -851.4999999998167,
+ "price": 162.71755,
+ "equity": 90608.10389258552,
+ "unreal": -482.1699999997122,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -12590,17 +12590,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -14511,6 +14501,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 91063.3618591944
+  "equity": 91461.1018591945
  }
 }
