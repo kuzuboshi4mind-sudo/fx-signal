@@ -803,7 +803,7 @@
    "entry": 162.4533,
    "sl": 162.57628876648138,
    "tp": 162.20732246703727,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12500,9 +12500,9 @@
  "lastEvalT": 1798653600000,
  "reportDay": "2026-12-31",
  "version": 1,
- "lastRun": 1798657620236,
+ "lastRun": 1798658520445,
  "lastBarT": 1798657200000,
- "price": 162.36049,
+ "price": 162.22632,
  "equity": 89778.76109508555,
  "unreal": 0,
  "config": {
@@ -12600,7 +12600,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1907,
+  "events": 1908,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -12757,22 +12757,10 @@
  "lastSignals": [],
  "adaptive": {
   "start": 100000,
-  "balance": 104745.70426083522,
+  "balance": 103435.83000065116,
   "startT": 1791916832223,
-  "positions": [
-   {
-    "key": "ema_cross_dn|long|3|1",
-    "dir": "long",
-    "pattern": "ema_cross_dn",
-    "name": "デッドクロス(EMA20/50)（逆向き）",
-    "units": 5000,
-    "entry": 162.35478,
-    "sl": 162.2237925739816,
-    "tp": 162.74774227805526,
-    "barT": 1798642800000,
-    "openT": 1798643220965,
-    "deadline": 1798729620965
-   },
+  "positions": [],
+  "trades": [
    {
     "key": "ema_cross_dn|long|2|1",
     "dir": "long",
@@ -12784,10 +12772,29 @@
     "tp": 162.61675485203682,
     "barT": 1798642800000,
     "openT": 1798643220965,
-    "deadline": 1798729620965
-   }
-  ],
-  "trades": [
+    "deadline": 1798729620965,
+    "exit": 162.2237925739816,
+    "closeT": 1798657200000,
+    "reason": "sl",
+    "pnl": -654.937130092037
+   },
+   {
+    "key": "ema_cross_dn|long|3|1",
+    "dir": "long",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)（逆向き）",
+    "units": 5000,
+    "entry": 162.35478,
+    "sl": 162.2237925739816,
+    "tp": 162.74774227805526,
+    "barT": 1798642800000,
+    "openT": 1798643220965,
+    "deadline": 1798729620965,
+    "exit": 162.2237925739816,
+    "closeT": 1798657200000,
+    "reason": "sl",
+    "pnl": -654.937130092037
+   },
    {
     "key": "ema_cross_dn|long|2|1",
     "dir": "long",
@@ -13863,12 +13870,12 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 104802.80426083515
+  "equity": 103435.83000065116
  },
  "skipReview": {
-  "n": 630,
+  "n": 631,
   "wouldLose": 436,
-  "wouldWin": 194
+  "wouldWin": 195
  },
  "latest": {
   "start": 100000,
