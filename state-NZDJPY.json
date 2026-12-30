@@ -508,6 +508,22 @@
  },
  "log": [
   {
+   "t": 1798592400000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 87.4517,
+   "sl": 87.32831989016067,
+   "tp": 87.69846021967867,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798574400000,
    "pattern": "ema_cross_dn",
    "name": "デッドクロス(EMA20/50)",
@@ -12424,7 +12440,7 @@
    ]
   }
  ],
- "lastEvalT": 1798588800000,
+ "lastEvalT": 1798592400000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13311,9 +13327,9 @@
   "wouldWin": 195
  },
  "version": 1,
- "lastRun": 1798595521983,
- "lastBarT": 1798592400000,
- "price": 87.45124,
+ "lastRun": 1798596422778,
+ "lastBarT": 1798596000000,
+ "price": 87.4517,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13411,7 +13427,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1929,
+  "events": 1927,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -13427,7 +13443,7 @@
     "key": "with|trend",
     "n": 47,
     "winRate": 0.425531914893617,
-    "avgR": 0.25150708984521936
+    "avgR": 0.2515070898696381
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13435,7 +13451,7 @@
     "key": "with|trend",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.21156058083269583
+    "avgR": 0.21156058084262308
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13512,7 +13528,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13564,7 +13590,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 97787.52739380396
+  "equity": 97786.14739380394
  },
  "newsfree": {
   "start": 100000,
