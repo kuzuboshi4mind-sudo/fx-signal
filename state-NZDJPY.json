@@ -508,6 +508,22 @@
  },
  "log": [
   {
+   "t": 1798624800000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 87.09445,
+   "sl": 86.95534383382481,
+   "tp": 87.37266233235037,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798617600000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -12523,7 +12539,7 @@
    ]
   }
  ],
- "lastEvalT": 1798621200000,
+ "lastEvalT": 1798624800000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13410,9 +13426,9 @@
   "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1798627922865,
- "lastBarT": 1798624800000,
- "price": 87.01299,
+ "lastRun": 1798628822277,
+ "lastBarT": 1798628400000,
+ "price": 87.09445,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13526,7 +13542,7 @@
     "key": "with|trend",
     "n": 45,
     "winRate": 0.4,
-    "avgR": 0.1760275229789822
+    "avgR": 0.1760275229928936
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13603,7 +13619,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13655,7 +13681,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99102.27739380395
+  "equity": 98857.89739380397
  },
  "newsfree": {
   "start": 100000,
