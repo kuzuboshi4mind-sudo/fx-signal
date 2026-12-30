@@ -515,7 +515,7 @@
    "entry": 87.09445,
    "sl": 86.95534383382481,
    "tp": 87.37266233235037,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12539,7 +12539,7 @@
    ]
   }
  ],
- "lastEvalT": 1798628400000,
+ "lastEvalT": 1798632000000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13421,14 +13421,14 @@
  },
  "reportDay": "2026-12-30",
  "skipReview": {
-  "n": 674,
-  "wouldLose": 478,
+  "n": 675,
+  "wouldLose": 479,
   "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1798635122789,
- "lastBarT": 1798632000000,
- "price": 87.02461,
+ "lastRun": 1798636022734,
+ "lastBarT": 1798635600000,
+ "price": 86.96066,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13534,7 +13534,7 @@
     "key": "against|trend",
     "n": 28,
     "winRate": 0.4642857142857143,
-    "avgR": 0.3497290784231038
+    "avgR": 0.3497290784231039
    },
    {
     "name": "陰の包み足",
@@ -13542,7 +13542,7 @@
     "key": "with|trend",
     "n": 45,
     "winRate": 0.4,
-    "avgR": 0.17602752300040964
+    "avgR": 0.1760275230181283
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13671,7 +13671,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99067.41739380396
+  "equity": 99259.26739380394
  },
  "newsfree": {
   "start": 100000,
