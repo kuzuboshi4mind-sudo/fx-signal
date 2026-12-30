@@ -508,6 +508,23 @@
  },
  "log": [
   {
+   "t": 1798599600000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 87.37475,
+   "sl": 87.49906917634107,
+   "tp": 87.1261116473179,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798592400000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -12440,7 +12457,7 @@
    ]
   }
  ],
- "lastEvalT": 1798596000000,
+ "lastEvalT": 1798599600000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13327,9 +13344,9 @@
   "wouldWin": 195
  },
  "version": 1,
- "lastRun": 1798602723650,
- "lastBarT": 1798599600000,
- "price": 87.36802,
+ "lastRun": 1798603622947,
+ "lastBarT": 1798603200000,
+ "price": 87.37475,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13443,7 +13460,7 @@
     "key": "with|trend",
     "n": 47,
     "winRate": 0.425531914893617,
-    "avgR": 0.2515070898982072
+    "avgR": 0.2515070899499899
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13451,7 +13468,7 @@
     "key": "with|trend",
     "n": 34,
     "winRate": 0.4117647058823529,
-    "avgR": 0.2115605808542377
+    "avgR": 0.21156058087528967
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13528,7 +13545,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13580,7 +13608,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 98037.18739380395
+  "equity": 98016.99739380393
  },
  "newsfree": {
   "start": 100000,
