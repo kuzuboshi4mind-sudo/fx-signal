@@ -755,7 +755,7 @@
    "entry": 162.35684,
    "sl": 162.49071120590656,
    "tp": 162.08909758818686,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -771,7 +771,7 @@
    "entry": 162.35684,
    "sl": 162.49071120590656,
    "tp": 162.08909758818686,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12388,9 +12388,9 @@
  "lastEvalT": 1798603200000,
  "reportDay": "2026-12-30",
  "version": 1,
- "lastRun": 1798607220977,
+ "lastRun": 1798608120908,
  "lastBarT": 1798606800000,
- "price": 162.35684,
+ "price": 162.49213,
  "equity": 89778.76109508555,
  "unreal": 0,
  "config": {
@@ -12642,25 +12642,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン下抜けブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "20本安値ブレイク",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 104745.70426083522,
@@ -13745,8 +13727,8 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 626,
-  "wouldLose": 432,
+  "n": 628,
+  "wouldLose": 434,
   "wouldWin": 194
  },
  "latest": {
