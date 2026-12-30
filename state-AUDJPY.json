@@ -863,7 +863,7 @@
    "entry": 105.31179,
    "sl": 105.16276876859493,
    "tp": 105.60983246281016,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -879,7 +879,7 @@
    "entry": 105.31179,
    "sl": 105.16276876859493,
    "tp": 105.60983246281016,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -911,7 +911,7 @@
    "entry": 105.33625,
    "sl": 105.1783054357669,
    "tp": 105.65213912846622,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13607,18 +13607,18 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 94918.37544111992
+  "equity": 95386.57544111989
  },
  "reportDay": "2026-12-30",
  "skipReview": {
-  "n": 620,
-  "wouldLose": 401,
+  "n": 623,
+  "wouldLose": 404,
   "wouldWin": 219
  },
  "version": 1,
- "lastRun": 1798640521535,
+ "lastRun": 1798641422431,
  "lastBarT": 1798639200000,
- "price": 105.23619,
+ "price": 105.11914,
  "equity": 124317.61064706638,
  "unreal": 0,
  "config": {
@@ -13716,7 +13716,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1920,
+  "events": 1923,
   "win": [
    {
     "name": "デッドクロス(EMA20/50)",
@@ -13789,6 +13789,14 @@
     "n": 220,
     "winRate": 0.3409090909090909,
     "avgR": 0.07264787645077006
+   },
+   {
+    "name": "ボリバン下抜けブレイク",
+    "dir": "short",
+    "key": "*",
+    "n": 100,
+    "winRate": 0.36,
+    "avgR": 0.06613302489837737
    }
   ]
  },

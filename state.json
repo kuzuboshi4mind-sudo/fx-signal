@@ -772,7 +772,7 @@
    "entry": 162.47201,
    "sl": 162.33019722690352,
    "tp": 162.75563554619296,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12452,9 +12452,9 @@
  "lastEvalT": 1798635600000,
  "reportDay": "2026-12-30",
  "version": 1,
- "lastRun": 1798640520162,
+ "lastRun": 1798641420730,
  "lastBarT": 1798639200000,
- "price": 162.44944,
+ "price": 162.3159,
  "equity": 89778.76109508555,
  "unreal": 0,
  "config": {
@@ -12552,7 +12552,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1904,
+  "events": 1905,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -13791,8 +13791,8 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 629,
-  "wouldLose": 435,
+  "n": 630,
+  "wouldLose": 436,
   "wouldWin": 194
  },
  "latest": {
