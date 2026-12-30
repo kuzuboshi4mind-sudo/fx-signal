@@ -508,6 +508,23 @@
  },
  "log": [
   {
+   "t": 1798614000000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 87.13207,
+   "sl": 87.27652473827251,
+   "tp": 86.84316052345497,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798610400000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -12490,7 +12507,7 @@
    ]
   }
  ],
- "lastEvalT": 1798610400000,
+ "lastEvalT": 1798614000000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13377,9 +13394,9 @@
   "wouldWin": 196
  },
  "version": 1,
- "lastRun": 1798617123322,
- "lastBarT": 1798614000000,
- "price": 87.02848,
+ "lastRun": 1798618022888,
+ "lastBarT": 1798617600000,
+ "price": 87.13207,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13477,7 +13494,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1932,
+  "events": 1929,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -13491,17 +13508,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "with|trend",
-    "n": 46,
-    "winRate": 0.41304347826086957,
-    "avgR": 0.21470902238107234
-   },
-   {
-    "name": "ボリバン下抜けブレイク",
-    "dir": "short",
-    "key": "with|trend",
-    "n": 34,
-    "winRate": 0.4117647058823529,
-    "avgR": 0.21156058090251165
+    "n": 45,
+    "winRate": 0.4,
+    "avgR": 0.17602752298751217
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13578,7 +13587,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13630,7 +13650,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99055.80739380395
+  "equity": 98745.03739380396
  },
  "newsfree": {
   "start": 100000,
