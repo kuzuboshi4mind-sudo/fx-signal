@@ -815,7 +815,7 @@
    "entry": 162.73184,
    "sl": 162.6201451584404,
    "tp": 162.9552296831192,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -831,7 +831,7 @@
    "entry": 162.69737,
    "sl": 162.57741781688947,
    "tp": 162.93727436622106,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -847,7 +847,7 @@
    "entry": 162.69737,
    "sl": 162.57741781688947,
    "tp": 162.93727436622106,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -863,7 +863,7 @@
    "entry": 162.75133,
    "sl": 162.61551380836633,
    "tp": 163.02296238326736,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -879,7 +879,7 @@
    "entry": 162.75133,
    "sl": 162.61551380836633,
    "tp": 163.02296238326736,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -895,7 +895,7 @@
    "entry": 162.70095,
    "sl": 162.55404885477068,
    "tp": 162.99475229045862,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -911,7 +911,7 @@
    "entry": 162.60879,
    "sl": 162.45400784340268,
    "tp": 162.9183543131946,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -943,7 +943,7 @@
    "entry": 162.65602,
    "sl": 162.45247914055759,
    "tp": 163.06310171888487,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -959,7 +959,7 @@
    "entry": 162.74858,
    "sl": 162.9601351335048,
    "tp": 162.32546973299043,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -975,7 +975,7 @@
    "entry": 162.74858,
    "sl": 162.9601351335048,
    "tp": 162.32546973299043,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1039,7 +1039,7 @@
    "entry": 162.5216,
    "sl": 162.31826248035014,
    "tp": 162.92827503929973,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12357,9 +12357,9 @@
  "lastEvalT": 1798599600000,
  "reportDay": "2026-12-30",
  "version": 1,
- "lastRun": 1798605420163,
+ "lastRun": 1798606320590,
  "lastBarT": 1798603200000,
- "price": 162.65875,
+ "price": 162.22377,
  "equity": 89778.76109508555,
  "unreal": 0,
  "config": {
@@ -12457,7 +12457,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1905,
+  "events": 1910,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -12487,9 +12487,9 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "against|range",
-    "n": 56,
-    "winRate": 0.42857142857142855,
-    "avgR": 0.26594322586378083
+    "n": 57,
+    "winRate": 0.43859649122807015,
+    "avgR": 0.29590785809897463
    },
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -13696,9 +13696,9 @@
   "equity": 104745.70426083522
  },
  "skipReview": {
-  "n": 615,
-  "wouldLose": 423,
-  "wouldWin": 192
+  "n": 626,
+  "wouldLose": 432,
+  "wouldWin": 194
  },
  "latest": {
   "start": 100000,

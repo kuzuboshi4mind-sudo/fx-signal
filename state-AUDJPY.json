@@ -835,7 +835,7 @@
    "entry": 105.75835,
    "sl": 105.89300176499539,
    "tp": 105.48904647000921,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -13409,9 +13409,9 @@
   "wouldWin": 219
  },
  "version": 1,
- "lastRun": 1798605421705,
+ "lastRun": 1798606323488,
  "lastBarT": 1798603200000,
- "price": 105.59162,
+ "price": 105.35644,
  "equity": 119824.04481744904,
  "unreal": 0,
  "config": {
@@ -13509,7 +13509,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1925,
+  "events": 1926,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -13547,9 +13547,17 @@
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "*",
-    "n": 177,
-    "winRate": 0.4011299435028249,
-    "avgR": 0.19875841875009947
+    "n": 178,
+    "winRate": 0.4044943820224719,
+    "avgR": 0.20875258666103189
+   },
+   {
+    "name": "20本安値ブレイク",
+    "dir": "short",
+    "key": "against|range",
+    "n": 21,
+    "winRate": 0.42857142857142855,
+    "avgR": 0.26153997624760866
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -13566,14 +13574,6 @@
     "n": 74,
     "winRate": 0.3783783783783784,
     "avgR": 0.1874975482854162
-   },
-   {
-    "name": "20本安値ブレイク",
-    "dir": "short",
-    "key": "against|range",
-    "n": 20,
-    "winRate": 0.4,
-    "avgR": 0.17573095971518565
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13594,6 +13594,13 @@
   ]
  },
  "review": {
+  "donchian_dn": {
+   "n": 35,
+   "wins": 17,
+   "recentLosses": 4,
+   "streak": 0,
+   "suspended": true
+  },
   "rsi_fall": {
    "n": 5,
    "wins": 4,
@@ -13614,13 +13621,6 @@
    "recentLosses": 3,
    "streak": 0,
    "suspended": false
-  },
-  "donchian_dn": {
-   "n": 34,
-   "wins": 16,
-   "recentLosses": 5,
-   "streak": 6,
-   "suspended": true
   },
   "ema_cross_up": {
    "n": 8,
