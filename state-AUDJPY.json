@@ -6,7 +6,18 @@
   "balance": 119824.04481744904,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "units": 15000,
+   "entry": 105.54889,
+   "sl": 105.70767552765392,
+   "tp": 105.24931894469218,
+   "barT": 1798610400000,
+   "openT": 1798610822214,
+   "deadline": 1798697222214
+  },
   "trades": [
    {
     "dir": "short",
@@ -828,6 +839,50 @@
  },
  "log": [
   {
+   "t": 1798606800000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 105.55489,
+   "sl": 105.40210447234608,
+   "tp": 105.86046105530782,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798606800000,
+   "pattern": "rsi_rebound",
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "entry": 105.55489,
+   "sl": 105.40210447234608,
+   "tp": 105.86046105530782,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798606800000,
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "entry": 105.55489,
+   "sl": 105.70767552765392,
+   "tp": 105.24931894469218,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
+  {
    "t": 1798603200000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -835,7 +890,7 @@
    "entry": 105.42604,
    "sl": 105.57726826055037,
    "tp": 105.12358347889926,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -847,7 +902,7 @@
    "entry": 105.42604,
    "sl": 105.57726826055037,
    "tp": 105.12358347889926,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -12801,12 +12856,39 @@
    ]
   }
  ],
- "lastEvalT": 1798603200000,
+ "lastEvalT": 1798606800000,
  "adaptive": {
   "start": 100000,
   "balance": 92445.29121988859,
   "startT": 1791967922952,
-  "positions": [],
+  "positions": [
+   {
+    "key": "ema_cross_dn|short|3|1",
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 4000,
+    "entry": 105.54889,
+    "sl": 105.70167552765392,
+    "tp": 105.09053341703826,
+    "barT": 1798610400000,
+    "openT": 1798610822214,
+    "deadline": 1798697222214
+   },
+   {
+    "key": "ema_cross_dn|short|2|1",
+    "dir": "short",
+    "pattern": "ema_cross_dn",
+    "name": "デッドクロス(EMA20/50)",
+    "units": 4000,
+    "entry": 105.54889,
+    "sl": 105.70167552765392,
+    "tp": 105.24331894469218,
+    "barT": 1798610400000,
+    "openT": 1798610822214,
+    "deadline": 1798697222214
+   }
+  ],
   "trades": [
    {
     "key": "ema_cross_up|long|3|1",
@@ -13424,7 +13506,7 @@
   ],
   "pickMonth": "2026-12",
   "pickTried": "2026-12-01",
-  "equity": 92445.29121988859
+  "equity": 92397.29121988859
  },
  "reportDay": "2026-12-30",
  "skipReview": {
@@ -13433,11 +13515,11 @@
   "wouldWin": 219
  },
  "version": 1,
- "lastRun": 1798609922584,
- "lastBarT": 1798606800000,
- "price": 105.56821,
- "equity": 119824.04481744904,
- "unreal": 0,
+ "lastRun": 1798610822214,
+ "lastBarT": 1798610400000,
+ "price": 105.55489,
+ "equity": 119734.04481744904,
+ "unreal": -90.00000000000341,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13533,7 +13615,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1928,
+  "events": 1927,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -13549,7 +13631,7 @@
     "key": "*",
     "n": 28,
     "winRate": 0.4642857142857143,
-    "avgR": 0.3722644344058255
+    "avgR": 0.3722644344191152
    },
    {
     "name": "20本高値ブレイク",
@@ -13565,7 +13647,7 @@
     "key": "with|trend",
     "n": 92,
     "winRate": 0.41304347826086957,
-    "avgR": 0.2284809334988963
+    "avgR": 0.22848093349896234
    },
    {
     "name": "20本安値ブレイク",
@@ -13573,7 +13655,7 @@
     "key": "*",
     "n": 179,
     "winRate": 0.4022346368715084,
-    "avgR": 0.20188895454136807
+    "avgR": 0.20188895454639613
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -13581,7 +13663,7 @@
     "key": "with|range",
     "n": 53,
     "winRate": 0.39622641509433965,
-    "avgR": 0.2048797547350863
+    "avgR": 0.20487975473865416
    },
    {
     "name": "陽の包み足",
@@ -13589,7 +13671,7 @@
     "key": "with|range",
     "n": 74,
     "winRate": 0.3783783783783784,
-    "avgR": 0.18749754828511014
+    "avgR": 0.18749754828549034
    },
    {
     "name": "20本安値ブレイク",
@@ -13605,7 +13687,7 @@
     "key": "with|range",
     "n": 31,
     "winRate": 0.3870967741935484,
-    "avgR": 0.14370462721496466
+    "avgR": 0.14370462723333774
    },
    {
     "name": "陽の包み足",
@@ -13613,16 +13695,23 @@
     "key": "*",
     "n": 220,
     "winRate": 0.3409090909090909,
-    "avgR": 0.07264787644791887
+    "avgR": 0.07264787644843096
    }
   ]
  },
  "review": {
   "donchian_dn": {
-   "n": 35,
+   "n": 36,
    "wins": 17,
    "recentLosses": 4,
-   "streak": 0,
+   "streak": 1,
+   "suspended": true
+  },
+  "bb_break_dn": {
+   "n": 6,
+   "wins": 1,
+   "recentLosses": 5,
+   "streak": 5,
    "suspended": true
   },
   "rsi_fall": {
@@ -13674,13 +13763,6 @@
    "streak": 1,
    "suspended": false
   },
-  "bb_break_dn": {
-   "n": 5,
-   "wins": 1,
-   "recentLosses": 4,
-   "streak": 4,
-   "suspended": true
-  },
   "pullback_up": {
    "n": 4,
    "wins": 1,
@@ -13703,7 +13785,32 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "デッドクロス(EMA20/50)",
+   "dir": "short",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "RSI売られすぎ反発",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13718,7 +13825,18 @@
   "balance": 127555.95686519491,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": null,
+  "pos": {
+   "dir": "short",
+   "pattern": "ema_cross_dn",
+   "name": "デッドクロス(EMA20/50)",
+   "units": 16000,
+   "entry": 105.54889,
+   "sl": 105.70767552765392,
+   "tp": 105.24931894469218,
+   "barT": 1798610400000,
+   "openT": 1798610822214,
+   "deadline": 1798697222214
+  },
   "trades": [
    {
     "dir": "short",
@@ -14185,6 +14303,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 127555.95686519491
+  "equity": 127459.95686519491
  }
 }
