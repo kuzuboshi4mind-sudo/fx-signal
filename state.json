@@ -12561,9 +12561,9 @@
  "lastEvalT": 1798675200000,
  "reportDay": "2026-12-31",
  "version": 1,
- "lastRun": 1798679220597,
+ "lastRun": 1798680120784,
  "lastBarT": 1798678800000,
- "price": 162.35067,
+ "price": 162.28509,
  "equity": 89778.76109508555,
  "unreal": 0,
  "config": {
@@ -12661,7 +12661,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1904,
+  "events": 1906,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -12823,16 +12823,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "陰の包み足",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
