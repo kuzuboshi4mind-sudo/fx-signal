@@ -851,7 +851,7 @@
    "entry": 105.1106,
    "sl": 104.9809674852673,
    "tp": 105.36986502946542,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -867,7 +867,7 @@
    "entry": 105.1106,
    "sl": 104.9809674852673,
    "tp": 105.36986502946542,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -914,7 +914,7 @@
    "entry": 105.21966,
    "sl": 105.36193137547274,
    "tp": 104.93511724905454,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -13689,14 +13689,14 @@
  },
  "reportDay": "2026-12-31",
  "skipReview": {
-  "n": 626,
+  "n": 628,
   "wouldLose": 406,
-  "wouldWin": 220
+  "wouldWin": 222
  },
  "version": 1,
- "lastRun": 1798684621443,
+ "lastRun": 1798685522112,
  "lastBarT": 1798682400000,
- "price": 105.19631,
+ "price": 105.35571,
  "equity": 124317.61064706638,
  "unreal": 0,
  "config": {
@@ -13794,7 +13794,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1918,
+  "events": 1920,
   "win": [
    {
     "name": "デッドクロス(EMA20/50)",
@@ -13824,17 +13824,17 @@
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "with|trend",
-    "n": 92,
-    "winRate": 0.41304347826086957,
-    "avgR": 0.22848093349922688
+    "n": 94,
+    "winRate": 0.40425531914893614,
+    "avgR": 0.20189021877352878
    },
    {
     "name": "20本安値ブレイク",
     "dir": "short",
     "key": "*",
-    "n": 177,
-    "winRate": 0.4011299435028249,
-    "avgR": 0.19877161958809472
+    "n": 179,
+    "winRate": 0.39664804469273746,
+    "avgR": 0.18513972821159558
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -13879,19 +13879,19 @@
   ]
  },
  "review": {
+  "donchian_dn": {
+   "n": 37,
+   "wins": 17,
+   "recentLosses": 4,
+   "streak": 2,
+   "suspended": true
+  },
   "ema_cross_dn": {
    "n": 1,
    "wins": 1,
    "recentLosses": 0,
    "streak": 0,
    "suspended": false
-  },
-  "donchian_dn": {
-   "n": 36,
-   "wins": 17,
-   "recentLosses": 4,
-   "streak": 1,
-   "suspended": true
   },
   "bb_break_dn": {
    "n": 6,
