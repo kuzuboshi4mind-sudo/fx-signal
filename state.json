@@ -766,7 +766,7 @@
    "entry": 162.82354,
    "sl": 162.92826462946206,
    "tp": 162.61409074107587,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12710,11 +12710,11 @@
  "lastEvalT": 1798740000000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798744020544,
+ "lastRun": 1798744920845,
  "lastBarT": 1798743600000,
- "price": 162.91956,
- "equity": 91617.4810950854,
- "unreal": 1838.719999999853,
+ "price": 162.93641,
+ "equity": 91836.53109508546,
+ "unreal": 2057.7699999999195,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -12810,7 +12810,7 @@
  },
  "learned": {
   "bars": 3574,
-  "events": 1914,
+  "events": 1915,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -14091,8 +14091,8 @@
   "equity": 103435.83000065116
  },
  "skipReview": {
-  "n": 643,
-  "wouldLose": 443,
+  "n": 644,
+  "wouldLose": 444,
   "wouldWin": 200
  },
  "latest": {
@@ -14510,7 +14510,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 100354.28031198167
+  "equity": 100505.93031198172
  },
  "newsfree": {
   "start": 100000,
@@ -14947,6 +14947,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 92406.68346188669
+  "equity": 92625.73346188675
  }
 }
