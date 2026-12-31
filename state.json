@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 89778.76109508555,
+  "balance": 92437.33900329741,
   "riskPct": 2,
   "startT": 1791866315262,
-  "pos": {
-   "dir": "long",
-   "pattern": "ema_cross_up",
-   "name": "ゴールデンクロス(EMA20/50)",
-   "units": 13000,
-   "entry": 162.77812,
-   "sl": 162.6683670035303,
-   "tp": 162.98262599293938,
-   "barT": 1798729200000,
-   "openT": 1798729620581,
-   "deadline": 1798816020581
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "ema_cross_up",
+    "name": "ゴールデンクロス(EMA20/50)",
+    "units": 13000,
+    "entry": 162.77812,
+    "sl": 162.6683670035303,
+    "tp": 162.98262599293938,
+    "barT": 1798729200000,
+    "openT": 1798729620581,
+    "deadline": 1798816020581,
+    "exit": 162.98262599293938,
+    "closeT": 1798747200000,
+    "reason": "tp",
+    "pnl": 2658.577908211868
+   },
    {
     "dir": "short",
     "pattern": "engulf_dn",
@@ -759,6 +764,22 @@
  },
  "log": [
   {
+   "t": 1798747200000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 162.97454,
+   "sl": 162.87428701496788,
+   "tp": 163.17504597006425,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798743600000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -814,7 +835,7 @@
    "entry": 162.77312,
    "sl": 162.6683670035303,
    "tp": 162.98262599293938,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -830,7 +851,7 @@
    "entry": 162.77312,
    "sl": 162.6683670035303,
    "tp": 162.98262599293938,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": false
   },
@@ -12723,14 +12744,14 @@
    ]
   }
  ],
- "lastEvalT": 1798743600000,
+ "lastEvalT": 1798747200000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798750320740,
- "lastBarT": 1798747200000,
- "price": 162.94633,
- "equity": 91965.49109508538,
- "unreal": 2186.729999999841,
+ "lastRun": 1798751220720,
+ "lastBarT": 1798750800000,
+ "price": 162.97454,
+ "equity": 92437.33900329741,
+ "unreal": 0,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -12825,7 +12846,7 @@
   }
  },
  "learned": {
-  "bars": 3575,
+  "bars": 3576,
   "events": 1915,
   "win": [
    {
@@ -12903,6 +12924,13 @@
   ]
  },
  "review": {
+  "ema_cross_up": {
+   "n": 8,
+   "wins": 5,
+   "recentLosses": 2,
+   "streak": 0,
+   "suspended": false
+  },
   "engulf_dn": {
    "n": 17,
    "wins": 5,
@@ -12929,13 +12957,6 @@
    "wins": 0,
    "recentLosses": 2,
    "streak": 2,
-   "suspended": false
-  },
-  "ema_cross_up": {
-   "n": 7,
-   "wins": 4,
-   "recentLosses": 2,
-   "streak": 0,
    "suspended": false
   },
   "bb_break_dn": {
@@ -12988,7 +13009,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
@@ -14107,9 +14138,9 @@
   "equity": 103435.83000065116
  },
  "skipReview": {
-  "n": 644,
+  "n": 645,
   "wouldLose": 444,
-  "wouldWin": 200
+  "wouldWin": 201
  },
  "latest": {
   "start": 100000,
@@ -14526,26 +14557,31 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 100595.21031198166
+  "equity": 100849.10031198167
  },
  "newsfree": {
   "start": 100000,
-  "balance": 90567.96346188683,
+  "balance": 93226.5413700987,
   "riskPct": 2,
   "startT": 1793840366022,
-  "pos": {
-   "dir": "long",
-   "pattern": "ema_cross_up",
-   "name": "ゴールデンクロス(EMA20/50)",
-   "units": 13000,
-   "entry": 162.77812,
-   "sl": 162.6683670035303,
-   "tp": 162.98262599293938,
-   "barT": 1798729200000,
-   "openT": 1798729620581,
-   "deadline": 1798816020581
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "ema_cross_up",
+    "name": "ゴールデンクロス(EMA20/50)",
+    "units": 13000,
+    "entry": 162.77812,
+    "sl": 162.6683670035303,
+    "tp": 162.98262599293938,
+    "barT": 1798729200000,
+    "openT": 1798729620581,
+    "deadline": 1798816020581,
+    "exit": 162.98262599293938,
+    "closeT": 1798747200000,
+    "reason": "tp",
+    "pnl": 2658.577908211868
+   },
    {
     "dir": "short",
     "pattern": "engulf_dn",
@@ -14963,6 +14999,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 92754.69346188667
+  "equity": 93226.5413700987
  }
 }

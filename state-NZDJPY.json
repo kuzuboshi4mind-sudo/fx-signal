@@ -508,6 +508,23 @@
  },
  "log": [
   {
+   "t": 1798747200000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 86.67606,
+   "sl": 86.80133778550719,
+   "tp": 86.42550442898565,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798732800000,
    "pattern": "pullback_dn",
    "name": "下降トレンドの戻り",
@@ -12731,7 +12748,7 @@
    ]
   }
  ],
- "lastEvalT": 1798743600000,
+ "lastEvalT": 1798747200000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13618,9 +13635,9 @@
   "wouldWin": 201
  },
  "version": 1,
- "lastRun": 1798750322320,
- "lastBarT": 1798747200000,
- "price": 86.69314,
+ "lastRun": 1798751222982,
+ "lastBarT": 1798750800000,
+ "price": 86.67606,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13717,7 +13734,7 @@
   }
  },
  "learned": {
-  "bars": 3575,
+  "bars": 3576,
   "events": 1932,
   "win": [
    {
@@ -13811,7 +13828,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "直近の実績不振で一時停止",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13863,7 +13891,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100061.82739380395
+  "equity": 100113.06739380393
  },
  "newsfree": {
   "start": 100000,
