@@ -844,6 +844,22 @@
  },
  "log": [
   {
+   "t": 1798693200000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 105.47653,
+   "sl": 105.33607501146828,
+   "tp": 105.75743997706343,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798686000000,
    "pattern": "bb_revert_dn",
    "name": "ボリバン上限から回帰",
@@ -13075,7 +13091,7 @@
    ]
   }
  ],
- "lastEvalT": 1798689600000,
+ "lastEvalT": 1798693200000,
  "adaptive": {
   "start": 100000,
   "balance": 95501.00177296685,
@@ -13741,9 +13757,9 @@
   "wouldWin": 222
  },
  "version": 1,
- "lastRun": 1798696322061,
- "lastBarT": 1798693200000,
- "price": 105.46317,
+ "lastRun": 1798697221999,
+ "lastBarT": 1798696800000,
+ "price": 105.47653,
  "equity": 124317.61064706638,
  "unreal": 0,
  "config": {
@@ -13840,8 +13856,8 @@
   }
  },
  "learned": {
-  "bars": 3560,
-  "events": 1924,
+  "bars": 3561,
+  "events": 1925,
   "win": [
    {
     "name": "デッドクロス(EMA20/50)",
@@ -14010,7 +14026,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
