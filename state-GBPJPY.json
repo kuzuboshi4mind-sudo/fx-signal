@@ -1068,6 +1068,22 @@
  },
  "log": [
   {
+   "t": 1798704000000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 206.41067,
+   "sl": 206.16639607902047,
+   "tp": 206.89921784195909,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798700400000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -12763,7 +12779,7 @@
    ]
   }
  ],
- "lastEvalT": 1798700400000,
+ "lastEvalT": 1798704000000,
  "adaptive": {
   "start": 100000,
   "balance": 91227.71489071635,
@@ -14755,9 +14771,9 @@
   "wouldWin": 209
  },
  "version": 1,
- "lastRun": 1798707121541,
- "lastBarT": 1798704000000,
- "price": 206.21856,
+ "lastRun": 1798708021522,
+ "lastBarT": 1798707600000,
+ "price": 206.41067,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -14854,7 +14870,7 @@
   }
  },
  "learned": {
-  "bars": 3563,
+  "bars": 3564,
   "events": 1825,
   "win": [
    {
@@ -15011,7 +15027,17 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -15063,7 +15089,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98285.90425020283
+  "equity": 98478.01425020285
  },
  "newsfree": {
   "start": 100000,
