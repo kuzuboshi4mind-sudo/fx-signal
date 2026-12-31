@@ -876,6 +876,36 @@
  },
  "log": [
   {
+   "t": 1798740000000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 171.79008,
+   "sl": 171.99814597341958,
+   "tp": 171.3739480531608,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1798740000000,
+   "pattern": "bb_revert_up",
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "entry": 171.79008,
+   "sl": 171.5820140265804,
+   "tp": 172.20621194683918,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798736400000,
    "pattern": "bb_break_dn",
    "name": "ボリバン下抜けブレイク",
@@ -13484,7 +13514,7 @@
    ]
   }
  ],
- "lastEvalT": 1798736400000,
+ "lastEvalT": 1798740000000,
  "adaptive": {
   "start": 100000,
   "balance": 114421.90806862907,
@@ -14745,9 +14775,9 @@
   "wouldWin": 225
  },
  "version": 1,
- "lastRun": 1798743121088,
- "lastBarT": 1798740000000,
- "price": 171.75987,
+ "lastRun": 1798744021076,
+ "lastBarT": 1798743600000,
+ "price": 171.79008,
  "equity": 137765.12874490544,
  "unreal": 0,
  "config": {
@@ -14844,7 +14874,7 @@
   }
  },
  "learned": {
-  "bars": 3573,
+  "bars": 3574,
   "events": 1859,
   "win": [
    {
@@ -14985,7 +15015,24 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下限から回帰",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
