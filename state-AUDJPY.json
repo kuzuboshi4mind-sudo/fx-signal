@@ -6,7 +6,18 @@
   "balance": 124317.61064706638,
   "riskPct": 2,
   "startT": 1791967922952,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "units": 16000,
+   "entry": 105.76119,
+   "sl": 105.6101485704588,
+   "tp": 106.04527285908237,
+   "barT": 1798729200000,
+   "openT": 1798729622749,
+   "deadline": 1798816022749
+  },
   "trades": [
    {
     "dir": "short",
@@ -843,6 +854,34 @@
   ]
  },
  "log": [
+  {
+   "t": 1798725600000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 105.75519,
+   "sl": 105.6101485704588,
+   "tp": 106.04527285908237,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798725600000,
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "entry": 105.75519,
+   "sl": 105.6101485704588,
+   "tp": 106.04527285908237,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1798711200000,
    "pattern": "engulf_dn",
@@ -13124,7 +13163,7 @@
    ]
   }
  ],
- "lastEvalT": 1798722000000,
+ "lastEvalT": 1798725600000,
  "adaptive": {
   "start": 100000,
   "balance": 95501.00177296685,
@@ -13746,17 +13785,6 @@
   ],
   "picks": [
    {
-    "pattern": "ema_cross_up",
-    "name": "ゴールデンクロス(EMA20/50)",
-    "dir": "long",
-    "flip": false,
-    "tp": 3,
-    "sl": 1,
-    "n": 25,
-    "sumR": 11.564394753204798,
-    "winRate": 0.4
-   },
-   {
     "pattern": "ema_cross_dn",
     "name": "デッドクロス(EMA20/50)",
     "dir": "short",
@@ -13764,8 +13792,8 @@
     "tp": 3,
     "sl": 1,
     "n": 25,
-    "sumR": 11.073867025388811,
-    "winRate": 0.36
+    "sumR": 15.87198549507405,
+    "winRate": 0.44
    },
    {
     "pattern": "ema_cross_dn",
@@ -13775,26 +13803,37 @@
     "tp": 2,
     "sl": 1,
     "n": 25,
-    "sumR": 10.465509229406921,
-    "winRate": 0.48
+    "sumR": 13.485512901629948,
+    "winRate": 0.52
+   },
+   {
+    "pattern": "ema_cross_up",
+    "name": "ゴールデンクロス(EMA20/50)",
+    "dir": "long",
+    "flip": false,
+    "tp": 3,
+    "sl": 1,
+    "n": 24,
+    "sumR": 12.595261978793161,
+    "winRate": 0.4166666666666667
    }
   ],
-  "pickMonth": "2026-12",
-  "pickTried": "2026-12-01",
+  "pickMonth": "2027-01",
+  "pickTried": "2027-01-01",
   "equity": 95501.00177296685
  },
- "reportDay": "2026-12-31",
+ "reportDay": "2027-01-01",
  "skipReview": {
   "n": 635,
   "wouldLose": 413,
   "wouldWin": 222
  },
  "version": 1,
- "lastRun": 1798728722079,
- "lastBarT": 1798725600000,
- "price": 105.61468,
- "equity": 124317.61064706638,
- "unreal": 0,
+ "lastRun": 1798729622749,
+ "lastBarT": 1798729200000,
+ "price": 105.75519,
+ "equity": 124221.61064706638,
+ "unreal": -96.00000000000364,
  "config": {
   "symbol": "AUD/JPY",
   "interval": "1h",
@@ -13889,8 +13928,8 @@
   }
  },
  "learned": {
-  "bars": 3569,
-  "events": 1927,
+  "bars": 3570,
+  "events": 1928,
   "win": [
    {
     "name": "デッドクロス(EMA20/50)",
@@ -14051,7 +14090,23 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上抜けブレイク",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14066,7 +14121,18 @@
   "balance": 132349.09375012008,
   "riskPct": 2,
   "startT": 1793840367240,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "bb_break_up",
+   "name": "ボリバン上抜けブレイク",
+   "units": 17000,
+   "entry": 105.76119,
+   "sl": 105.6101485704588,
+   "tp": 106.04527285908237,
+   "barT": 1798729200000,
+   "openT": 1798729622749,
+   "deadline": 1798816022749
+  },
   "trades": [
    {
     "dir": "short",
@@ -14549,6 +14615,6 @@
     "pnl": 3374.5995956912225
    }
   ],
-  "equity": 132349.09375012008
+  "equity": 132247.09375012008
  }
 }

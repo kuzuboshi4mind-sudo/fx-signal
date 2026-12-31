@@ -876,6 +876,23 @@
  },
  "log": [
   {
+   "t": 1798725600000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 172.2221,
+   "sl": 172.01605114964858,
+   "tp": 172.63419770070288,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798722000000,
    "pattern": "pullback_dn",
    "name": "下降トレンドの戻り",
@@ -13435,7 +13452,7 @@
    ]
   }
  ],
- "lastEvalT": 1798722000000,
+ "lastEvalT": 1798725600000,
  "adaptive": {
   "start": 100000,
   "balance": 115038.2897691721,
@@ -14649,26 +14666,26 @@
   ],
   "picks": [
    {
-    "pattern": "pullback_dn",
-    "name": "下降トレンドの戻り",
-    "dir": "long",
-    "flip": true,
-    "tp": 3,
-    "sl": 1,
-    "n": 118,
-    "sumR": 71.28975905980684,
-    "winRate": 0.423728813559322
-   },
-   {
     "pattern": "ema_cross_dn",
     "name": "デッドクロス(EMA20/50)",
     "dir": "short",
     "flip": false,
     "tp": 3,
     "sl": 1,
-    "n": 32,
-    "sumR": 19.458000164474974,
-    "winRate": 0.40625
+    "n": 33,
+    "sumR": 18.447310143602824,
+    "winRate": 0.3939393939393939
+   },
+   {
+    "pattern": "pullback_dn",
+    "name": "下降トレンドの戻り",
+    "dir": "long",
+    "flip": true,
+    "tp": 3,
+    "sl": 1,
+    "n": 148,
+    "sumR": 64.79189395973772,
+    "winRate": 0.3783783783783784
    },
    {
     "pattern": "rsi_fall",
@@ -14677,25 +14694,25 @@
     "flip": false,
     "tp": 3,
     "sl": 1,
-    "n": 41,
-    "sumR": 21.92204182063625,
-    "winRate": 0.4146341463414634
+    "n": 38,
+    "sumR": 17.451595651419286,
+    "winRate": 0.39473684210526316
    }
   ],
-  "pickMonth": "2026-12",
-  "pickTried": "2026-12-01",
-  "equity": 115235.41976917209
+  "pickMonth": "2027-01",
+  "pickTried": "2027-01-01",
+  "equity": 115431.19976917216
  },
- "reportDay": "2026-12-31",
+ "reportDay": "2027-01-01",
  "skipReview": {
   "n": 684,
   "wouldLose": 460,
   "wouldWin": 224
  },
  "version": 1,
- "lastRun": 1798728721239,
- "lastBarT": 1798725600000,
- "price": 172.15684,
+ "lastRun": 1798729621380,
+ "lastBarT": 1798729200000,
+ "price": 172.2221,
  "equity": 137765.12874490544,
  "unreal": 0,
  "config": {
@@ -14792,7 +14809,7 @@
   }
  },
  "learned": {
-  "bars": 3569,
+  "bars": 3570,
   "events": 1857,
   "win": [
    {
@@ -14933,7 +14950,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

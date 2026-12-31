@@ -12859,7 +12859,7 @@
    ]
   }
  ],
- "lastEvalT": 1798722000000,
+ "lastEvalT": 1798725600000,
  "adaptive": {
   "start": 100000,
   "balance": 91227.71489071635,
@@ -14813,47 +14813,47 @@
     "flip": false,
     "tp": 2,
     "sl": 1.5,
-    "n": 35,
-    "sumR": 11.979060112409954,
-    "winRate": 0.5714285714285714
+    "n": 33,
+    "sumR": 14.032492276356766,
+    "winRate": 0.6060606060606061
    },
    {
-    "pattern": "engulf_dn",
-    "name": "陰の包み足",
+    "pattern": "pullback_up",
+    "name": "上昇トレンドの押し目",
+    "dir": "long",
+    "flip": false,
+    "tp": 3,
+    "sl": 1,
+    "n": 143,
+    "sumR": 48.239998344514234,
+    "winRate": 0.3916083916083916
+   },
+   {
+    "pattern": "bb_break_dn",
+    "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "flip": false,
     "tp": 3,
     "sl": 1,
-    "n": 127,
-    "sumR": 34.058450622139596,
-    "winRate": 0.3464566929133858
-   },
-   {
-    "pattern": "engulf_dn",
-    "name": "陰の包み足",
-    "dir": "short",
-    "flip": false,
-    "tp": 2,
-    "sl": 1,
-    "n": 127,
-    "sumR": 34.05705405330229,
-    "winRate": 0.4330708661417323
+    "n": 95,
+    "sumR": 26.49203709647819,
+    "winRate": 0.3473684210526316
    }
   ],
-  "pickMonth": "2026-12",
-  "pickTried": "2026-12-01",
+  "pickMonth": "2027-01",
+  "pickTried": "2027-01-01",
   "equity": 91227.71489071635
  },
- "reportDay": "2026-12-31",
+ "reportDay": "2027-01-01",
  "skipReview": {
   "n": 600,
   "wouldLose": 391,
   "wouldWin": 209
  },
  "version": 1,
- "lastRun": 1798728721732,
- "lastBarT": 1798725600000,
- "price": 206.77061,
+ "lastRun": 1798729622133,
+ "lastBarT": 1798729200000,
+ "price": 206.81642,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -14950,7 +14950,7 @@
   }
  },
  "learned": {
-  "bars": 3569,
+  "bars": 3570,
   "events": 1828,
   "win": [
    {
@@ -15159,7 +15159,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98837.95425020283
+  "equity": 98883.76425020283
  },
  "newsfree": {
   "start": 100000,

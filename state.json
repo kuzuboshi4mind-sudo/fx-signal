@@ -6,7 +6,18 @@
   "balance": 89778.76109508555,
   "riskPct": 2,
   "startT": 1791866315262,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "ema_cross_up",
+   "name": "ゴールデンクロス(EMA20/50)",
+   "units": 13000,
+   "entry": 162.77812,
+   "sl": 162.6683670035303,
+   "tp": 162.98262599293938,
+   "barT": 1798729200000,
+   "openT": 1798729620581,
+   "deadline": 1798816020581
+  },
   "trades": [
    {
     "dir": "short",
@@ -747,6 +758,34 @@
   ]
  },
  "log": [
+  {
+   "t": 1798725600000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 162.77312,
+   "sl": 162.6683670035303,
+   "tp": 162.98262599293938,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798725600000,
+   "pattern": "ema_cross_up",
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "entry": 162.77312,
+   "sl": 162.6683670035303,
+   "tp": 162.98262599293938,
+   "status": "open",
+   "shadow": false,
+   "skipped": false
+  },
   {
    "t": 1798722000000,
    "pattern": "donchian_up",
@@ -12636,14 +12675,14 @@
    ]
   }
  ],
- "lastEvalT": 1798722000000,
- "reportDay": "2026-12-31",
+ "lastEvalT": 1798725600000,
+ "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798728720788,
- "lastBarT": 1798725600000,
- "price": 162.78304,
- "equity": 89778.76109508555,
- "unreal": 0,
+ "lastRun": 1798729620581,
+ "lastBarT": 1798729200000,
+ "price": 162.77312,
+ "equity": 89713.7610950856,
+ "unreal": -64.99999999994088,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -12738,7 +12777,7 @@
   }
  },
  "learned": {
-  "bars": 3569,
+  "bars": 3570,
   "events": 1913,
   "win": [
    {
@@ -12901,7 +12940,23 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ゴールデンクロス(EMA20/50)",
+   "dir": "long",
+   "blocked": false,
+   "reasons": []
+  },
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
@@ -13988,20 +14043,20 @@
     "flip": true,
     "tp": 3,
     "sl": 1,
-    "n": 88,
-    "sumR": 52.06253256648942,
-    "winRate": 0.4659090909090909
+    "n": 85,
+    "sumR": 44.8375407614994,
+    "winRate": 0.4470588235294118
    },
    {
-    "pattern": "ema_cross_dn",
-    "name": "デッドクロス(EMA20/50)",
+    "pattern": "pullback_dn",
+    "name": "下降トレンドの戻り",
     "dir": "long",
     "flip": true,
-    "tp": 3,
-    "sl": 1,
-    "n": 33,
-    "sumR": 19.82915879171558,
-    "winRate": 0.45454545454545453
+    "tp": 2,
+    "sl": 1.5,
+    "n": 85,
+    "sumR": 27.257245778791862,
+    "winRate": 0.611764705882353
    },
    {
     "pattern": "ema_cross_dn",
@@ -14010,13 +14065,13 @@
     "flip": true,
     "tp": 2,
     "sl": 1,
-    "n": 33,
-    "sumR": 19.126423484119805,
-    "winRate": 0.5454545454545454
+    "n": 35,
+    "sumR": 12.793389720543395,
+    "winRate": 0.4857142857142857
    }
   ],
-  "pickMonth": "2026-12",
-  "pickTried": "2026-12-01",
+  "pickMonth": "2027-01",
+  "pickTried": "2027-01-01",
   "equity": 103435.83000065116
  },
  "skipReview": {
@@ -14439,14 +14494,25 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 99125.60031198176
+  "equity": 99036.32031198182
  },
  "newsfree": {
   "start": 100000,
   "balance": 90567.96346188683,
   "riskPct": 2,
   "startT": 1793840366022,
-  "pos": null,
+  "pos": {
+   "dir": "long",
+   "pattern": "ema_cross_up",
+   "name": "ゴールデンクロス(EMA20/50)",
+   "units": 13000,
+   "entry": 162.77812,
+   "sl": 162.6683670035303,
+   "tp": 162.98262599293938,
+   "barT": 1798729200000,
+   "openT": 1798729620581,
+   "deadline": 1798816020581
+  },
   "trades": [
    {
     "dir": "short",
@@ -14865,6 +14931,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 90567.96346188683
+  "equity": 90502.96346188689
  }
 }
