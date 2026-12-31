@@ -14787,9 +14787,9 @@
   "wouldWin": 209
  },
  "version": 1,
- "lastRun": 1798711621964,
+ "lastRun": 1798712521059,
  "lastBarT": 1798711200000,
- "price": 206.83865,
+ "price": 206.70327,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -15043,17 +15043,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上抜けブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -15105,7 +15095,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98905.99425020284
+  "equity": 98770.61425020284
  },
  "newsfree": {
   "start": 100000,
