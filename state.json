@@ -12710,11 +12710,11 @@
  "lastEvalT": 1798736400000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798740420679,
+ "lastRun": 1798741320661,
  "lastBarT": 1798740000000,
- "price": 162.82354,
- "equity": 90369.22109508564,
- "unreal": 590.4600000000926,
+ "price": 162.87718,
+ "equity": 91066.54109508566,
+ "unreal": 1287.7800000001116,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -12972,17 +12972,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ボリバン上限から回帰",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
@@ -14520,7 +14510,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 99490.10031198183
+  "equity": 99972.86031198184
  },
  "newsfree": {
   "start": 100000,
@@ -14957,6 +14947,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 91158.42346188692
+  "equity": 91855.74346188694
  }
 }
