@@ -508,6 +508,22 @@
  },
  "log": [
   {
+   "t": 1798686000000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 86.85428,
+   "sl": 86.70513336689527,
+   "tp": 87.15257326620946,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798682400000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -12667,7 +12683,7 @@
    ]
   }
  ],
- "lastEvalT": 1798682400000,
+ "lastEvalT": 1798686000000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13554,9 +13570,9 @@
   "wouldWin": 201
  },
  "version": 1,
- "lastRun": 1798689121916,
- "lastBarT": 1798686000000,
- "price": 86.78369,
+ "lastRun": 1798690022778,
+ "lastBarT": 1798689600000,
+ "price": 86.85428,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13662,7 +13678,7 @@
     "key": "against|trend",
     "n": 28,
     "winRate": 0.4642857142857143,
-    "avgR": 0.3497290784231039
+    "avgR": 0.3497290784231038
    },
    {
     "name": "陰の包み足",
@@ -13670,7 +13686,7 @@
     "key": "with|trend",
     "n": 43,
     "winRate": 0.3953488372093023,
-    "avgR": 0.16264693048410672
+    "avgR": 0.16264693048409937
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13747,7 +13763,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13799,7 +13825,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99790.17739380393
+  "equity": 99578.40739380394
  },
  "newsfree": {
   "start": 100000,
