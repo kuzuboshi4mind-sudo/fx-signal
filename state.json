@@ -759,6 +759,22 @@
  },
  "log": [
   {
+   "t": 1798736400000,
+   "pattern": "bb_revert_dn",
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "entry": 162.82354,
+   "sl": 162.92826462946206,
+   "tp": 162.61409074107587,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798732800000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -12691,14 +12707,14 @@
    ]
   }
  ],
- "lastEvalT": 1798732800000,
+ "lastEvalT": 1798736400000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798739520400,
- "lastBarT": 1798736400000,
- "price": 162.86412,
- "equity": 90896.7610950857,
- "unreal": 1118.0000000001655,
+ "lastRun": 1798740420679,
+ "lastBarT": 1798740000000,
+ "price": 162.82354,
+ "equity": 90369.22109508564,
+ "unreal": 590.4600000000926,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -12793,7 +12809,7 @@
   }
  },
  "learned": {
-  "bars": 3572,
+  "bars": 3573,
   "events": 1914,
   "win": [
    {
@@ -12956,7 +12972,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン上限から回帰",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
@@ -14494,7 +14520,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 99855.3203119819
+  "equity": 99490.10031198183
  },
  "newsfree": {
   "start": 100000,
@@ -14931,6 +14957,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 91685.96346188699
+  "equity": 91158.42346188692
  }
 }
