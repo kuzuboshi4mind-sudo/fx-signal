@@ -759,6 +759,22 @@
  },
  "log": [
   {
+   "t": 1798732800000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 162.89353,
+   "sl": 162.78673578365624,
+   "tp": 163.1071184326875,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798725600000,
    "pattern": "donchian_up",
    "name": "20本高値ブレイク",
@@ -12675,14 +12691,14 @@
    ]
   }
  ],
- "lastEvalT": 1798729200000,
+ "lastEvalT": 1798732800000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798735920536,
- "lastBarT": 1798732800000,
- "price": 162.88436,
- "equity": 91159.88109508535,
- "unreal": 1381.119999999811,
+ "lastRun": 1798736820661,
+ "lastBarT": 1798736400000,
+ "price": 162.89353,
+ "equity": 91279.0910950855,
+ "unreal": 1500.3299999999626,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -12777,7 +12793,7 @@
   }
  },
  "learned": {
-  "bars": 3571,
+  "bars": 3572,
   "events": 1914,
   "win": [
    {
@@ -12940,7 +12956,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
@@ -14478,7 +14504,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 100037.48031198164
+  "equity": 100120.01031198175
  },
  "newsfree": {
   "start": 100000,
@@ -14915,6 +14941,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 91949.08346188664
+  "equity": 92068.29346188679
  }
 }
