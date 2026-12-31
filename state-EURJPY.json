@@ -876,6 +876,38 @@
  },
  "log": [
   {
+   "t": 1798700400000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 171.64102,
+   "sl": 171.80263999355836,
+   "tp": 171.3177800128833,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798700400000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 171.64102,
+   "sl": 171.80263999355836,
+   "tp": 171.3177800128833,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798682400000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -932,7 +964,7 @@
    "entry": 172.03161,
    "sl": 172.18772046642908,
    "tp": 171.71938906714183,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -972,7 +1004,7 @@
    "entry": 172.10013,
    "sl": 172.29875819659287,
    "tp": 171.7028736068143,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13339,7 +13371,7 @@
    ]
   }
  ],
- "lastEvalT": 1798696800000,
+ "lastEvalT": 1798700400000,
  "adaptive": {
   "start": 100000,
   "balance": 115038.2897691721,
@@ -14578,14 +14610,14 @@
  },
  "reportDay": "2026-12-31",
  "skipReview": {
-  "n": 681,
+  "n": 682,
   "wouldLose": 458,
-  "wouldWin": 223
+  "wouldWin": 224
  },
  "version": 1,
- "lastRun": 1798703520988,
- "lastBarT": 1798700400000,
- "price": 171.79612,
+ "lastRun": 1798704421017,
+ "lastBarT": 1798704000000,
+ "price": 171.64102,
  "equity": 137765.12874490544,
  "unreal": 0,
  "config": {
@@ -14682,8 +14714,8 @@
   }
  },
  "learned": {
-  "bars": 3562,
-  "events": 1851,
+  "bars": 3563,
+  "events": 1853,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -14694,20 +14726,20 @@
     "avgR": 0.6126652328585506
    },
    {
+    "name": "陰の包み足",
+    "dir": "short",
+    "key": "with|trend",
+    "n": 51,
+    "winRate": 0.47058823529411764,
+    "avgR": 0.3982806376603514
+   },
+   {
     "name": "ボリバン上限から回帰",
     "dir": "short",
     "key": "against|trend",
     "n": 25,
     "winRate": 0.44,
     "avgR": 0.4489540157273714
-   },
-   {
-    "name": "陰の包み足",
-    "dir": "short",
-    "key": "with|trend",
-    "n": 50,
-    "winRate": 0.46,
-    "avgR": 0.3666305936377667
    },
    {
     "name": "RSI買われすぎ反落",
@@ -14737,25 +14769,25 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "*",
-    "n": 146,
-    "winRate": 0.3698630136986301,
-    "avgR": 0.11545796304604256
+    "n": 147,
+    "winRate": 0.3741496598639456,
+    "avgR": 0.12814724791504628
    }
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 25,
+   "wins": 12,
+   "recentLosses": 3,
+   "streak": 0,
+   "suspended": false
+  },
   "macd_up": {
    "n": 11,
    "wins": 3,
    "recentLosses": 4,
    "streak": 2,
-   "suspended": true
-  },
-  "engulf_dn": {
-   "n": 24,
-   "wins": 11,
-   "recentLosses": 4,
-   "streak": 0,
    "suspended": true
   },
   "ema_cross_dn": {
@@ -14815,7 +14847,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
