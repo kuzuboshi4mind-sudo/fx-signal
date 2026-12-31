@@ -3,22 +3,27 @@
  "interval": "1h",
  "paper": {
   "start": 100000,
-  "balance": 140418.67954063643,
+  "balance": 137765.12874490544,
   "riskPct": 2,
   "startT": 1791953874927,
-  "pos": {
-   "dir": "long",
-   "pattern": "macd_up",
-   "name": "MACD買いクロス",
-   "units": 15000,
-   "entry": 172.09803,
-   "sl": 171.92112661361793,
-   "tp": 172.43383677276412,
-   "barT": 1798668000000,
-   "openT": 1798668421038,
-   "deadline": 1798754821038
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "macd_up",
+    "name": "MACD買いクロス",
+    "units": 15000,
+    "entry": 172.09803,
+    "sl": 171.92112661361793,
+    "tp": 172.43383677276412,
+    "barT": 1798668000000,
+    "openT": 1798668421038,
+    "deadline": 1798754821038,
+    "exit": 171.92112661361793,
+    "closeT": 1798678800000,
+    "reason": "sl",
+    "pnl": -2653.550795730979
+   },
    {
     "dir": "short",
     "pattern": "ema_cross_dn",
@@ -871,6 +876,22 @@
  },
  "log": [
   {
+   "t": 1798678800000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 171.96517,
+   "sl": 172.1216154331127,
+   "tp": 171.65227913377456,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798675200000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -890,7 +911,7 @@
    "entry": 172.09203,
    "sl": 171.92112661361793,
    "tp": 172.43383677276412,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": false
   },
@@ -982,7 +1003,7 @@
    "entry": 172.37404,
    "sl": 172.59821024642514,
    "tp": 171.92569950714977,
-   "status": "open",
+   "status": "win",
    "shadow": true,
    "skipped": false
   },
@@ -13285,7 +13306,7 @@
    ]
   }
  ],
- "lastEvalT": 1798675200000,
+ "lastEvalT": 1798678800000,
  "adaptive": {
   "start": 100000,
   "balance": 115038.2897691721,
@@ -14529,11 +14550,11 @@
   "wouldWin": 223
  },
  "version": 1,
- "lastRun": 1798681921081,
- "lastBarT": 1798678800000,
- "price": 171.97131,
- "equity": 138517.87954063635,
- "unreal": -1900.800000000089,
+ "lastRun": 1798682821071,
+ "lastBarT": 1798682400000,
+ "price": 171.96517,
+ "equity": 137765.12874490544,
+ "unreal": 0,
  "config": {
   "symbol": "EUR/JPY",
   "interval": "1h",
@@ -14629,7 +14650,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1850,
+  "events": 1849,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -14653,7 +14674,7 @@
     "key": "with|trend",
     "n": 50,
     "winRate": 0.46,
-    "avgR": 0.3666305936377103
+    "avgR": 0.36663059363763806
    },
    {
     "name": "RSI買われすぎ反落",
@@ -14661,7 +14682,7 @@
     "key": "*",
     "n": 42,
     "winRate": 0.42857142857142855,
-    "avgR": 0.3663934864629817
+    "avgR": 0.36639348646298164
    },
    {
     "name": "デッドクロス(EMA20/50)",
@@ -14669,7 +14690,7 @@
     "key": "*",
     "n": 34,
     "winRate": 0.4411764705882353,
-    "avgR": 0.3068686169535022
+    "avgR": 0.3068686169534287
    },
    {
     "name": "MACD買いクロス",
@@ -14677,7 +14698,7 @@
     "key": "against|trend",
     "n": 52,
     "winRate": 0.38461538461538464,
-    "avgR": 0.2422619248963449
+    "avgR": 0.24226192494285212
    },
    {
     "name": "陰の包み足",
@@ -14685,11 +14706,25 @@
     "key": "*",
     "n": 146,
     "winRate": 0.3698630136986301,
-    "avgR": 0.11545796304598284
+    "avgR": 0.11545796304590661
    }
   ]
  },
  "review": {
+  "macd_up": {
+   "n": 11,
+   "wins": 3,
+   "recentLosses": 4,
+   "streak": 2,
+   "suspended": true
+  },
+  "engulf_dn": {
+   "n": 24,
+   "wins": 11,
+   "recentLosses": 4,
+   "streak": 0,
+   "suspended": true
+  },
   "ema_cross_dn": {
    "n": 7,
    "wins": 5,
@@ -14717,20 +14752,6 @@
    "recentLosses": 2,
    "streak": 0,
    "suspended": false
-  },
-  "macd_up": {
-   "n": 10,
-   "wins": 3,
-   "recentLosses": 3,
-   "streak": 1,
-   "suspended": false
-  },
-  "engulf_dn": {
-   "n": 23,
-   "wins": 10,
-   "recentLosses": 4,
-   "streak": 4,
-   "suspended": true
   },
   "engulf_up": {
    "n": 6,
@@ -14761,7 +14782,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14773,22 +14804,27 @@
  },
  "newsfree": {
   "start": 100000,
-  "balance": 125120.21909982742,
+  "balance": 122643.57169047851,
   "riskPct": 2,
   "startT": 1793840366495,
-  "pos": {
-   "dir": "long",
-   "pattern": "macd_up",
-   "name": "MACD買いクロス",
-   "units": 14000,
-   "entry": 172.09803,
-   "sl": 171.92112661361793,
-   "tp": 172.43383677276412,
-   "barT": 1798668000000,
-   "openT": 1798668421038,
-   "deadline": 1798754821038
-  },
+  "pos": null,
   "trades": [
+   {
+    "dir": "long",
+    "pattern": "macd_up",
+    "name": "MACD買いクロス",
+    "units": 14000,
+    "entry": 172.09803,
+    "sl": 171.92112661361793,
+    "tp": 172.43383677276412,
+    "barT": 1798668000000,
+    "openT": 1798668421038,
+    "deadline": 1798754821038,
+    "exit": 171.92112661361793,
+    "closeT": 1798678800000,
+    "reason": "sl",
+    "pnl": -2476.6474093489137
+   },
    {
     "dir": "short",
     "pattern": "ema_cross_dn",
@@ -15462,6 +15498,6 @@
     "pnl": 3571.8134982939773
    }
   ],
-  "equity": 123346.13909982733
+  "equity": 122643.57169047851
  }
 }

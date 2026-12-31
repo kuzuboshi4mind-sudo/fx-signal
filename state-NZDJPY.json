@@ -508,6 +508,38 @@
  },
  "log": [
   {
+   "t": 1798678800000,
+   "pattern": "donchian_dn",
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "entry": 86.65678,
+   "sl": 86.79062946797944,
+   "tp": 86.38908106404111,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798678800000,
+   "pattern": "bb_break_dn",
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "entry": 86.65678,
+   "sl": 86.79062946797944,
+   "tp": 86.38908106404111,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798657200000,
    "pattern": "donchian_dn",
    "name": "20本安値ブレイク",
@@ -12587,7 +12619,7 @@
    ]
   }
  ],
- "lastEvalT": 1798675200000,
+ "lastEvalT": 1798678800000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13474,9 +13506,9 @@
   "wouldWin": 201
  },
  "version": 1,
- "lastRun": 1798681922088,
- "lastBarT": 1798678800000,
- "price": 86.57824,
+ "lastRun": 1798682822588,
+ "lastBarT": 1798682400000,
+ "price": 86.65678,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13574,7 +13606,7 @@
  },
  "learned": {
   "bars": 3559,
-  "events": 1927,
+  "events": 1926,
   "win": [
    {
     "name": "ボリバン上限から回帰",
@@ -13582,7 +13614,7 @@
     "key": "against|trend",
     "n": 28,
     "winRate": 0.4642857142857143,
-    "avgR": 0.3497290784231039
+    "avgR": 0.3497290784231038
    },
    {
     "name": "陰の包み足",
@@ -13590,7 +13622,7 @@
     "key": "with|trend",
     "n": 43,
     "winRate": 0.3953488372093023,
-    "avgR": 0.16264693048410434
+    "avgR": 0.16264693048410178
    },
    {
     "name": "ボリバン下抜けブレイク",
@@ -13667,7 +13699,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "ボリバン下抜けブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "name": "20本安値ブレイク",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13719,7 +13770,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100406.52739380396
+  "equity": 100170.90739380395
  },
  "newsfree": {
   "start": 100000,
