@@ -12678,11 +12678,11 @@
  "lastEvalT": 1798725600000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798729620581,
+ "lastRun": 1798730521014,
  "lastBarT": 1798729200000,
- "price": 162.77312,
- "equity": 89713.7610950856,
- "unreal": -64.99999999994088,
+ "price": 162.76829,
+ "equity": 89650.97109508562,
+ "unreal": -127.78999999991925,
  "config": {
   "symbol": "USD/JPY",
   "interval": "1h",
@@ -12940,23 +12940,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ゴールデンクロス(EMA20/50)",
-   "dir": "long",
-   "blocked": false,
-   "reasons": []
-  },
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
@@ -14494,7 +14478,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 99036.32031198182
+  "equity": 98992.85031198183
  },
  "newsfree": {
   "start": 100000,
@@ -14931,6 +14915,6 @@
     "pnl": -1801.0399752934916
    }
   ],
-  "equity": 90502.96346188689
+  "equity": 90440.17346188691
  }
 }
