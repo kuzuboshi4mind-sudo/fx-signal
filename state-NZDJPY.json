@@ -508,6 +508,22 @@
  },
  "log": [
   {
+   "t": 1798707600000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 86.74999,
+   "sl": 86.60757623317166,
+   "tp": 87.03481753365668,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798704000000,
    "pattern": "macd_dn",
    "name": "MACD売りクロス",
@@ -12699,7 +12715,7 @@
    ]
   }
  ],
- "lastEvalT": 1798704000000,
+ "lastEvalT": 1798707600000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13586,9 +13602,9 @@
   "wouldWin": 201
  },
  "version": 1,
- "lastRun": 1798710722621,
- "lastBarT": 1798707600000,
- "price": 86.72759,
+ "lastRun": 1798711623457,
+ "lastBarT": 1798711200000,
+ "price": 86.74999,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13685,7 +13701,7 @@
   }
  },
  "learned": {
-  "bars": 3564,
+  "bars": 3565,
   "events": 1931,
   "win": [
    {
@@ -13779,7 +13795,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -13831,7 +13857,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 99958.47739380393
+  "equity": 99891.27739380396
  },
  "newsfree": {
   "start": 100000,
