@@ -771,7 +771,7 @@
    "entry": 162.97454,
    "sl": 162.87428701496788,
    "tp": 163.17504597006425,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -787,7 +787,7 @@
    "entry": 162.92852,
    "sl": 162.8257844776577,
    "tp": 163.13399104468456,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -819,7 +819,7 @@
    "entry": 162.89353,
    "sl": 162.78673578365624,
    "tp": 163.1071184326875,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12747,9 +12747,9 @@
  "lastEvalT": 1798750800000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798754820442,
+ "lastRun": 1798755720964,
  "lastBarT": 1798754400000,
- "price": 162.96557,
+ "price": 162.97444,
  "equity": 92437.33900329741,
  "unreal": 0,
  "config": {
@@ -12847,7 +12847,7 @@
  },
  "learned": {
   "bars": 3577,
-  "events": 1917,
+  "events": 1920,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -12880,14 +12880,6 @@
     "n": 57,
     "winRate": 0.43859649122807015,
     "avgR": 0.2959078580989665
-   },
-   {
-    "name": "ゴールデンクロス(EMA20/50)",
-    "dir": "long",
-    "key": "*",
-    "n": 36,
-    "winRate": 0.3888888888888889,
-    "avgR": 0.18664494475657373
    },
    {
     "name": "ボリバン上限から回帰",
@@ -14128,15 +14120,16 @@
   "equity": 103435.83000065116
  },
  "skipReview": {
-  "n": 645,
-  "wouldLose": 444,
+  "n": 648,
+  "wouldLose": 447,
   "wouldWin": 201
  },
  "latest": {
   "start": 100000,
-  "balance": 98252.06031198177,
+  "balance": 96427.67453426168,
   "startT": 1792033735611,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "aroon_cross",
     "dir": "long",
@@ -14148,10 +14141,12 @@
     "tp": 172.8214565428891,
     "barT": 1798725600000,
     "openT": 1798726020768,
-    "deadline": 1799186820768
-   }
-  ],
-  "trades": [
+    "deadline": 1799186820768,
+    "exit": 162.4832704691422,
+    "closeT": 1798754400000,
+    "reason": "sl",
+    "pnl": -1824.3857777200958
+   },
    {
     "key": "aroon_cross",
     "dir": "long",
@@ -14547,7 +14542,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 100768.37031198188
+  "equity": 96427.67453426168
  },
  "newsfree": {
   "start": 100000,

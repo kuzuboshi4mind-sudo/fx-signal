@@ -867,7 +867,7 @@
    "entry": 105.71838,
    "sl": 105.87071418457396,
    "tp": 105.41371163085208,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13845,14 +13845,14 @@
  },
  "reportDay": "2027-01-01",
  "skipReview": {
-  "n": 636,
+  "n": 637,
   "wouldLose": 414,
-  "wouldWin": 222
+  "wouldWin": 223
  },
  "version": 1,
- "lastRun": 1798754828013,
+ "lastRun": 1798755731248,
  "lastBarT": 1798754400000,
- "price": 105.4807,
+ "price": 105.47092,
  "equity": 121705.9306470664,
  "unreal": 0,
  "config": {
@@ -13950,7 +13950,7 @@
  },
  "learned": {
   "bars": 3577,
-  "events": 1930,
+  "events": 1931,
   "win": [
    {
     "name": "デッドクロス(EMA20/50)",
