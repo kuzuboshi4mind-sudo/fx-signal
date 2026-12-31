@@ -748,6 +748,22 @@
  },
  "log": [
   {
+   "t": 1798722000000,
+   "pattern": "donchian_up",
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "entry": 162.68098,
+   "sl": 162.57962523457113,
+   "tp": 162.8836895308578,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798718400000,
    "pattern": "bb_break_up",
    "name": "ボリバン上抜けブレイク",
@@ -12620,12 +12636,12 @@
    ]
   }
  ],
- "lastEvalT": 1798718400000,
+ "lastEvalT": 1798722000000,
  "reportDay": "2026-12-31",
  "version": 1,
- "lastRun": 1798725120870,
- "lastBarT": 1798722000000,
- "price": 162.70063,
+ "lastRun": 1798726020768,
+ "lastBarT": 1798725600000,
+ "price": 162.68098,
  "equity": 89778.76109508555,
  "unreal": 0,
  "config": {
@@ -12722,7 +12738,7 @@
   }
  },
  "learned": {
-  "bars": 3568,
+  "bars": 3569,
   "events": 1911,
   "win": [
    {
@@ -12788,6 +12804,14 @@
     "n": 45,
     "winRate": 0.35555555555555557,
     "avgR": 0.0861483275019462
+   },
+   {
+    "name": "ボリバン上抜けブレイク",
+    "dir": "long",
+    "key": "*",
+    "n": 101,
+    "winRate": 0.3564356435643564,
+    "avgR": 0.06894857636292757
    }
   ]
  },
@@ -12877,7 +12901,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "20本高値ブレイク",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
@@ -14004,7 +14038,21 @@
   "start": 100000,
   "balance": 98252.06031198177,
   "startT": 1792033735611,
-  "positions": [],
+  "positions": [
+   {
+    "key": "aroon_cross",
+    "dir": "long",
+    "pattern": "aroon_cross",
+    "name": "アルーン（25本）の交差",
+    "units": 9000,
+    "entry": 162.68598,
+    "sl": 162.4832704691422,
+    "tp": 172.8214565428891,
+    "barT": 1798725600000,
+    "openT": 1798726020768,
+    "deadline": 1799186820768
+   }
+  ],
   "trades": [
    {
     "key": "aroon_cross",
@@ -14401,7 +14449,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 98252.06031198177
+  "equity": 98207.06031198181
  },
  "newsfree": {
   "start": 100000,
