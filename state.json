@@ -802,7 +802,7 @@
    "entry": 162.50699,
    "sl": 162.3972588630757,
    "tp": 162.72645227384857,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12639,9 +12639,9 @@
  "lastEvalT": 1798722000000,
  "reportDay": "2026-12-31",
  "version": 1,
- "lastRun": 1798726020768,
+ "lastRun": 1798726920402,
  "lastBarT": 1798725600000,
- "price": 162.68098,
+ "price": 162.74097,
  "equity": 89778.76109508555,
  "unreal": 0,
  "config": {
@@ -12739,7 +12739,7 @@
  },
  "learned": {
   "bars": 3569,
-  "events": 1911,
+  "events": 1912,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -12798,20 +12798,20 @@
     "avgR": 0.14351171995795428
    },
    {
+    "name": "ボリバン上抜けブレイク",
+    "dir": "long",
+    "key": "*",
+    "n": 102,
+    "winRate": 0.3627450980392157,
+    "avgR": 0.08765709072154003
+   },
+   {
     "name": "陰の包み足",
     "dir": "short",
     "key": "against|trend",
     "n": 45,
     "winRate": 0.35555555555555557,
     "avgR": 0.0861483275019462
-   },
-   {
-    "name": "ボリバン上抜けブレイク",
-    "dir": "long",
-    "key": "*",
-    "n": 101,
-    "winRate": 0.3564356435643564,
-    "avgR": 0.06894857636292757
    }
   ]
  },
@@ -12901,17 +12901,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "20本高値ブレイク",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
@@ -14030,9 +14020,9 @@
   "equity": 103435.83000065116
  },
  "skipReview": {
-  "n": 640,
+  "n": 641,
   "wouldLose": 443,
-  "wouldWin": 197
+  "wouldWin": 198
  },
  "latest": {
   "start": 100000,
@@ -14449,7 +14439,7 @@
   "strategies": [
    "aroon_cross"
   ],
-  "equity": 98207.06031198181
+  "equity": 98746.9703119818
  },
  "newsfree": {
   "start": 100000,
