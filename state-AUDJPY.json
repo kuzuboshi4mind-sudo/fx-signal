@@ -860,6 +860,22 @@
  },
  "log": [
   {
+   "t": 1798783200000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 105.47034,
+   "sl": 105.29527951319666,
+   "tp": 105.82046097360664,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798776000000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -13279,7 +13295,7 @@
    ]
   }
  ],
- "lastEvalT": 1798779600000,
+ "lastEvalT": 1798783200000,
  "adaptive": {
   "start": 100000,
   "balance": 94874.81542113358,
@@ -13962,9 +13978,9 @@
   "wouldWin": 223
  },
  "version": 1,
- "lastRun": 1798786321695,
- "lastBarT": 1798783200000,
- "price": 105.46011,
+ "lastRun": 1798787222396,
+ "lastBarT": 1798786800000,
+ "price": 105.47034,
  "equity": 121705.9306470664,
  "unreal": 0,
  "config": {
@@ -14061,7 +14077,7 @@
   }
  },
  "learned": {
-  "bars": 3585,
+  "bars": 3586,
   "events": 1937,
   "win": [
    {
@@ -14102,7 +14118,7 @@
     "key": "*",
     "n": 179,
     "winRate": 0.39664804469273746,
-    "avgR": 0.18513972821155525
+    "avgR": 0.1851397282115552
    },
    {
     "name": "ボリバン上抜けブレイク",
@@ -14223,7 +14239,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

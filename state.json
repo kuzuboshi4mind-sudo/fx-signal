@@ -764,6 +764,38 @@
  },
  "log": [
   {
+   "t": 1798783200000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 162.97791,
+   "sl": 162.7823148096198,
+   "tp": 163.3691003807604,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798783200000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 162.97791,
+   "sl": 163.1735051903802,
+   "tp": 162.58671961923963,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798779600000,
    "pattern": "rsi_fall",
    "name": "RSI買われすぎ反落",
@@ -12805,12 +12837,12 @@
    ]
   }
  ],
- "lastEvalT": 1798779600000,
+ "lastEvalT": 1798783200000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798786320049,
- "lastBarT": 1798783200000,
- "price": 162.98218,
+ "lastRun": 1798787220611,
+ "lastBarT": 1798786800000,
+ "price": 162.97791,
  "equity": 92437.33900329741,
  "unreal": 0,
  "config": {
@@ -12907,7 +12939,7 @@
   }
  },
  "learned": {
-  "bars": 3585,
+  "bars": 3586,
   "events": 1923,
   "win": [
    {
@@ -12932,7 +12964,7 @@
     "key": "against|trend",
     "n": 32,
     "winRate": 0.4375,
-    "avgR": 0.3779559258105519
+    "avgR": 0.3779559258105518
    },
    {
     "name": "陰の包み足",
@@ -13062,7 +13094,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
