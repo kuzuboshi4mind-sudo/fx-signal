@@ -178,9 +178,11 @@ async function main() {
       if (NF.cpi) try { evs = evs.concat(JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'events-cpi.json'), 'utf8')).events.filter(keep).map(e => e.t)); } catch {}
       evs = evs.concat(E.scheduledEvents(now, 1).filter(keep).map(e => e.t), (CONFIG.events || []).filter(keep).map(e => Date.parse(e.time)));
       const near = evs.some(t => now >= t - NF.beforeH * 3600e3 && now <= t + NF.afterH * 3600e3);
+      // 2027-01-01 の検証（3周とも改善・シャッフルでは出ない）とユーザー了承：日本時間のこの時台（7時＝NY引け直後でスプレッドが広い）は新しく入らない
+      const offHour = (NF.skipJstHours || []).includes(new Date(now + 9 * 3600e3).getUTCHours());
       const go = signals.filter(x => !x.blocked).sort((a, b) => b.stat.all.shrunkR - a.stat.all.shrunkR);
-      if (go.length && near) N.lastSkip = { t: now, name: go[0].name };
-      if (go.length && !near) {
+      if (go.length && (near || offHour)) N.lastSkip = { t: now, name: go[0].name, why: near ? 'event' : 'hour' };
+      if (go.length && !near && !offHour) {
         const s = go[0], dir = s.dir === 'long' ? 1 : -1;
         const entry = s.entry + dir * CONFIG.spreadPips * E.pipSize(CONFIG.symbol);
         const units = E.positionUnits({ balance: N.balance, riskPct: N.riskPct, entry, sl: s.sl, leverage: LEVERAGE });
