@@ -876,6 +876,23 @@
  },
  "log": [
   {
+   "t": 1798776000000,
+   "pattern": "engulf_up",
+   "name": "陽の包み足",
+   "dir": "long",
+   "entry": 171.81555,
+   "sl": 171.59164453057636,
+   "tp": 172.2633609388473,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798761600000,
    "pattern": "macd_up",
    "name": "MACD買いクロス",
@@ -13542,7 +13559,7 @@
    ]
   }
  ],
- "lastEvalT": 1798772400000,
+ "lastEvalT": 1798776000000,
  "adaptive": {
   "start": 100000,
   "balance": 113700.41716118137,
@@ -14820,9 +14837,9 @@
   "wouldWin": 227
  },
  "version": 1,
- "lastRun": 1798779120583,
- "lastBarT": 1798776000000,
- "price": 171.77594,
+ "lastRun": 1798780021722,
+ "lastBarT": 1798779600000,
+ "price": 171.81555,
  "equity": 137765.12874490544,
  "unreal": 0,
  "config": {
@@ -14919,7 +14936,7 @@
   }
  },
  "learned": {
-  "bars": 3583,
+  "bars": 3584,
   "events": 1865,
   "win": [
    {
@@ -15060,7 +15077,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "陽の包み足",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
