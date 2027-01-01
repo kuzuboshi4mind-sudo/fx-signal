@@ -771,7 +771,7 @@
    "entry": 163.02884,
    "sl": 162.885667601945,
    "tp": 163.31518479611,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -804,7 +804,7 @@
    "entry": 162.97672,
    "sl": 163.11001344117565,
    "tp": 162.71013311764867,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -12792,9 +12792,9 @@
  "lastEvalT": 1798776000000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798780020878,
+ "lastRun": 1798780920781,
  "lastBarT": 1798779600000,
- "price": 162.97974,
+ "price": 162.87742,
  "equity": 92437.33900329741,
  "unreal": 0,
  "config": {
@@ -12892,7 +12892,7 @@
  },
  "learned": {
   "bars": 3584,
-  "events": 1921,
+  "events": 1923,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -12954,26 +12954,26 @@
     "name": "陰の包み足",
     "dir": "short",
     "key": "against|trend",
-    "n": 45,
-    "winRate": 0.35555555555555557,
-    "avgR": 0.0861483275019462
+    "n": 46,
+    "winRate": 0.34782608695652173,
+    "avgR": 0.06212867665378242
    }
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 18,
+   "wins": 5,
+   "recentLosses": 5,
+   "streak": 5,
+   "suspended": true
+  },
   "ema_cross_up": {
    "n": 8,
    "wins": 5,
    "recentLosses": 2,
    "streak": 0,
    "suspended": false
-  },
-  "engulf_dn": {
-   "n": 17,
-   "wins": 5,
-   "recentLosses": 4,
-   "streak": 4,
-   "suspended": true
   },
   "bb_revert_dn": {
    "n": 5,
@@ -14165,8 +14165,8 @@
   "equity": 103435.83000065116
  },
  "skipReview": {
-  "n": 649,
-  "wouldLose": 448,
+  "n": 650,
+  "wouldLose": 449,
   "wouldWin": 201
  },
  "latest": {
