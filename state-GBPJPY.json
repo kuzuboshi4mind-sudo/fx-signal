@@ -1107,7 +1107,7 @@
    "entry": 206.43755,
    "sl": 206.76508951459098,
    "tp": 205.782470970818,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -15056,14 +15056,14 @@
  },
  "reportDay": "2027-01-02",
  "skipReview": {
-  "n": 612,
-  "wouldLose": 399,
+  "n": 613,
+  "wouldLose": 400,
   "wouldWin": 213
  },
  "version": 1,
- "lastRun": 1798819621317,
+ "lastRun": 1798820521481,
  "lastBarT": 1798819200000,
- "price": 206.45629,
+ "price": 206.46038,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -15320,17 +15320,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -15382,7 +15372,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98523.63425020283
+  "equity": 98527.72425020282
  },
  "newsfree": {
   "start": 100000,
