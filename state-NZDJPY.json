@@ -12921,7 +12921,7 @@
    ]
   }
  ],
- "lastEvalT": 1798822800000,
+ "lastEvalT": 1798826400000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13808,9 +13808,9 @@
   "wouldWin": 203
  },
  "version": 1,
- "lastRun": 1798829522093,
- "lastBarT": 1798826400000,
- "price": 86.68154,
+ "lastRun": 1798830422638,
+ "lastBarT": 1798830000000,
+ "price": 86.67367,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13910,9 +13910,17 @@
   }
  },
  "learned": {
-  "bars": 3597,
+  "bars": 3598,
   "events": 1939,
   "win": [
+   {
+    "name": "ゴールデンクロス(EMA20/50)",
+    "dir": "long",
+    "key": "with|range",
+    "n": 16,
+    "winRate": 0.5,
+    "avgR": 0.458443736982504
+   },
    {
     "name": "ボリバン上限から回帰",
     "dir": "short",
@@ -14056,7 +14064,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100096.62739380395
+  "equity": 100120.23739380395
  },
  "newsfree": {
   "start": 100000,
