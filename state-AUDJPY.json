@@ -13994,9 +13994,9 @@
   "wouldWin": 223
  },
  "version": 1,
- "lastRun": 1798799822240,
+ "lastRun": 1798800722340,
  "lastBarT": 1798797600000,
- "price": 105.47303,
+ "price": 105.47392,
  "equity": 121705.9306470664,
  "unreal": 0,
  "config": {
@@ -14073,7 +14073,10 @@
    "afterH": 2,
    "cpi": true,
    "ecb": true,
-   "ccyOnly": true
+   "ccyOnly": true,
+   "skipJstHours": [
+    7
+   ]
   },
   "live": {
    "enabled": true,

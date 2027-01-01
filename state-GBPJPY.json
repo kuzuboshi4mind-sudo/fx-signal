@@ -15013,9 +15013,9 @@
   "wouldWin": 213
  },
  "version": 1,
- "lastRun": 1798799821803,
+ "lastRun": 1798800721964,
  "lastBarT": 1798797600000,
- "price": 206.48924,
+ "price": 206.43587,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -15092,7 +15092,10 @@
    "afterH": 2,
    "cpi": true,
    "ecb": true,
-   "ccyOnly": true
+   "ccyOnly": true,
+   "skipJstHours": [
+    7
+   ]
   },
   "live": {
    "enabled": true,
@@ -15321,7 +15324,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98556.58425020282
+  "equity": 98503.21425020283
  },
  "newsfree": {
   "start": 100000,

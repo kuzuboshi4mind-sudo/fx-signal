@@ -14890,7 +14890,7 @@
   ],
   "pickMonth": "2027-01",
   "pickTried": "2027-01-01",
-  "equity": 113696.67716118137
+  "equity": 113701.73716118139
  },
  "reportDay": "2027-01-01",
  "skipReview": {
@@ -14899,9 +14899,9 @@
   "wouldWin": 228
  },
  "version": 1,
- "lastRun": 1798799821283,
+ "lastRun": 1798800721547,
  "lastBarT": 1798797600000,
- "price": 171.80679,
+ "price": 171.80932,
  "equity": 137765.12874490544,
  "unreal": 0,
  "config": {
@@ -14978,7 +14978,10 @@
    "afterH": 2,
    "cpi": true,
    "ecb": true,
-   "ccyOnly": true
+   "ccyOnly": true,
+   "skipJstHours": [
+    7
+   ]
   },
   "live": {
    "enabled": true,

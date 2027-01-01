@@ -12856,9 +12856,9 @@
  "lastEvalT": 1798794000000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798799820849,
+ "lastRun": 1798800720568,
  "lastBarT": 1798797600000,
- "price": 162.97805,
+ "price": 162.98033,
  "equity": 92437.33900329741,
  "unreal": 0,
  "config": {
@@ -12935,7 +12935,10 @@
    "afterH": 2,
    "cpi": true,
    "ecb": true,
-   "ccyOnly": true
+   "ccyOnly": true,
+   "skipJstHours": [
+    7
+   ]
   },
   "live": {
    "enabled": true,

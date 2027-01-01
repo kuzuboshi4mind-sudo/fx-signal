@@ -13732,9 +13732,9 @@
   "wouldWin": 203
  },
  "version": 1,
- "lastRun": 1798799822674,
+ "lastRun": 1798800722710,
  "lastBarT": 1798797600000,
- "price": 86.69853,
+ "price": 86.69677,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13811,7 +13811,10 @@
    "afterH": 2,
    "cpi": true,
    "ecb": true,
-   "ccyOnly": true
+   "ccyOnly": true,
+   "skipJstHours": [
+    7
+   ]
   },
   "live": {
    "enabled": true,
@@ -13977,7 +13980,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100045.65739380394
+  "equity": 100050.93739380395
  },
  "newsfree": {
   "start": 100000,
