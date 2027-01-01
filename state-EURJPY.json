@@ -876,6 +876,18 @@
  },
  "log": [
   {
+   "t": 1798761600000,
+   "pattern": "macd_up",
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "entry": 171.77188,
+   "sl": 171.54088975619277,
+   "tp": 172.23386048761452,
+   "status": "open",
+   "shadow": true,
+   "skipped": false
+  },
+  {
    "t": 1798754400000,
    "pattern": "pullback_dn",
    "name": "下降トレンドの戻り",
@@ -13530,7 +13542,7 @@
    ]
   }
  ],
- "lastEvalT": 1798758000000,
+ "lastEvalT": 1798761600000,
  "adaptive": {
   "start": 100000,
   "balance": 114421.90806862907,
@@ -14796,7 +14808,7 @@
   ],
   "pickMonth": "2027-01",
   "pickTried": "2027-01-01",
-  "equity": 114481.27806862906
+  "equity": 114301.87806862908
  },
  "reportDay": "2027-01-01",
  "skipReview": {
@@ -14805,9 +14817,9 @@
   "wouldWin": 227
  },
  "version": 1,
- "lastRun": 1798764721308,
- "lastBarT": 1798761600000,
- "price": 171.83168,
+ "lastRun": 1798765621313,
+ "lastBarT": 1798765200000,
+ "price": 171.77188,
  "equity": 137765.12874490544,
  "unreal": 0,
  "config": {
@@ -14904,7 +14916,7 @@
   }
  },
  "learned": {
-  "bars": 3579,
+  "bars": 3580,
   "events": 1864,
   "win": [
    {
@@ -14913,7 +14925,7 @@
     "key": "against|trend",
     "n": 25,
     "winRate": 0.52,
-    "avgR": 0.6126652328585506
+    "avgR": 0.6126652328585507
    },
    {
     "name": "陰の包み足",
@@ -14937,7 +14949,7 @@
     "key": "*",
     "n": 42,
     "winRate": 0.42857142857142855,
-    "avgR": 0.3663934864629818
+    "avgR": 0.36639348646298175
    },
    {
     "name": "デッドクロス(EMA20/50)",
@@ -15045,7 +15057,16 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD買いクロス",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
