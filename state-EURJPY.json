@@ -876,6 +876,22 @@
  },
  "log": [
   {
+   "t": 1798815600000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 171.81238,
+   "sl": 171.98952872579292,
+   "tp": 171.45808254841413,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798801200000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -13624,7 +13640,7 @@
    ]
   }
  ],
- "lastEvalT": 1798812000000,
+ "lastEvalT": 1798815600000,
  "adaptive": {
   "start": 100000,
   "balance": 113700.41716118137,
@@ -14907,7 +14923,7 @@
   ],
   "pickMonth": "2027-01",
   "pickTried": "2027-01-01",
-  "equity": 113705.99716118138
+  "equity": 113707.85716118134
  },
  "reportDay": "2027-01-02",
  "skipReview": {
@@ -14916,9 +14932,9 @@
   "wouldWin": 228
  },
  "version": 1,
- "lastRun": 1798818721007,
- "lastBarT": 1798815600000,
- "price": 171.81145,
+ "lastRun": 1798819620891,
+ "lastBarT": 1798819200000,
+ "price": 171.81238,
  "equity": 137765.12874490544,
  "unreal": 0,
  "config": {
@@ -15018,7 +15034,7 @@
   }
  },
  "learned": {
-  "bars": 3594,
+  "bars": 3595,
   "events": 1867,
   "win": [
    {
@@ -15159,7 +15175,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
