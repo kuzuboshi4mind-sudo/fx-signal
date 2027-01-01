@@ -764,6 +764,23 @@
  },
  "log": [
   {
+   "t": 1798822800000,
+   "pattern": "pullback_up",
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "entry": 162.96123,
+   "sl": 162.81566649099716,
+   "tp": 163.25235701800565,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798819200000,
    "pattern": "engulf_dn",
    "name": "陰の包み足",
@@ -12869,12 +12886,12 @@
    ]
   }
  ],
- "lastEvalT": 1798819200000,
+ "lastEvalT": 1798822800000,
  "reportDay": "2027-01-02",
  "version": 1,
- "lastRun": 1798825920290,
- "lastBarT": 1798822800000,
- "price": 162.92923,
+ "lastRun": 1798826820517,
+ "lastBarT": 1798826400000,
+ "price": 162.96123,
  "equity": 92437.33900329741,
  "unreal": 0,
  "config": {
@@ -12974,7 +12991,7 @@
   }
  },
  "learned": {
-  "bars": 3596,
+  "bars": 3597,
   "events": 1923,
   "win": [
    {
@@ -13129,7 +13146,18 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "上昇トレンドの押し目",
+   "dir": "long",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
