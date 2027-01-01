@@ -1068,6 +1068,39 @@
  },
  "log": [
   {
+   "t": 1798786800000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 206.46425,
+   "sl": 206.84177142545877,
+   "tp": 205.70920714908246,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "t": 1798786800000,
+   "pattern": "macd_dn",
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "entry": 206.46425,
+   "sl": 206.84177142545877,
+   "tp": 205.70920714908246,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798779600000,
    "pattern": "pullback_dn",
    "name": "下降トレンドの戻り",
@@ -12988,7 +13021,7 @@
    ]
   }
  ],
- "lastEvalT": 1798783200000,
+ "lastEvalT": 1798786800000,
  "adaptive": {
   "start": 100000,
   "balance": 91227.71489071635,
@@ -14980,9 +15013,9 @@
   "wouldWin": 213
  },
  "version": 1,
- "lastRun": 1798789921429,
- "lastBarT": 1798786800000,
- "price": 206.44801,
+ "lastRun": 1798790821963,
+ "lastBarT": 1798790400000,
+ "price": 206.46425,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -15079,7 +15112,7 @@
   }
  },
  "learned": {
-  "bars": 3586,
+  "bars": 3587,
   "events": 1838,
   "win": [
    {
@@ -15236,7 +15269,27 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "MACD売りクロス",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -15288,7 +15341,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98515.35425020284
+  "equity": 98531.59425020283
  },
  "newsfree": {
   "start": 100000,

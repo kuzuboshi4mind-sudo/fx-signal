@@ -764,6 +764,22 @@
  },
  "log": [
   {
+   "t": 1798786800000,
+   "pattern": "rsi_fall",
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "entry": 162.97843,
+   "sl": 163.16835767678162,
+   "tp": 162.5985746464368,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798783200000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -12837,12 +12853,12 @@
    ]
   }
  ],
- "lastEvalT": 1798783200000,
+ "lastEvalT": 1798786800000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798789920387,
- "lastBarT": 1798786800000,
- "price": 162.97691,
+ "lastRun": 1798790820727,
+ "lastBarT": 1798790400000,
+ "price": 162.97843,
  "equity": 92437.33900329741,
  "unreal": 0,
  "config": {
@@ -12939,7 +12955,7 @@
   }
  },
  "learned": {
-  "bars": 3586,
+  "bars": 3587,
   "events": 1923,
   "win": [
    {
@@ -13094,7 +13110,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
