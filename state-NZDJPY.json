@@ -508,6 +508,22 @@
  },
  "log": [
   {
+   "t": 1798819200000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 86.68508,
+   "sl": 86.79196334270864,
+   "tp": 86.47131331458272,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798815600000,
    "pattern": "pullback_dn",
    "name": "下降トレンドの戻り",
@@ -12905,7 +12921,7 @@
    ]
   }
  ],
- "lastEvalT": 1798815600000,
+ "lastEvalT": 1798819200000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13792,9 +13808,9 @@
   "wouldWin": 203
  },
  "version": 1,
- "lastRun": 1798822321902,
- "lastBarT": 1798819200000,
- "price": 86.67522,
+ "lastRun": 1798823222243,
+ "lastBarT": 1798822800000,
+ "price": 86.68508,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13894,7 +13910,7 @@
   }
  },
  "learned": {
-  "bars": 3595,
+  "bars": 3596,
   "events": 1939,
   "win": [
    {
@@ -13988,7 +14004,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14040,7 +14066,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100115.58739380396
+  "equity": 100086.00739380396
  },
  "newsfree": {
   "start": 100000,
