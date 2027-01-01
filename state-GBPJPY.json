@@ -1091,7 +1091,7 @@
    "entry": 206.43415,
    "sl": 206.13216306907057,
    "tp": 207.03812386185882,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1156,7 +1156,7 @@
    "entry": 206.45629,
    "sl": 206.1645135874054,
    "tp": 207.03984282518917,
-   "status": "open",
+   "status": "win",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -15137,14 +15137,14 @@
  },
  "reportDay": "2027-01-02",
  "skipReview": {
-  "n": 621,
+  "n": 623,
   "wouldLose": 408,
-  "wouldWin": 213
+  "wouldWin": 215
  },
  "version": 1,
- "lastRun": 1798838521212,
+ "lastRun": 1798839421378,
  "lastBarT": 1798837200000,
- "price": 206.3943,
+ "price": 207.69344,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -15245,7 +15245,7 @@
  },
  "learned": {
   "bars": 3600,
-  "events": 1847,
+  "events": 1849,
   "win": [
    {
     "name": "20本安値ブレイク",
@@ -15453,7 +15453,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98461.64425020282
+  "equity": 99760.78425020285
  },
  "newsfree": {
   "start": 100000,
