@@ -867,7 +867,7 @@
    "entry": 105.5496,
    "sl": 105.39305341204168,
    "tp": 105.86269317591663,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -883,7 +883,7 @@
    "entry": 105.5496,
    "sl": 105.39305341204168,
    "tp": 105.86269317591663,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13234,9 +13234,10 @@
  "lastEvalT": 1798761600000,
  "adaptive": {
   "start": 100000,
-  "balance": 95501.00177296685,
+  "balance": 94874.81542113358,
   "startT": 1791967922952,
-  "positions": [
+  "positions": [],
+  "trades": [
    {
     "key": "ema_cross_up|long|3|1",
     "dir": "long",
@@ -13248,10 +13249,12 @@
     "tp": 106.02523976387495,
     "barT": 1798761600000,
     "openT": 1798762022902,
-    "deadline": 1799021222902
-   }
-  ],
-  "trades": [
+    "deadline": 1799021222902,
+    "exit": 105.39905341204168,
+    "closeT": 1798765200000,
+    "reason": "sl",
+    "pnl": -626.1863518332689
+   },
    {
     "key": "ema_cross_dn|short|3|1",
     "dir": "short",
@@ -13902,18 +13905,18 @@
   ],
   "pickMonth": "2027-01",
   "pickTried": "2027-01-01",
-  "equity": 95118.92177296687
+  "equity": 94874.81542113358
  },
  "reportDay": "2027-01-01",
  "skipReview": {
-  "n": 637,
-  "wouldLose": 414,
+  "n": 639,
+  "wouldLose": 416,
   "wouldWin": 223
  },
  "version": 1,
- "lastRun": 1798767421837,
+ "lastRun": 1798768322672,
  "lastBarT": 1798765200000,
- "price": 105.46008,
+ "price": 105.45854,
  "equity": 121705.9306470664,
  "unreal": 0,
  "config": {
