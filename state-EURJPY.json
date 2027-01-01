@@ -883,7 +883,7 @@
    "entry": 171.78332,
    "sl": 171.94937010513817,
    "tp": 171.45121978972364,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -14989,18 +14989,18 @@
   ],
   "pickMonth": "2027-01",
   "pickTried": "2027-01-01",
-  "equity": 113151.71128939462
+  "equity": 112597.95128939461
  },
  "reportDay": "2027-01-02",
  "skipReview": {
-  "n": 702,
-  "wouldLose": 474,
+  "n": 703,
+  "wouldLose": 475,
   "wouldWin": 228
  },
  "version": 1,
- "lastRun": 1798837621257,
+ "lastRun": 1798838520796,
  "lastBarT": 1798837200000,
- "price": 171.78332,
+ "price": 171.64488,
  "equity": 137765.12874490544,
  "unreal": 0,
  "config": {
@@ -15241,17 +15241,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "下降トレンドの戻り",
-   "dir": "short",
-   "blocked": true,
-   "reasons": [
-    "直近の実績不振で一時停止",
-    "優位性なし"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
