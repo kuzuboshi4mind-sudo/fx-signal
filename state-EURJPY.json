@@ -876,6 +876,22 @@
  },
  "log": [
   {
+   "t": 1798779600000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 171.80266,
+   "sl": 172.06501293589338,
+   "tp": 171.27795412821322,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798776000000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -13559,12 +13575,26 @@
    ]
   }
  ],
- "lastEvalT": 1798776000000,
+ "lastEvalT": 1798779600000,
  "adaptive": {
   "start": 100000,
   "balance": 113700.41716118137,
   "startT": 1791953874927,
-  "positions": [],
+  "positions": [
+   {
+    "key": "pullback_dn|long|3|1",
+    "dir": "long",
+    "pattern": "pullback_dn",
+    "name": "下降トレンドの戻り（逆向き）",
+    "units": 2000,
+    "entry": 171.80866,
+    "sl": 171.54630706410663,
+    "tp": 172.59571880768016,
+    "barT": 1798783200000,
+    "openT": 1798783620778,
+    "deadline": 1799042820778
+   }
+  ],
   "trades": [
    {
     "key": "pullback_dn|long|3|1",
@@ -14828,7 +14858,7 @@
   ],
   "pickMonth": "2027-01",
   "pickTried": "2027-01-01",
-  "equity": 113700.41716118137
+  "equity": 113688.41716118137
  },
  "reportDay": "2027-01-01",
  "skipReview": {
@@ -14837,9 +14867,9 @@
   "wouldWin": 228
  },
  "version": 1,
- "lastRun": 1798782720950,
- "lastBarT": 1798779600000,
- "price": 171.79745,
+ "lastRun": 1798783620778,
+ "lastBarT": 1798783200000,
+ "price": 171.80266,
  "equity": 137765.12874490544,
  "unreal": 0,
  "config": {
@@ -14936,7 +14966,7 @@
   }
  },
  "learned": {
-  "bars": 3584,
+  "bars": 3585,
   "events": 1867,
   "win": [
    {
@@ -14969,7 +14999,7 @@
     "key": "*",
     "n": 42,
     "winRate": 0.42857142857142855,
-    "avgR": 0.36639348646298175
+    "avgR": 0.3663934864629818
    },
    {
     "name": "デッドクロス(EMA20/50)",
@@ -15077,7 +15107,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,

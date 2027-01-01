@@ -1068,6 +1068,22 @@
  },
  "log": [
   {
+   "t": 1798779600000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 206.43873,
+   "sl": 206.83300478928945,
+   "tp": 205.65018042142108,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798765200000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -12972,7 +12988,7 @@
    ]
   }
  ],
- "lastEvalT": 1798776000000,
+ "lastEvalT": 1798779600000,
  "adaptive": {
   "start": 100000,
   "balance": 91227.71489071635,
@@ -14964,9 +14980,9 @@
   "wouldWin": 213
  },
  "version": 1,
- "lastRun": 1798782721550,
- "lastBarT": 1798779600000,
- "price": 206.4392,
+ "lastRun": 1798783621616,
+ "lastBarT": 1798783200000,
+ "price": 206.43873,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -15063,7 +15079,7 @@
   }
  },
  "learned": {
-  "bars": 3584,
+  "bars": 3585,
   "events": 1838,
   "win": [
    {
@@ -15112,7 +15128,7 @@
     "key": "*",
     "n": 41,
     "winRate": 0.4146341463414634,
-    "avgR": 0.24273611670756043
+    "avgR": 0.24273611670756037
    },
    {
     "name": "陰の包み足",
@@ -15220,7 +15236,17 @@
    "suspended": true
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -15272,7 +15298,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98506.54425020283
+  "equity": 98506.07425020283
  },
  "newsfree": {
   "start": 100000,

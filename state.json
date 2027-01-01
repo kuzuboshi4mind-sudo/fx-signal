@@ -764,6 +764,22 @@
  },
  "log": [
   {
+   "t": 1798779600000,
+   "pattern": "rsi_fall",
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "entry": 162.97965,
+   "sl": 163.18129482040942,
+   "tp": 162.5763603591811,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798765200000,
    "pattern": "pullback_up",
    "name": "上昇トレンドの押し目",
@@ -12789,12 +12805,12 @@
    ]
   }
  ],
- "lastEvalT": 1798776000000,
+ "lastEvalT": 1798779600000,
  "reportDay": "2027-01-01",
  "version": 1,
- "lastRun": 1798782720336,
- "lastBarT": 1798779600000,
- "price": 163.00347,
+ "lastRun": 1798783620125,
+ "lastBarT": 1798783200000,
+ "price": 162.97965,
  "equity": 92437.33900329741,
  "unreal": 0,
  "config": {
@@ -12891,7 +12907,7 @@
   }
  },
  "learned": {
-  "bars": 3584,
+  "bars": 3585,
   "events": 1923,
   "win": [
    {
@@ -13046,7 +13062,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "RSI買われすぎ反落",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  }
+ ],
  "adaptive": {
   "start": 100000,
   "balance": 103435.83000065116,
