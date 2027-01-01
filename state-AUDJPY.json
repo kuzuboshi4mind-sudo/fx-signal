@@ -13902,7 +13902,7 @@
   ],
   "pickMonth": "2027-01",
   "pickTried": "2027-01-01",
-  "equity": 95477.00177296685
+  "equity": 95105.32177296688
  },
  "reportDay": "2027-01-01",
  "skipReview": {
@@ -13911,9 +13911,9 @@
   "wouldWin": 223
  },
  "version": 1,
- "lastRun": 1798762022902,
+ "lastRun": 1798762922141,
  "lastBarT": 1798761600000,
- "price": 105.5496,
+ "price": 105.45668,
  "equity": 121705.9306470664,
  "unreal": 0,
  "config": {
@@ -14172,25 +14172,7 @@
    "suspended": false
   }
  },
- "lastSignals": [
-  {
-   "name": "ゴールデンクロス(EMA20/50)",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし"
-   ]
-  },
-  {
-   "name": "上昇トレンドの押し目",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "過去の負けパターン",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
