@@ -1075,7 +1075,7 @@
    "entry": 206.45133,
    "sl": 206.7568485787202,
    "tp": 205.84029284255968,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1107,7 +1107,7 @@
    "entry": 206.57192,
    "sl": 206.8780782333086,
    "tp": 205.95960353338282,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1123,7 +1123,7 @@
    "entry": 206.47536,
    "sl": 206.77583809740926,
    "tp": 205.8744038051815,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1139,7 +1139,7 @@
    "entry": 206.47536,
    "sl": 206.77583809740926,
    "tp": 205.8744038051815,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1172,7 +1172,7 @@
    "entry": 206.48271,
    "sl": 206.79883312069165,
    "tp": 205.8504637586167,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1204,7 +1204,7 @@
    "entry": 206.46425,
    "sl": 206.84177142545877,
    "tp": 205.70920714908246,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1220,7 +1220,7 @@
    "entry": 206.46425,
    "sl": 206.84177142545877,
    "tp": 205.70920714908246,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1237,7 +1237,7 @@
    "entry": 206.43873,
    "sl": 206.83300478928945,
    "tp": 205.65018042142108,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13150,7 +13150,7 @@
    ]
   }
  ],
- "lastEvalT": 1798830000000,
+ "lastEvalT": 1798833600000,
  "adaptive": {
   "start": 100000,
   "balance": 91227.71489071635,
@@ -15137,14 +15137,14 @@
  },
  "reportDay": "2027-01-02",
  "skipReview": {
-  "n": 613,
-  "wouldLose": 400,
+  "n": 621,
+  "wouldLose": 408,
   "wouldWin": 213
  },
  "version": 1,
- "lastRun": 1798836721033,
- "lastBarT": 1798833600000,
- "price": 206.45453,
+ "lastRun": 1798837621998,
+ "lastBarT": 1798837200000,
+ "price": 206.32022,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -15244,8 +15244,8 @@
   }
  },
  "learned": {
-  "bars": 3599,
-  "events": 1838,
+  "bars": 3600,
+  "events": 1847,
   "win": [
    {
     "name": "20本安値ブレイク",
@@ -15453,7 +15453,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98521.87425020285
+  "equity": 98387.56425020283
  },
  "newsfree": {
   "start": 100000,

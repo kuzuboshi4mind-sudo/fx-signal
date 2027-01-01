@@ -771,7 +771,7 @@
    "entry": 162.97724,
    "sl": 163.11732111550262,
    "tp": 162.69707776899472,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -787,7 +787,7 @@
    "entry": 162.96123,
    "sl": 162.81566649099716,
    "tp": 163.25235701800565,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -804,7 +804,7 @@
    "entry": 163.00198,
    "sl": 163.14514608661844,
    "tp": 162.71564782676313,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -820,7 +820,7 @@
    "entry": 162.97843,
    "sl": 163.16835767678162,
    "tp": 162.5985746464368,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -836,7 +836,7 @@
    "entry": 162.97791,
    "sl": 162.7823148096198,
    "tp": 163.3691003807604,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -852,7 +852,7 @@
    "entry": 162.97791,
    "sl": 163.1735051903802,
    "tp": 162.58671961923963,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -868,7 +868,7 @@
    "entry": 162.97965,
    "sl": 163.18129482040942,
    "tp": 162.5763603591811,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12902,12 +12902,12 @@
    ]
   }
  ],
- "lastEvalT": 1798830000000,
+ "lastEvalT": 1798833600000,
  "reportDay": "2027-01-02",
  "version": 1,
- "lastRun": 1798836720190,
- "lastBarT": 1798833600000,
- "price": 162.97529,
+ "lastRun": 1798837620726,
+ "lastBarT": 1798837200000,
+ "price": 162.96749,
  "equity": 92437.33900329741,
  "unreal": 0,
  "config": {
@@ -13007,8 +13007,8 @@
   }
  },
  "learned": {
-  "bars": 3599,
-  "events": 1923,
+  "bars": 3600,
+  "events": 1930,
   "win": [
    {
     "name": "20本高値ブレイク",
@@ -13065,14 +13065,6 @@
     "n": 103,
     "winRate": 0.36893203883495146,
     "avgR": 0.10597321353774584
-   },
-   {
-    "name": "陰の包み足",
-    "dir": "short",
-    "key": "against|trend",
-    "n": 46,
-    "winRate": 0.34782608695652173,
-    "avgR": 0.06212867665378242
    }
   ]
  },
@@ -14281,8 +14273,8 @@
   "equity": 103435.83000065116
  },
  "skipReview": {
-  "n": 650,
-  "wouldLose": 449,
+  "n": 657,
+  "wouldLose": 456,
   "wouldWin": 201
  },
  "latest": {

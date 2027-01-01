@@ -508,6 +508,38 @@
  },
  "log": [
   {
+   "t": 1798833600000,
+   "pattern": "engulf_dn",
+   "name": "陰の包み足",
+   "dir": "short",
+   "entry": 86.66425,
+   "sl": 86.76516280901451,
+   "tp": 86.46242438197098,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
+   "t": 1798833600000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 86.66425,
+   "sl": 86.76516280901451,
+   "tp": 86.46242438197098,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
    "t": 1798819200000,
    "pattern": "pullback_dn",
    "name": "下降トレンドの戻り",
@@ -515,7 +547,7 @@
    "entry": 86.68508,
    "sl": 86.79196334270864,
    "tp": 86.47131331458272,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -531,7 +563,7 @@
    "entry": 86.69386,
    "sl": 86.80125590753238,
    "tp": 86.47906818493524,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -547,7 +579,7 @@
    "entry": 86.69416,
    "sl": 86.80569866965025,
    "tp": 86.47108266069948,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -563,7 +595,7 @@
    "entry": 86.68115,
    "sl": 86.8057814790716,
    "tp": 86.4318870418568,
-   "status": "open",
+   "status": "loss",
    "shadow": true,
    "skipped": false
   },
@@ -575,7 +607,7 @@
    "entry": 86.68115,
    "sl": 86.8057814790716,
    "tp": 86.4318870418568,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -12921,7 +12953,7 @@
    ]
   }
  ],
- "lastEvalT": 1798830000000,
+ "lastEvalT": 1798833600000,
  "adaptive": {
   "start": 100000,
   "balance": 95790.57495675527,
@@ -13803,14 +13835,14 @@
  },
  "reportDay": "2027-01-02",
  "skipReview": {
-  "n": 696,
-  "wouldLose": 493,
+  "n": 700,
+  "wouldLose": 497,
   "wouldWin": 203
  },
  "version": 1,
- "lastRun": 1798836721780,
- "lastBarT": 1798833600000,
- "price": 86.67606,
+ "lastRun": 1798837622950,
+ "lastBarT": 1798837200000,
+ "price": 86.66425,
  "equity": 97855.86761543622,
  "unreal": 0,
  "config": {
@@ -13910,8 +13942,8 @@
   }
  },
  "learned": {
-  "bars": 3599,
-  "events": 1939,
+  "bars": 3600,
+  "events": 1946,
   "win": [
    {
     "name": "ゴールデンクロス(EMA20/50)",
@@ -13930,14 +13962,6 @@
     "avgR": 0.3497290784231038
    },
    {
-    "name": "陰の包み足",
-    "dir": "short",
-    "key": "with|trend",
-    "n": 43,
-    "winRate": 0.3953488372093023,
-    "avgR": 0.16264693048409937
-   },
-   {
     "name": "ボリバン下抜けブレイク",
     "dir": "short",
     "key": "against|range",
@@ -13948,6 +13972,13 @@
   ]
  },
  "review": {
+  "engulf_dn": {
+   "n": 6,
+   "wins": 0,
+   "recentLosses": 5,
+   "streak": 6,
+   "suspended": true
+  },
   "bb_break_dn": {
    "n": 16,
    "wins": 6,
@@ -13990,13 +14021,6 @@
    "streak": 7,
    "suspended": true
   },
-  "engulf_dn": {
-   "n": 5,
-   "wins": 0,
-   "recentLosses": 5,
-   "streak": 5,
-   "suspended": true
-  },
   "donchian_dn": {
    "n": 8,
    "wins": 5,
@@ -14012,7 +14036,26 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "過去の負けパターン",
+    "勝率が基準未満"
+   ]
+  },
+  {
+   "name": "陰の包み足",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -14064,7 +14107,7 @@
   "strategies": [
    "trend_stoch"
   ],
-  "equity": 100113.06739380393
+  "equity": 100148.49739380396
  },
  "newsfree": {
   "start": 100000,

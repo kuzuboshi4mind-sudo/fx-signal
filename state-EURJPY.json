@@ -876,6 +876,22 @@
  },
  "log": [
   {
+   "t": 1798833600000,
+   "pattern": "pullback_dn",
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "entry": 171.78332,
+   "sl": 171.94937010513817,
+   "tp": 171.45121978972364,
+   "status": "open",
+   "shadow": false,
+   "skipped": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  },
+  {
    "t": 1798822800000,
    "pattern": "engulf_up",
    "name": "陽の包み足",
@@ -883,7 +899,7 @@
    "entry": 171.78926,
    "sl": 171.60900982316835,
    "tp": 172.14976035366334,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -900,7 +916,7 @@
    "entry": 171.80099,
    "sl": 171.9820709596649,
    "tp": 171.43882808067028,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -916,7 +932,7 @@
    "entry": 171.81238,
    "sl": 171.98952872579292,
    "tp": 171.45808254841413,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -932,7 +948,7 @@
    "entry": 171.80559,
    "sl": 171.59724269213046,
    "tp": 172.22228461573903,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -949,7 +965,7 @@
    "entry": 171.80801,
    "sl": 172.0565249294183,
    "tp": 171.31098014116344,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -965,7 +981,7 @@
    "entry": 171.80847,
    "sl": 172.06412915475815,
    "tp": 171.2971516904837,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -981,7 +997,7 @@
    "entry": 171.80266,
    "sl": 172.06501293589338,
    "tp": 171.27795412821322,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -13673,12 +13689,27 @@
    ]
   }
  ],
- "lastEvalT": 1798830000000,
+ "lastEvalT": 1798833600000,
  "adaptive": {
   "start": 100000,
-  "balance": 113700.41716118137,
+  "balance": 113175.71128939462,
   "startT": 1791953874927,
   "positions": [
+   {
+    "key": "pullback_dn|long|3|1",
+    "dir": "long",
+    "pattern": "pullback_dn",
+    "name": "下降トレンドの戻り（逆向き）",
+    "units": 4000,
+    "entry": 171.78932,
+    "sl": 171.62326989486183,
+    "tp": 172.28747031541454,
+    "barT": 1798837200000,
+    "openT": 1798837621257,
+    "deadline": 1799096821257
+   }
+  ],
+  "trades": [
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -13690,10 +13721,12 @@
     "tp": 172.59571880768016,
     "barT": 1798783200000,
     "openT": 1798783620778,
-    "deadline": 1799042820778
-   }
-  ],
-  "trades": [
+    "deadline": 1799042820778,
+    "exit": 171.54630706410663,
+    "closeT": 1798837200000,
+    "reason": "sl",
+    "pnl": -524.7058717867503
+   },
    {
     "key": "pullback_dn|long|3|1",
     "dir": "long",
@@ -14956,18 +14989,18 @@
   ],
   "pickMonth": "2027-01",
   "pickTried": "2027-01-01",
-  "equity": 113702.61716118138
+  "equity": 113151.71128939462
  },
  "reportDay": "2027-01-02",
  "skipReview": {
-  "n": 695,
-  "wouldLose": 467,
+  "n": 702,
+  "wouldLose": 474,
   "wouldWin": 228
  },
  "version": 1,
- "lastRun": 1798836720609,
- "lastBarT": 1798833600000,
- "price": 171.80976,
+ "lastRun": 1798837621257,
+ "lastBarT": 1798837200000,
+ "price": 171.78332,
  "equity": 137765.12874490544,
  "unreal": 0,
  "config": {
@@ -15067,8 +15100,8 @@
   }
  },
  "learned": {
-  "bars": 3599,
-  "events": 1867,
+  "bars": 3600,
+  "events": 1875,
   "win": [
    {
     "name": "RSI買われすぎ反落",
@@ -15208,7 +15241,17 @@
    "suspended": false
   }
  },
- "lastSignals": [],
+ "lastSignals": [
+  {
+   "name": "下降トレンドの戻り",
+   "dir": "short",
+   "blocked": true,
+   "reasons": [
+    "直近の実績不振で一時停止",
+    "優位性なし"
+   ]
+  }
+ ],
  "latest": {
   "start": 100000,
   "balance": 100000,
