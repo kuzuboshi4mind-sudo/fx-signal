@@ -14964,9 +14964,9 @@
   "wouldWin": 213
  },
  "version": 1,
- "lastRun": 1798769222213,
+ "lastRun": 1798770121604,
  "lastBarT": 1798768800000,
- "price": 206.42075,
+ "price": 206.37478,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -15220,26 +15220,7 @@
    "suspended": true
   }
  },
- "lastSignals": [
-  {
-   "name": "MACD買いクロス",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  },
-  {
-   "name": "陽の包み足",
-   "dir": "long",
-   "blocked": true,
-   "reasons": [
-    "優位性なし",
-    "勝率が基準未満"
-   ]
-  }
- ],
+ "lastSignals": [],
  "latest": {
   "start": 100000,
   "balance": 100000,
@@ -15291,7 +15272,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98488.09425020283
+  "equity": 98442.12425020282
  },
  "newsfree": {
   "start": 100000,
