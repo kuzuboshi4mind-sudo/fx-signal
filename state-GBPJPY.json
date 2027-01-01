@@ -12972,7 +12972,7 @@
    ]
   }
  ],
- "lastEvalT": 1798765200000,
+ "lastEvalT": 1798768800000,
  "adaptive": {
   "start": 100000,
   "balance": 91227.71489071635,
@@ -14964,9 +14964,9 @@
   "wouldWin": 213
  },
  "version": 1,
- "lastRun": 1798771921661,
- "lastBarT": 1798768800000,
- "price": 206.44054,
+ "lastRun": 1798772821698,
+ "lastBarT": 1798772400000,
+ "price": 206.43611,
  "equity": 78369.67757305752,
  "unreal": 0,
  "config": {
@@ -15063,8 +15063,8 @@
   }
  },
  "learned": {
-  "bars": 3581,
-  "events": 1834,
+  "bars": 3582,
+  "events": 1836,
   "win": [
    {
     "name": "20本安値ブレイク",
@@ -15272,7 +15272,7 @@
   "strategies": [
    "pat_bb_revert_up"
   ],
-  "equity": 98507.88425020283
+  "equity": 98503.45425020285
  },
  "newsfree": {
   "start": 100000,
