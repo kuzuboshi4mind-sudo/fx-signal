@@ -979,7 +979,7 @@
    "entry": 105.47502,
    "sl": 105.33308673860469,
    "tp": 105.7588865227906,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -995,7 +995,7 @@
    "entry": 105.47933,
    "sl": 105.31781452923592,
    "tp": 105.80236094152819,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -1011,7 +1011,7 @@
    "entry": 105.47034,
    "sl": 105.29527951319666,
    "tp": 105.82046097360664,
-   "status": "open",
+   "status": "loss",
    "shadow": false,
    "skipped": true,
    "reasons": [
@@ -14117,14 +14117,14 @@
  },
  "reportDay": "2027-01-02",
  "skipReview": {
-  "n": 650,
-  "wouldLose": 427,
+  "n": 653,
+  "wouldLose": 430,
   "wouldWin": 223
  },
  "version": 1,
- "lastRun": 1798839421730,
+ "lastRun": 1798840322867,
  "lastBarT": 1798837200000,
- "price": 105.44687,
+ "price": 105.32649,
  "equity": 121705.9306470664,
  "unreal": 0,
  "config": {
@@ -14225,7 +14225,7 @@
  },
  "learned": {
   "bars": 3600,
-  "events": 1944,
+  "events": 1947,
   "win": [
    {
     "name": "デッドクロス(EMA20/50)",
